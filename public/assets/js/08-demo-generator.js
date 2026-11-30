@@ -96,6 +96,7 @@ $('#otp-go').addEventListener('click', async () => {
       ['Opening Hours', D.hours], ['Website Style', D.feel], ['Website Language', D.lang], ['Photos Added', D.photos.length],
       ['Google Maps Link', D.maps], ['Old Website', D.old], ['Email', D.email], ['Mobile', D.mobile], ['OK To Contact', D.consent]])
   });
+  if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'free_demo', page_location: window.location.href });
   generate();
 });
 

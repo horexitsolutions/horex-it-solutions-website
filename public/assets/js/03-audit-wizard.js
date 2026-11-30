@@ -98,6 +98,7 @@ $('#submit').addEventListener('click', async () => {
   if (!res.ok) return showErr(HorexForm.ERROR_MSG);
   $('#doneName').textContent = data.name.split(' ')[0]; $('#doneBiz').textContent = data.business; $('#doneMail').textContent = data.email;
   window.userData = window.auditData = data; auditDone(true);
+  if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'free_audit', page_location: window.location.href });
   $('#wizard').scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
 

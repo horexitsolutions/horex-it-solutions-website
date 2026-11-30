@@ -57,6 +57,7 @@ $('#qSubmit').addEventListener('click', async () => {
   if (!res.ok) { showErr(HorexForm.ERROR_MSG); return; }
   window.quoteData = data;
   $('#qDoneName').textContent = data.name.split(' ')[0];
+  if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'build_page_quote', page_location: window.location.href });
   $('#qForm').classList.add('hidden'); $('#qDone').classList.remove('hidden');
 });
 })();

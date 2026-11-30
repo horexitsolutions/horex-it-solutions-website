@@ -55,6 +55,7 @@ $('#ct-go').addEventListener('click', async () => {
   if (!res.ok) return err(HorexForm.ERROR_MSG);
   window.contactData = data;
   $('#ct-doneName').textContent = data.name.split(' ')[0]; $('#ct-body').classList.add('hidden'); $('#ct-done').classList.remove('hidden'); done = true;
+  if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'contact', page_location: window.location.href });
 });
 // Chain with the other pages' hooks instead of replacing them
 const prevView = window.onView; window.onView = v => { if (prevView) prevView(v);

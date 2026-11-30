@@ -150,6 +150,7 @@ $('#nm-lead').addEventListener('click', async () => {
   if (!res.ok) { showMsg('#nm-leadErr', HorexForm.ERROR_MSG); return; }
   window.nameLead = { contact: v, ideas };
   const saved = await saveFile(); showMsg('#nm-ok', saved ? 'Thank you! We will contact you about your free audit. Your list was saved to your device.' : 'Thank you! We will contact you about your free audit.');
+    if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'name_ideas_lead', page_location: window.location.href });
 });
 ['#nm-kind', '#nm-what'].forEach(s => $(s).addEventListener('input', () => showMsg('#nm-err', '')));
 const prevRender = window.quoteRender; window.quoteRender = () => { if (prevRender) prevRender(); if (!modal.classList.contains('hidden')) renderModal(); };

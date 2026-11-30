@@ -47,6 +47,7 @@ $('#qt-go').addEventListener('click', async () => {
   if (!res.ok) return err(HorexForm.ERROR_MSG);
   window.quoteData = data;
   $('#qt-doneName').textContent = data.name.split(' ')[0]; $('#qt-form').classList.add('hidden'); $('#qt-done').classList.remove('hidden'); done = true;
+  if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'get_a_quote', page_location: window.location.href });
 });
 // Coming back to this page after sending starts a fresh form
 const prevOnView = window.onView;

@@ -724,6 +724,135 @@
  </div>
 </div>
 </div>
+<div id="view-walink" class="hidden">
+<main class="relative overflow-hidden">
+ <div class="glow -top-24 -right-24 w-[28rem] h-[28rem]" style="background:radial-gradient(circle,rgba(0,168,107,.35),transparent 70%)"></div>
+ <div class="glow top-[50rem] -left-28 w-96 h-96" style="background:radial-gradient(circle,rgba(0,51,102,.2),transparent 70%)"></div>
+ <div class="relative max-w-6xl mx-auto px-5 pb-16">
+  <nav class="pt-8 text-sm font-semibold text-slate2 flex flex-wrap items-center gap-2" aria-label="Breadcrumb"><a href="/" data-go="home" class="hover:text-em2 transition">Home</a><span>/</span><a href="/freetools" data-go="freetools" class="hover:text-em2 transition">Free tools</a><span>/</span><span class="text-navy">WhatsApp link and QR</span></nav>
+  <section class="pt-8 pb-10 max-w-3xl">
+   <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Free WhatsApp chat link and QR code maker</h1>
+   <p class="mt-5 text-lg text-slate2 leading-relaxed">Type your own WhatsApp number and make a click-to-chat link and a QR code customers can scan. Made on your phone; your number is never saved or sent. No login.</p>
+  </section>
+  <div class="grid lg:grid-cols-3 gap-8 items-start">
+   <!-- Main tool -->
+   <div class="lg:col-span-2 space-y-8">
+    <section class="card deep p-6 sm:p-9">
+     <p class="rounded-2xl bg-mint text-slate2 text-sm font-semibold px-4 py-3">Your number is made into a link on your own phone. We never see it, store it, or send it anywhere.</p>
+     <!-- Country code + number -->
+     <div class="mt-6 grid sm:grid-cols-3 gap-x-4">
+      <div>
+       <label class="lbl" style="margin-top:0" for="wa-cc">Country</label>
+       <select id="wa-cc" class="inp sel-menu">
+        <option value="91">India +91</option>
+        <option value="971">UAE +971</option>
+        <option value="966">Saudi Arabia +966</option>
+        <option value="65">Singapore +65</option>
+        <option value="44">UK +44</option>
+        <option value="1">USA / Canada +1</option>
+        <option value="61">Australia +61</option>
+        <option value="977">Nepal +977</option>
+        <option value="880">Bangladesh +880</option>
+        <option value="94">Sri Lanka +94</option>
+       </select>
+      </div>
+      <div class="sm:col-span-2">
+       <label class="lbl" style="margin-top:0" for="wa-num">Your WhatsApp number *</label>
+       <input id="wa-num" class="inp" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" placeholder="e.g. 9414122762">
+       <p class="mt-1 text-xs text-slate2 font-semibold">Type your own number. We never save it, and this page never sends it anywhere.</p>
+      </div>
+     </div>
+     <!-- First message -->
+     <label class="lbl" for="wa-msg">First message (optional)</label>
+     <textarea id="wa-msg" class="inp" rows="2" maxlength="300" placeholder="e.g. Hi, I would like to know more."></textarea>
+     <div id="wa-presets" class="mt-3 flex flex-wrap gap-2">
+      <button type="button" data-msg="Hi, I would like to know more." class="text-xs font-semibold px-3 py-1.5 rounded-full bg-mint text-em2 hover:bg-em hover:text-white transition">Hi, I would like to know more.</button>
+      <button type="button" data-msg="Hi, I want to place an order." class="text-xs font-semibold px-3 py-1.5 rounded-full bg-mint text-em2 hover:bg-em hover:text-white transition">Hi, I want to place an order.</button>
+      <button type="button" data-msg="Hi, is my appointment slot available?" class="text-xs font-semibold px-3 py-1.5 rounded-full bg-mint text-em2 hover:bg-em hover:text-white transition">Hi, is my appointment slot available?</button>
+     </div>
+     <!-- Label under QR -->
+     <label class="lbl" for="wa-label">Name under the QR (optional)</label>
+     <input id="wa-label" class="inp" type="text" maxlength="40" placeholder="e.g. Scan to chat with Sharma Sweets">
+    </section>
+
+    <!-- Output panel -->
+    <section>
+     <!-- Empty state -->
+     <div id="wa-empty" class="card deep p-8 text-center text-slate2 font-semibold">
+      <svg class="mx-auto mb-4 opacity-30" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+      Type your own WhatsApp number to make the link.
+     </div>
+     <!-- Generated output -->
+     <div id="wa-output" class="hidden space-y-6">
+      <!-- Link + copy -->
+      <div class="card deep p-6">
+       <h2 class="text-lg font-extrabold text-navy mb-3">Your click-to-chat link</h2>
+       <a id="wa-link" href="" target="_blank" rel="noopener noreferrer" class="block text-em2 font-semibold break-all text-sm hover:text-em transition mb-4"></a>
+       <div class="flex flex-wrap gap-3">
+        <button id="wa-copy" type="button" class="btn bg-em hover:bg-em2 text-white font-extrabold px-6 py-2.5 rounded-full text-sm shadow-[0_0_0_4px_rgba(0,168,107,.18)]">Copy link</button>
+        <a id="wa-open" href="" target="_blank" rel="noopener noreferrer" class="btn bg-white text-navy border-2 border-navy hover:bg-navy hover:text-white font-extrabold px-6 py-2.5 rounded-full text-sm">Open in WhatsApp</a>
+       </div>
+      </div>
+      <!-- QR code -->
+      <div class="card deep p-6 text-center">
+       <h2 class="text-lg font-extrabold text-navy mb-4">Your QR code</h2>
+       <canvas id="wa-canvas" width="300" height="300" class="mx-auto block rounded-2xl" aria-label="WhatsApp QR code" style="max-width:280px;image-rendering:pixelated"></canvas>
+       <p id="wa-qlabel" class="hidden mt-3 font-bold text-navy text-sm"></p>
+       <div class="mt-5 flex flex-wrap justify-center gap-3">
+        <button id="wa-dl" type="button" class="btn bg-em hover:bg-em2 text-white font-extrabold px-6 py-2.5 rounded-full text-sm shadow-[0_0_0_4px_rgba(0,168,107,.18)]">Download QR (PNG)</button>
+       </div>
+       <p class="mt-4 text-xs text-slate2 font-semibold">Test it once with your own phone before you print it.</p>
+      </div>
+     </div>
+    </section>
+
+    <!-- Audit lead CTA -->
+    <section class="card deep p-6 sm:p-9" style="background:#E4F6EE">
+     <h2 class="text-xl sm:text-2xl font-extrabold">Want more customers?</h2>
+     <p class="mt-3 text-slate2 leading-relaxed">Your link is made on your own phone and is not saved by us. If you also want a free audit of your business website and Google listing, leave your details here.</p>
+     <label class="lbl" for="wa-lead-contact">Email or mobile number</label>
+     <input id="wa-lead-contact" class="inp bg-white" type="text" autocomplete="email" inputmode="email">
+     <p id="wa-lead-err" role="alert" class="hidden mt-4 rounded-2xl bg-amber-100 text-navy text-sm font-semibold px-4 py-3"></p>
+     <p id="wa-lead-ok"  role="status" class="hidden mt-4 rounded-2xl bg-white text-em2 text-sm font-bold px-4 py-3"></p>
+     <button id="wa-lead" type="button" class="btn mt-5 bg-em hover:bg-em2 text-white font-extrabold px-7 py-3.5 rounded-full">Save &amp; get a free website audit</button>
+    </section>
+
+    <!-- How it works -->
+    <details class="card soft p-5" open>
+     <summary class="font-extrabold cursor-pointer">How it works</summary>
+     <ol class="mt-3 space-y-2 text-slate2 list-decimal pl-5">
+      <li>Type your own WhatsApp number and, if you like, a first message.</li>
+      <li>Copy the link, or download the QR picture and put it on your poster or card.</li>
+      <li>Test it once with your own phone.</li>
+     </ol>
+     <p class="mt-3 text-sm text-slate2">Everything is made on your phone. Your number is not saved and is not sent to us.</p>
+     <p class="mt-2 text-xs text-slate2 font-semibold">Information only, not legal, tax or financial advice.</p>
+    </details>
+   </div>
+
+   <!-- More free tools sidebar -->
+   <aside class="card deep p-6 lg:sticky lg:top-24">
+    <h2 class="text-xl font-extrabold">More free tools</h2>
+    <ul class="mt-4 space-y-1 text-sm">
+     <li><a href="/freetools" data-go="freetools" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Visiting card</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/freetools" data-go="freetools" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>UPI QR standee</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/freetools" data-go="freetools" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Bill and quotation maker</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/qr" data-go="qr" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Google review QR</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/names" data-go="names" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Business name ideas</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/budgetPlanner" data-go="budgetPlanner" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Startup budget planner</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/breakEven" data-go="breakEven" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Price and break-even calculator</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/freetools" data-go="freetools" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>One-page business plan</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/freetools" data-go="freetools" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Bio and caption generator</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/freetools" data-go="freetools" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Google review reply writer</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/freetools" data-go="freetools" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>Business starter checklist</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+     <li><a href="/freetools" data-go="freetools" class="flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>AI prompt kit</span><span class="text-em2" aria-hidden="true">→</span></a></li>
+    </ul>
+    <a href="/freetools" data-go="freetools" class="mt-4 inline-block font-extrabold text-em2 hover:text-em transition">See all free tools →</a>
+   </aside>
+  </div>
+ </div>
+</main>
+</div>
 <div id="view-buildsite" class="hidden">
 <main class="relative overflow-hidden">
  <div class="glow -top-24 -right-24 w-[28rem] h-[28rem]" style="background:radial-gradient(circle,rgba(0,168,107,.35),transparent 70%)"></div>
@@ -904,6 +1033,7 @@
 <script defer src="assets/js/00-sheet-submit.js"></script>
 <script defer src="assets/js/20-admin-panel.js"></script>
 <script defer src="assets/js/21-schema.js"></script>
+<script defer src="assets/js/22-walink.js"></script>
 <script defer src="assets/js/02-home.js"></script>
 <script defer src="assets/js/03-audit-wizard.js"></script>
 <script defer src="assets/js/04-audit-report.js"></script>

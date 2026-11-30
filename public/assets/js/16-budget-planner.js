@@ -100,6 +100,7 @@
     if (!res.ok) { err.textContent = HorexForm.ERROR_MSG; err.classList.remove('hidden'); return; }
     window.budgetLead = { contact: v };
     done.textContent = 'Thank you! We will contact you about your free audit.'; done.classList.remove('hidden');
+    if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'budget_planner_lead', page_location: window.location.href });
   });
 
   // Keep dynamic text in step with the language switcher

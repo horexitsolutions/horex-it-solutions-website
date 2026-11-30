@@ -760,7 +760,7 @@ const HI = {
 
   const views = ['home','audit','report','build','website','app','gbp','seo','meta',
     'social','chatbot','whatsapp','voice','followup','booking','dash','demo','qr',
-    'quote','services','contact','freetools','names','buildsite','budgetPlanner','breakEven'];
+    'quote','services','contact','freetools','names','buildsite','budgetPlanner','breakEven','walink'];
 
   /* path → view key: /audit → 'audit', / → 'home' */
   const PATH_MAP = { '/': 'home' };
@@ -769,12 +769,14 @@ const HI = {
   PATH_MAP['/budgetplanner'] = 'budgetPlanner';
   PATH_MAP['/breakeven']     = 'breakEven';
   PATH_MAP['/buildsite']     = 'buildsite';
+  PATH_MAP['/walink']        = 'walink';
 
   /* view key → clean path */
   function viewToPath(v) {
-    if (v === 'home') return '/';
+    if (v === 'home')          return '/';
     if (v === 'budgetPlanner') return '/budgetPlanner';
     if (v === 'breakEven')     return '/breakEven';
+    if (v === 'walink')        return '/walink';
     return '/' + v;
   }
 
@@ -804,7 +806,8 @@ const HI = {
     names:        'Free Business Name Ideas – Horex IT Solutions',
     buildsite:    'Build my website – Horex IT Solutions',
     budgetPlanner:'Startup Budget Planner – Horex IT Solutions',
-    breakEven:    'Price and Break-even Calculator – Horex IT Solutions'
+    breakEven:    'Price and Break-even Calculator – Horex IT Solutions',
+    walink:       'Free WhatsApp Link and QR Code Maker – Horex IT Solutions'
   };
 
   const descs = {
@@ -833,7 +836,8 @@ const HI = {
     names:        'Free business name ideas generator — get English or Hindi name ideas and check each one with a Google, Maps, Instagram, and domain checklist.',
     buildsite:    'Tell us about your business and we build your website for free. You pay only to put it on your own domain. Horex IT Solutions, Pali.',
     budgetPlanner:'Free startup budget planner — list your costs, see how much money you need to start, and print a one-page budget. No login.',
-    breakEven:    'Free price and break-even calculator — find your margin, your cost per unit, and how many sales you need each month. No login.'
+    breakEven:    'Free price and break-even calculator — find your margin, your cost per unit, and how many sales you need each month. No login.',
+    walink:       'Free WhatsApp chat link and QR code maker — type your number, copy the link, download the QR. Made on your phone. Nothing is saved. No login.'
   };
 
   /* Cached head elements for fast per-route updates */

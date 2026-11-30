@@ -42,6 +42,7 @@ $('#bs-go').addEventListener('click', async () => {
   if (!res.ok) return show('#bs-err2', HorexForm.ERROR_MSG);
   window.buildSiteData = data;
   $('#bs-doneName').textContent = data.name.split(' ')[0]; $('#bs-step1').classList.add('hidden'); $('#bs-step2').classList.add('hidden'); $('#bs-done').classList.remove('hidden'); $('#bs-bar').style.width = '100%'; $('#bs-stepLabel').textContent = ''; done = true;
+  if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'build_my_website', page_location: window.location.href });
 });
 // Coming back after sending starts a fresh form
 const prev = window.onView;
