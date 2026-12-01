@@ -8,7 +8,7 @@ const html = readFileSync(join(root, 'index.html'), 'utf8');
 let bad = 0;
 
 for (const m of html.matchAll(/(?:src|href)="(assets\/[^"]+)"/g)) {
-  if (!existsSync(join(root, m[1]))) { console.error('MISSING:', m[1]); bad++; }
+  if (!existsSync(join(root, m[1].split('?')[0]))) { console.error('MISSING:', m[1]); bad++; }
 }
 for (const f of readdirSync(join(root, 'assets/js')).filter(n => n.endsWith('.js'))) {
   try { execFileSync(process.execPath, ['--check', join(root, 'assets/js', f)], { stdio: 'pipe' }); }

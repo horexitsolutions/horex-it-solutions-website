@@ -4,12 +4,13 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
-# JS and CSS assets are content-hashed by filename convention — cache for 1 year
+# JS and CSS file names are NOT fingerprinted (same name on every deploy), so they must be
+# re-checked on each visit. must-revalidate + ETag means an unchanged file costs only a tiny 304.
 /assets/js/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/css/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 
 # Images — long cache, not immutable (logo.png may be replaced without rename)
 /assets/img/*

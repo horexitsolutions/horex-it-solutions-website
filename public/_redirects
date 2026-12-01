@@ -1,1 +1,7 @@
-/*    /index.html   200
+# Intentionally no rules.
+#
+# The old rule "/*  /index.html  200" matches /index.html itself, so Cloudflare flags it as an
+# infinite loop and ignores it ("Parsed 0 valid redirect rules").
+# It is not needed: this project has no top-level 404.html, so Cloudflare Pages automatically
+# treats it as a single-page app and serves /index.html for clean paths such as /walink or /audit.
+# Do NOT add a 404.html, or that automatic fallback switches off.
