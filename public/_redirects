@@ -1,8 +1,4 @@
-# Canonical host: send every www request to the bare domain with a permanent (301) redirect.
-# The path and query string carry over, so www.horexitsolutions.com/walink -> horexitsolutions.com/walink
-https://www.horexitsolutions.com/*  https://horexitsolutions.com/:splat  301
-http://www.horexitsolutions.com/*   https://horexitsolutions.com/:splat  301
-
+# Canonical host redirect (www -> non-www) is handled in Cloudflare Dashboard Redirect Rules.
 # Deliberately NO catch-all "/* /index.html 200" rule:
 #  - it matches /index.html itself, so Cloudflare flags it as an infinite loop and ignores it
 #  - it is not needed: with no top-level 404.html, Cloudflare Pages already serves /index.html
