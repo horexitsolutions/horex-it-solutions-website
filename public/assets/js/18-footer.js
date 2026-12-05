@@ -1,6 +1,7 @@
 /* Universal footer: one footer for every page of the site.
-   To change a link, edit it here. Use  go: 'viewName'  for a page inside the site,  url: 'https://…'  for an outside page.
-   An entry with neither is shown as plain text (no page or address has been given for it yet). */
+   Left zone: logo, short brand summary, social icons, phone and email. Right zone: four link columns.
+   To change a link, edit FOOTER below. Use  go: 'viewName'  for a page inside the site (add  scroll: 'elementId'  to land on a section),
+   or  url: 'https://…'  for an outside page. Every entry should have one of the two, so there are no dead links. */
 (function () {
   const FOOTER = {
     social: [
@@ -15,39 +16,37 @@
         { t: 'Free business tools', go: 'freetools' }, { t: 'Google review QR', go: 'qr' }, { t: 'Get a quote', go: 'quote' }] },
       { title: 'Free Tools', links: [
         { t: 'Startup Budget Planner', go: 'budgetPlanner' }, { t: 'Price & Break-Even Calculator', go: 'breakEven' }, { t: 'Business Name Generator', go: 'names' },
-        { t: 'UPI QR Standee', go: 'freetools' }, { t: 'WhatsApp Link & QR', go: 'freetools' }] },
+        { t: 'UPI QR Standee', go: 'freetools', scroll: 'ft-print-and-pay' }, { t: 'WhatsApp Link & QR', go: 'walink' }] },
       { title: 'Services', links: [
         { t: 'Custom Web Development', go: 'website' }, { t: 'Mobile Apps', go: 'app' }, { t: 'AI Chatbots', go: 'chatbot' },
-        { t: 'Technical SEO & Audits', go: 'seo' }, { t: 'UI/UX Design', go: 'services' }] },
+        { t: 'Technical SEO & Audits', go: 'seo' }, { t: 'UI/UX Design', go: 'uiux' }] },
       { title: 'Company', links: [
-        { t: 'Contact', go: 'contact' }, { t: 'Terms' }, { t: 'Privacy' }, { t: 'Refunds' }, { t: 'Shipping' }, { t: 'Disclaimer' }] }
+        { t: 'Contact', go: 'contact' }, { t: 'Terms', go: 'terms' }, { t: 'Privacy', go: 'privacy' }, { t: 'Refunds', go: 'refunds' }, { t: 'Shipping', go: 'shipping' }, { t: 'Disclaimer', go: 'disclaimer' }] }
     ]
   };
   window.HX_FOOTER = FOOTER;
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const cls = 'text-cream/80 hover:text-emerald-300 transition';
-  const link = l => l.go ? `<a href="/${l.go}" data-go="${l.go}" class="${cls}">${esc(l.t)}</a>`
+  const link = l => l.go ? `<a href="/${l.go}" data-go="${l.go}"${l.scroll ? ` data-scroll="${esc(l.scroll)}"` : ''} class="${cls}">${esc(l.t)}</a>`
     : l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" class="${cls}">${esc(l.t)}</a>`
     : `<span class="text-cream/70">${esc(l.t)}</span>`;
   const root = document.getElementById('siteFooter'); if (!root) return;
   root.innerHTML = `<div class="max-w-6xl mx-auto px-5 pt-14 pb-8">
-    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-      <div class="max-w-md">
-        <a href="/" data-go="home" class="inline-block rounded-2xl bg-cream px-4 py-2.5 shadow-lg" aria-label="Horex IT Solutions"><img id="ftLogo" alt="Horex IT Solutions" loading="lazy" width="210" height="48" class="h-12 w-auto"></a>
-        <p class="mt-4 text-lg font-extrabold text-white">Your Vision. Our Code.</p>
-        <div class="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-bold">
+    <div class="grid gap-12 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-14">
+      <div class="max-w-sm">
+        <a href="/" data-go="home" class="inline-block" aria-label="Horex IT Solutions home"><img src="assets/img/logo-footer.png" alt="Horex IT Solutions" loading="lazy" width="750" height="240" class="h-24 sm:h-28 w-auto"></a>
+        <p class="mt-5 text-cream/85 leading-relaxed">We build business websites, mobile apps and AI chatbots that help small businesses get more customers and inquiries. Based in Pali, Rajasthan, serving businesses across India.</p>
+        <ul class="mt-6 flex gap-3" aria-label="Social media">${FOOTER.social.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(s.name)}" class="w-11 h-11 rounded-full grid place-items-center text-cream bg-white/10 hover:bg-em hover:text-white hover:-translate-y-0.5 transition"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">${s.icon}</svg></a></li>`).join('')}</ul>
+        <div class="mt-6 flex flex-col items-start gap-2 text-sm font-bold">
           <a href="tel:+919414122762" class="text-emerald-300 hover:text-white transition">+91 9414122762</a>
+          <a id="ft-email-link" href="mailto:hello@horexitsolutions.com" class="text-cream/80 hover:text-emerald-300 transition break-all">hello@horexitsolutions.com</a>
           <a href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" class="text-cream/80 hover:text-emerald-300 transition">WhatsApp us</a>
-          <a id="ft-email-link" href="" class="text-cream/80 hover:text-emerald-300 transition break-all"></a>
         </div>
       </div>
-      <ul class="flex gap-3" aria-label="Social media">${FOOTER.social.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(s.name)}" class="w-11 h-11 rounded-full grid place-items-center text-cream bg-white/10 hover:bg-em hover:text-white hover:-translate-y-0.5 transition"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">${s.icon}</svg></a></li>`).join('')}</ul>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10 content-start">${FOOTER.columns.map(c => `<nav aria-label="${esc(c.title)}"><h2 class="font-extrabold text-white mb-4">${esc(c.title)}</h2><ul class="space-y-2.5 text-sm font-medium">${c.links.map(l => `<li>${link(l)}</li>`).join('')}</ul></nav>`).join('')}</div>
     </div>
-    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">${FOOTER.columns.map(c => `<nav aria-label="${esc(c.title)}"><h2 class="font-extrabold text-white mb-4">${esc(c.title)}</h2><ul class="space-y-2.5 text-sm font-medium">${c.links.map(l => `<li>${link(l)}</li>`).join('')}</ul></nav>`).join('')}</div>
-    <div class="mt-12 pt-6 text-center text-xs text-cream/65" style="box-shadow:inset 0 1px 0 rgba(250,249,246,.12)">© 2026 Horex IT Solutions. All rights reserved.</div>
+    <div class="mt-12 pt-6 text-center text-xs text-cream/65" style="box-shadow:inset 0 1px 0 rgba(250,249,246,.12)"><span data-hx-footer-note>© 2026 Horex IT Solutions. All rights reserved.</span></div>
   </div>`;
-  const hdr = document.querySelector('header img'), img = document.getElementById('ftLogo');
-  if (hdr && img) img.src = hdr.getAttribute('src');
   // Populate the email link from admin settings or the default
   function renderFooterEmail() {
     const el = document.getElementById('ft-email-link'); if (!el) return;

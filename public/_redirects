@@ -1,5 +1,11 @@
-# Canonical host redirect (www -> non-www) is handled in Cloudflare Dashboard Redirect Rules.
-# Deliberately NO catch-all "/* /index.html 200" rule:
-#  - it matches /index.html itself, so Cloudflare flags it as an infinite loop and ignores it
-#  - it is not needed: with no top-level 404.html, Cloudflare Pages already serves /index.html
-#    for clean SPA paths such as /walink, /voice, /audit. Do NOT add a 404.html, or that stops working.
+# Cloudflare Pages redirects for horexitsolutions.com
+#
+# This file intentionally contains comments only (no active rules).
+#
+# - The canonical host redirect (www -> non-www, https://horexitsolutions.com) is handled at the
+#   Cloudflare edge with a Redirect Rule in the dashboard, so no http:// or https:// rules live here.
+# - Deliberately NO catch-all "/* /index.html 200" rule:
+#     * it matches /index.html itself, so Cloudflare flags it as an infinite loop and ignores it
+#     * it is not needed: with no top-level 404.html, Cloudflare Pages already serves /index.html
+#       for clean SPA paths such as /walink, /voice, /audit, /uiux, /privacy. Do NOT add a 404.html,
+#       or that stops working.

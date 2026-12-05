@@ -1,6 +1,6 @@
 (function(){
 document.documentElement.classList.add('js');
-const SVC_GO = { 'Fast Business Websites': 'website', 'Custom Mobile Apps': 'app', 'Google Map Setup': 'gbp', 'Google Search Help': 'seo', 'Facebook & Instagram Ads': 'meta', 'Social Media Management': 'social', 'Smart Website Chatbots': 'chatbot', 'WhatsApp Auto-Reply': 'whatsapp', 'Voice Calling Assistants': 'voice', 'Automatic Lead Follow-up': 'followup', 'Easy Booking & Reminders': 'booking', 'Simple Sales Dashboards': 'dash' };
+const SVC_GO = { 'Fast Business Websites': 'website', 'Mobile Apps for Android & iOS': 'app', 'Google Maps & Business Profile': 'gbp', 'Easy-to-Use Design (UI/UX)': 'uiux', 'Website SEO & Free Audit': 'seo', 'Facebook & Instagram Ads': 'meta', 'Social Media Management': 'social', 'AI Chatbots for Website & WhatsApp': 'chatbot', 'WhatsApp Auto-Reply': 'whatsapp', 'Voice Calling Assistants': 'voice', 'Automatic Lead Follow-up': 'followup', 'Easy Booking & Reminders': 'booking', 'Simple Sales Dashboards': 'dash' };
 const check = '<svg class="shrink-0 mt-0.5" width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#E4F6EE"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#00A86B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 // Illustrations (inline SVG scenes, drawn in the page so no outside images are needed)
@@ -18,15 +18,16 @@ const grads = ['linear-gradient(135deg,#003366,#00A86B)', 'linear-gradient(135de
 
 const services = [
   ['Get Online', 'Build Trust', [
-    ['Fast Business Websites', 'Super fast, clean websites designed to build instant trust.'],
-    ['Custom Mobile Apps', 'Easy-to-use mobile apps built for your customers.'],
-    ['Google Map Setup', 'Make your business visible and trusted on Google Maps.']]],
+    ['Fast Business Websites', 'Custom websites for businesses and shops: fast, mobile-friendly and built to get inquiries.'],
+    ['Mobile Apps for Android & iOS', 'Customer booking and order apps that are easy to use.'],
+    ['Google Maps & Business Profile', 'Make your business easy to find and trusted on Google Maps.'],
+    ['Easy-to-Use Design (UI/UX)', 'Clean website and app design that helps visitors understand you and take action.']]],
   ['Get Customers', 'Grow Sales', [
-    ['Google Search Help', 'Get found on Google by people who want to buy right now.'],
+    ['Website SEO & Free Audit', 'A free website speed and SEO checkup, so people who search on Google can find you.'],
     ['Facebook & Instagram Ads', 'Ads built to bring real, interested customers to you.'],
     ['Social Media Management', 'Regular posts and updates managed completely for you.']]],
   ['Talk Automatically', 'Save Time', [
-    ['Smart Website Chatbots', 'Instant answers for visitors on your site day and night.'],
+    ['AI Chatbots for Website & WhatsApp', 'Instant answers for visitors on your site and WhatsApp, day and night.'],
     ['WhatsApp Auto-Reply', 'Automated messages and replies sent to your customers on WhatsApp.'],
     ['Voice Calling Assistants', 'Friendly automated calls to follow up with your leads.']]],
   ['Save Time', 'Make Daily Work Easy', [
@@ -65,6 +66,12 @@ tabs.querySelectorAll('.tab').forEach(t => {
   t.addEventListener('focus', () => show(i));
 });
 show(0);
+
+// FAQ accordions written directly in the page (home, services, free tools). Service pages bind their own.
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-faq-static] .faq > button'); if (!b) return;
+  b.setAttribute('aria-expanded', b.parentElement.classList.toggle('open'));
+});
 
 // Mobile menu
 const mm = document.getElementById('mobileMenu');

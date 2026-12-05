@@ -1,6 +1,6 @@
 (function () {
 const $ = s => document.querySelector(s);
-const OPTS = [['website', 'Website'], ['app', 'App'], ['gbp', 'Google Business Profile'], ['seo', 'SEO'], ['meta', 'Meta Ads'], ['social', 'Social Media'], ['chatbot', 'Chatbot'], ['whatsapp', 'WhatsApp Agent'], ['voice', 'Voice Agent'], ['followup', 'Lead Follow-up'], ['booking', 'Booking and reminders'], ['invoices', 'Invoices and payment reminders'], ['orders', 'Online orders'], ['dash', 'Dashboards']];
+const OPTS = [['website', 'Website'], ['app', 'App'], ['uiux', 'UI/UX Design'], ['gbp', 'Google Business Profile'], ['seo', 'SEO'], ['meta', 'Meta Ads'], ['social', 'Social Media'], ['chatbot', 'Chatbot'], ['whatsapp', 'WhatsApp Agent'], ['voice', 'Voice Agent'], ['followup', 'Lead Follow-up'], ['booking', 'Booking and reminders'], ['invoices', 'Invoices and payment reminders'], ['orders', 'Online orders'], ['dash', 'Dashboards']];
 const MAX = 3, sel = []; let done = false;
 const tick = '<svg class="shrink-0 mt-0.5" width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 $('#qt-badges').innerHTML = ['A reply within 1 working day', 'Takes about a minute, no payment here', 'Not sure what you need? Pick what sounds close and we will help you choose'].map(t => `<li class="flex gap-2 bg-white rounded-2xl p-3.5 soft">${tick}<span>${t}</span></li>`).join('');

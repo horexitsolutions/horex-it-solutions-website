@@ -792,7 +792,8 @@ const HI = {
 
   const views = ['home','audit','report','build','website','app','gbp','seo','meta',
     'social','chatbot','whatsapp','voice','followup','booking','dash','demo','qr',
-    'quote','services','contact','freetools','names','buildsite','budgetPlanner','breakEven','walink'];
+    'quote','services','contact','freetools','names','buildsite','budgetPlanner','breakEven','walink',
+    'uiux','terms','privacy','refunds','shipping','disclaimer'];
 
   /* path → view key: /audit → 'audit', / → 'home' */
   const PATH_MAP = { '/': 'home' };
@@ -813,63 +814,75 @@ const HI = {
   }
 
   const titles = {
-    home:         'Horex IT Solutions – Your Vision. Our Code.',
-    audit:        'Free Business Audit – Horex IT Solutions',
-    report:       'Free Business Audit Report – Horex IT Solutions',
-    build:        'Build My Business – Horex IT Solutions',
-    website:      'Website Service – Horex IT Solutions',
-    app:          'Mobile App Service – Horex IT Solutions',
-    gbp:          'Google Business Profile Service – Horex IT Solutions',
-    seo:          'Google Search SEO Service – Horex IT Solutions',
-    meta:         'Meta Ads Service – Horex IT Solutions',
-    social:       'Social Media Service – Horex IT Solutions',
-    chatbot:      'Chatbot Service – Horex IT Solutions',
-    whatsapp:     'WhatsApp Agent Service – Horex IT Solutions',
-    voice:        'Voice Agent Service – Horex IT Solutions',
-    followup:     'Lead Follow-up Service – Horex IT Solutions',
-    booking:      'Booking Reminders Service – Horex IT Solutions',
-    dash:         'Sales Dashboards Service – Horex IT Solutions',
-    demo:         'Free Demo Website – Horex IT Solutions',
-    qr:           'Free QR Poster Maker – Horex IT Solutions',
-    quote:        'Get a quote – Horex IT Solutions',
-    services:     'Services – Horex IT Solutions',
-    contact:      'Contact – Horex IT Solutions',
-    freetools:    'Free tools – Horex IT Solutions',
-    names:        'Free Business Name Ideas – Horex IT Solutions',
-    buildsite:    'Build my website – Horex IT Solutions',
-    budgetPlanner:'Startup Budget Planner – Horex IT Solutions',
-    breakEven:    'Price and Break-even Calculator – Horex IT Solutions',
-    walink:       'Free WhatsApp Link and QR Code Maker – Horex IT Solutions'
+    home: 'Custom Business Websites & Mobile Apps | Horex IT Solutions',
+    audit: 'Free Website SEO & Speed Checkup | Horex IT Solutions',
+    report: 'Your Free Business Audit Report | Horex IT Solutions',
+    build: 'Start a New Business Online | Horex IT Solutions',
+    website: 'Custom Website Development for Business | Horex IT Solutions',
+    app: 'Android & iOS App Development | Horex IT Solutions',
+    gbp: 'Google Maps & Business Profile Setup | Horex IT Solutions',
+    seo: 'Technical SEO & Website Audit | Horex IT Solutions',
+    meta: 'Facebook & Instagram Ads for Business | Horex IT Solutions',
+    social: 'Social Media Management for Business | Horex IT Solutions',
+    chatbot: 'AI Chatbot for Website & WhatsApp | Horex IT Solutions',
+    whatsapp: 'WhatsApp Auto-Reply & Automation | Horex IT Solutions',
+    voice: 'AI Voice Calling Agent for Leads | Horex IT Solutions',
+    followup: 'Automatic Lead Follow-up for Business | Horex IT Solutions',
+    booking: 'Online Booking & Appointment Reminders | Horex IT Solutions',
+    dash: 'Simple Sales & Lead Dashboard | Horex IT Solutions',
+    uiux: 'UI/UX Design for Websites & Apps | Horex IT Solutions',
+    demo: 'Free Demo Website for Your Business | Horex IT Solutions',
+    qr: 'Free Google Review QR Poster Maker | Horex IT Solutions',
+    quote: 'Get a Free Quote: Website, App or Chatbot | Horex IT Solutions',
+    services: 'Website, App, SEO & AI Chatbot Services | Horex IT Solutions',
+    contact: 'Contact Us: Call, WhatsApp or Email | Horex IT Solutions',
+    freetools: 'Free Online Tools for Business Owners | Horex IT Solutions',
+    names: 'Free Business Name Generator | Horex IT Solutions',
+    buildsite: 'Get Your Business Website Built | Horex IT Solutions',
+    budgetPlanner: 'Free Startup Budget Planner | Horex IT Solutions',
+    breakEven: 'Free Price & Break-Even Calculator | Horex IT Solutions',
+    walink: 'Free WhatsApp Link & QR Code Maker | Horex IT Solutions',
+    terms: 'Terms of Service | Horex IT Solutions',
+    privacy: 'Privacy Policy | Horex IT Solutions',
+    refunds: 'Refund & Cancellation Policy | Horex IT Solutions',
+    shipping: 'Shipping & Delivery Policy | Horex IT Solutions',
+    disclaimer: 'Disclaimer | Horex IT Solutions'
   };
 
   const descs = {
-    home:         'Horex IT Solutions builds websites, apps, and AI systems for businesses in Pali, Rajasthan, India — helping you get more customers online.',
-    audit:        'Get a free business audit for your company in Pali, Rajasthan. We score your Google presence, website, and competitors in about two minutes.',
-    report:       'Your free business audit report from Horex IT Solutions — see your Google visibility score, what competitors are doing, and what to fix first.',
-    build:        'Starting a new business? Horex IT Solutions builds your complete website, app, and digital setup in Pali, Rajasthan. Free quote, written price first.',
-    website:      'Fast, trust-building business websites for shops, clinics, startups, and service firms in India. See a free demo before you commit.',
-    app:          'Custom Android and iOS mobile apps built for your customers. Full source-code ownership. Horex IT Solutions, Pali, Rajasthan.',
-    gbp:          'Get your Google Business Profile verified and optimised so local buyers in Pali and Rajasthan find you first on Google Maps.',
-    seo:          'High-intent Google Search SEO for Indian businesses — keyword research, technical fixes, and monthly ranking reports. Horex IT Solutions.',
-    meta:         'Targeted Meta (Facebook and Instagram) ad campaigns built to bring qualified leads and sales. Horex IT Solutions, Pali, Rajasthan.',
-    social:       'Consistent Instagram, Facebook, and LinkedIn posts planned and published for your business by Horex IT Solutions every month.',
-    chatbot:      'AI chatbot trained on your business data — qualifies leads and answers customer questions on your site 24/7. Horex IT Solutions.',
-    whatsapp:     'WhatsApp automation that replies, guides, and books customers for you instantly. Horex IT Solutions, Pali, Rajasthan, India.',
-    voice:        'Human-like voice AI agents that call, qualify, and follow up with your leads in English or Hindi. Horex IT Solutions.',
-    followup:     'Automatic lead follow-up sequences so every enquiry gets a reply without you chasing. Horex IT Solutions, Pali, Rajasthan.',
-    booking:      'Online booking with automated SMS and WhatsApp reminders — no more no-shows. Horex IT Solutions, Pali, Rajasthan.',
-    dash:         'Real-time sales dashboards showing your leads, revenue, and pipeline on one screen. Horex IT Solutions, Pali, Rajasthan.',
-    demo:         'Get a free demo website for your business in minutes — just share a few details. No commitment. Horex IT Solutions, Pali, Rajasthan.',
-    qr:           'Make a free Google review QR poster for your shop or clinic. Customers scan and leave a 5-star review instantly. No login needed.',
-    quote:        'Get a written quote for a website, app, or AI system from Horex IT Solutions. We reply within 1 working day. No payment here.',
-    services:     'Websites, apps, SEO, Meta ads, AI chatbots, WhatsApp agents, and more — ten digital services for growing businesses. Horex IT Solutions.',
-    contact:      'Contact Horex IT Solutions in Pali, Rajasthan. Call or WhatsApp +91 9414122762, email hello@horexitsolutions.com, or fill the form.',
-    freetools:    'Free business tools — QR poster maker, budget planner, break-even calculator, name ideas generator, and more. No login, no fees.',
-    names:        'Free business name ideas generator — get English or Hindi name ideas and check each one with a Google, Maps, Instagram, and domain checklist.',
-    buildsite:    'Tell us about your business and we build your website for free. You pay only to put it on your own domain. Horex IT Solutions, Pali.',
-    budgetPlanner:'Free startup budget planner — list your costs, see how much money you need to start, and print a one-page budget. No login.',
-    breakEven:    'Free price and break-even calculator — find your margin, your cost per unit, and how many sales you need each month. No login.',
-    walink:       'Free WhatsApp chat link and QR code maker — type your number, copy the link, download the QR. Made on your phone. Nothing is saved. No login.'
+    home: 'Business website banwana ya mobile app banwana hai? Horex IT Solutions builds custom websites, Android & iOS apps and AI chatbots for more customer inquiries.',
+    audit: 'Free website SEO and speed checkup: see how customers find you on Google, how you compare with nearby competitors, and what to fix first. Takes two minutes.',
+    report: 'Your free business audit report from Horex IT Solutions: your Google visibility score, what competitors do better, and what to fix first.',
+    build: 'Starting a new business? Horex IT Solutions builds your website, Google listing and online setup in simple steps. Free quote, written price first.',
+    website: 'Custom website development for businesses and shops: fast, mobile-friendly websites and landing pages that get inquiries. See a free demo website first.',
+    app: 'Mobile app development for businesses: Android and iOS apps for customer booking and orders. Full source code ownership. Horex IT Solutions, Pali, Rajasthan.',
+    gbp: 'Get found on Google Maps. We set up, verify and improve your Google Business Profile so nearby customers can call you and visit your shop or clinic.',
+    seo: 'Free website SEO and speed checkup, plus fixes that help your business show up better on Google Search and Google Maps. Simple reports, no jargon.',
+    meta: 'Facebook and Instagram ads for local businesses, built to bring calls, WhatsApp chats and enquiries. Horex IT Solutions, Pali, Rajasthan.',
+    social: 'Regular Instagram, Facebook and LinkedIn posts planned, designed and published for your business every month, after your approval.',
+    chatbot: 'AI chatbots for your website and WhatsApp that reply to customers automatically, collect inquiries and save you time. Hindi and English supported.',
+    whatsapp: 'WhatsApp auto-reply that answers customers in seconds, shows menus for prices and bookings, and hands real leads to you. Horex IT Solutions.',
+    voice: 'AI voice calling agent that calls your new leads, asks simple questions in Hindi or English, and sends you the answers. Horex IT Solutions.',
+    followup: 'Automatic replies and follow-up messages so every customer enquiry gets an answer, without you chasing. Horex IT Solutions, Pali, Rajasthan.',
+    booking: 'Online booking for clinics, salons and services, with automatic SMS and WhatsApp reminders that reduce missed appointments.',
+    dash: 'One simple dashboard for your daily sales and customer enquiries, on your phone or laptop. Built by Horex IT Solutions.',
+    uiux: 'Clean, easy-to-use website and app design that helps visitors understand your offer quickly and call, book or enquire. Horex IT Solutions.',
+    demo: 'Get a free demo website for your business in minutes. Share a few details and see a sample before you decide. No commitment.',
+    qr: 'Make a free Google review QR poster for your shop or clinic. Customers scan and leave a review in seconds. No login needed.',
+    quote: 'Get a written quote for a website, mobile app, UI/UX design or AI chatbot from Horex IT Solutions. We reply within 1 working day. No payment here.',
+    services: 'Custom websites, Android & iOS apps, UI/UX design, SEO, Google Maps setup, AI chatbots and WhatsApp automation for small businesses and startups in India.',
+    contact: 'Contact Horex IT Solutions in Pali, Rajasthan. Call or WhatsApp +91 9414122762, email hello@horexitsolutions.com, or send the short form.',
+    freetools: 'Free online tools for business owners: Startup Budget Planner, Price & Break-Even Calculator, Business Name Generator, UPI QR Standee, WhatsApp Link & QR.',
+    names: 'Free business name generator with English and Hindi name ideas, plus a simple checklist for Google, Maps, Instagram and domain names.',
+    buildsite: 'Tell us about your business and we build your website for free. You pay only to put it on your own domain. Horex IT Solutions, Pali.',
+    budgetPlanner: 'Free startup budget planner: list your costs, see how much money you need to start, and print a one-page budget. No login.',
+    breakEven: 'Free price and break-even calculator: find your margin, cost per unit, and how many sales you need each month. No login.',
+    walink: 'Free WhatsApp chat link and QR code maker. Type your number, copy the link, download the QR. Made on your phone, nothing saved, no login.',
+    terms: 'Terms of service for using the Horex IT Solutions website and our website, app, SEO and AI chatbot services.',
+    privacy: 'How Horex IT Solutions collects, uses and protects the details you share through our forms and website, including analytics and your choices.',
+    refunds: 'Refund and cancellation policy for Horex IT Solutions services: how quotes, advance payments, cancellations and refunds are handled.',
+    shipping: 'Shipping and delivery policy of Horex IT Solutions: we deliver digital work online, with no physical goods shipped.',
+    disclaimer: 'Disclaimer for the Horex IT Solutions website and free tools: estimates, audit scores and tool results are guidance, not guarantees.'
   };
 
   /* Cached head elements for fast per-route updates */
@@ -878,6 +891,9 @@ const HI = {
   var _ogTitle   = document.querySelector('meta[property="og:title"]');
   var _ogDesc    = document.querySelector('meta[property="og:description"]');
   var _ogUrl     = document.querySelector('meta[property="og:url"]');
+  var _robots    = document.querySelector('meta[name="robots"]');
+  var _twTitle   = document.querySelector('meta[name="twitter:title"]');
+  var _twDesc    = document.querySelector('meta[name="twitter:description"]');
 
   function updateHead(v) {
     var path  = viewToPath(v);
@@ -890,6 +906,10 @@ const HI = {
     if (_ogTitle)   _ogTitle.content   = title;
     if (_ogDesc)    _ogDesc.content    = desc;
     if (_ogUrl)     _ogUrl.content     = url;
+    if (_twTitle)   _twTitle.content   = title;
+    if (_twDesc)    _twDesc.content    = desc;
+    /* the audit report is personal to each visitor, so keep it out of search results */
+    if (_robots)    _robots.content    = v === 'report' ? 'noindex, follow' : 'index, follow, max-image-preview:large';
   }
 
   function fireGA(path) {
