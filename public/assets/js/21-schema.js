@@ -105,7 +105,7 @@
         description: what,
         url: pageUrl,
         provider: { '@id': ORG_ID },
-        areaServed: { '@type': 'Country', name: 'India' },
+        areaServed: [{ '@type': 'AdministrativeArea', name: 'Rajasthan' }, { '@type': 'Country', name: 'India' }],
         availableLanguage: ['English', 'Hindi']
       });
     }

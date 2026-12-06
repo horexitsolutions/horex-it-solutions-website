@@ -35,7 +35,7 @@
     <div class="grid gap-12 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-14">
       <div class="max-w-sm">
         <a href="/" data-go="home" class="inline-block rounded-2xl bg-cream px-4 py-2 shadow-[0_6px_24px_rgba(0,0,0,.25)]" aria-label="Horex IT Solutions home"><img src="assets/img/logo-footer.png" alt="Horex IT Solutions" loading="lazy" width="750" height="240" class="block h-20 sm:h-24 w-auto"></a>
-        <p class="mt-5 text-cream/85 leading-relaxed">We build business websites, mobile apps and AI chatbots that help small businesses get more customers and inquiries. Based in Pali, Rajasthan, serving businesses across India.</p>
+        <p class="mt-5 text-cream/85 leading-relaxed">We build business websites, mobile apps and AI chatbots that help small businesses get more customers and inquiries. Based in Pali, Rajasthan, serving businesses across Rajasthan and India.</p>
         <ul class="mt-6 flex gap-3" aria-label="Social media">${FOOTER.social.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(s.name)}" class="w-11 h-11 rounded-full grid place-items-center text-cream bg-white/10 hover:bg-em hover:text-white hover:-translate-y-0.5 transition"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">${s.icon}</svg></a></li>`).join('')}</ul>
         <div class="mt-6 flex flex-col items-start gap-2 text-sm font-bold">
           <a href="tel:+919414122762" class="text-emerald-300 hover:text-white transition">+91 9414122762</a>
