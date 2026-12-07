@@ -7,7 +7,7 @@ const LISTS = [
   ['Startup budget planner', 'Start costs, monthly costs, total and how long your money lasts. Print it on one page.', 'budgetPlanner'],
   ['Price and break-even calculator', 'What you keep per sale, your margin and the sales you need to break even.', 'breakEven'],
   ['WhatsApp link and QR', 'A click-to-chat link and a QR code from your own number. Nothing is saved.', 'walink'],
-  ['One-page business plan', 'Eight guided questions, then print or save one clear page. No forecasts.', null],
+  ['One-page business plan', 'Eight guided questions, then print or save one clear page. No forecasts.', 'businessPlan'],
   ['Bio and caption generator', 'Instagram bio, Google description and five captions for your kind of business.', null],
   ['Google review reply writer', 'Paste a review, get three polite replies. English or Hindi.', null],
   ['Business starter checklist', 'Eight steps from idea to first customers. Your ticks stay on your phone.', null]]],

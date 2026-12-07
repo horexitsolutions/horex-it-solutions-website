@@ -22,3 +22,27 @@
     body.bp-printing #bp-sheet,body.bp-printing #bp-sheet *{visibility:visible!important}
     body.bp-printing #bp-sheet{display:block!important;position:absolute;left:0;top:0;width:100%;padding:24px;color:#003366;background:#fff}
   }
+
+/* ---- One-page business plan (/businessPlan): printout shown only when printing ---- */
+.pl-sheet{display:none}
+@page pl{size:A4;margin:10mm}
+@media print{
+  body.pl-printing{background:#fff!important}
+  body.pl-printing>*{display:none!important}
+  body.pl-printing>#pl-sheet{display:block!important;page:pl;color:#003366;background:#fff;font-family:'Plus Jakarta Sans','Noto Sans Devanagari',Arial,sans-serif;font-size:11px;line-height:1.4;max-height:276mm;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #pl-sheet.pl-sm{font-size:9.5px}
+  #pl-sheet .pl-head{border-bottom:3px solid #00A86B;padding-bottom:6px;margin-bottom:10px}
+  #pl-sheet .pl-head h1{margin:0;font-size:22px;font-weight:800;color:#003366}
+  #pl-sheet .pl-head p{margin:3px 0 0;font-size:11px;color:#3D5675}
+  #pl-sheet .pl-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px}
+  #pl-sheet .pl-b{border:1.2px solid #b9c7d6;border-radius:8px;padding:7px 9px;break-inside:avoid;page-break-inside:avoid;min-height:84px}
+  #pl-sheet .pl-b h3{margin:0 0 4px;font-size:12px;font-weight:800;color:#003366}
+  #pl-sheet .pl-b h3 span{color:#00A86B}
+  #pl-sheet .pl-t{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+  #pl-sheet .pl-ln{height:17px;border-bottom:1px solid #c9d4e0}
+  #pl-sheet .pl-m{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;border-bottom:1px solid #c9d4e0;padding:5px 0 2px;min-height:20px}
+  #pl-sheet .pl-m span{color:#3D5675}
+  #pl-sheet .pl-s{margin:0;padding-left:18px}
+  #pl-sheet .pl-s li{min-height:19px;border-bottom:1px solid #c9d4e0;overflow-wrap:anywhere}
+  #pl-sheet .pl-foot{margin:9px 0 0;font-size:9px;color:#3D5675}
+}

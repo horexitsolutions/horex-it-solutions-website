@@ -15,7 +15,7 @@
         { t: 'Free audit', go: 'audit' }, { t: 'Services', go: 'services' }, { t: 'Free demo website', go: 'demo' },
         { t: 'Free business tools', go: 'freetools' }, { t: 'Google review QR', go: 'qr' }, { t: 'Get a quote', go: 'quote' }] },
       { title: 'Free Tools', links: [
-        { t: 'Startup Budget Planner', go: 'budgetPlanner' }, { t: 'Price & Break-Even Calculator', go: 'breakEven' }, { t: 'Business Name Generator', go: 'names' },
+        { t: 'Startup Budget Planner', go: 'budgetPlanner' }, { t: 'Price & Break-Even Calculator', go: 'breakEven' }, { t: 'Business Name Generator', go: 'names' }, { t: 'One-Page Business Plan', go: 'businessPlan' },
         { t: 'UPI QR Standee', go: 'freetools', scroll: 'ft-print-and-pay' }, { t: 'WhatsApp Link & QR', go: 'walink' }] },
       { title: 'Services', links: [
         { t: 'Custom Web Development', go: 'website' }, { t: 'Mobile Apps', go: 'app' }, { t: 'AI Chatbots', go: 'chatbot' },

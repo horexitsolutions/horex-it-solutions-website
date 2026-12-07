@@ -37,7 +37,7 @@
     uiux:     ['UI/UX Design for Websites and Apps', 'UI/UX design']
   };
 
-  var PATHS = { home: '/', budgetPlanner: '/budgetPlanner', breakEven: '/breakEven' };
+  var PATHS = { home: '/', budgetPlanner: '/budgetPlanner', breakEven: '/breakEven', businessPlan: '/businessPlan' };
   function urlFor(v) { return SITE + (PATHS[v] || '/' + v).replace(/^\/$/, '/'); }
 
   /* ── helpers ─────────────────────────────────────────────── */

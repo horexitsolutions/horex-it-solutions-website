@@ -792,7 +792,7 @@ const HI = {
 
   const views = ['home','audit','report','build','website','app','gbp','seo','meta',
     'social','chatbot','whatsapp','voice','followup','booking','dash','demo','qr',
-    'quote','services','contact','freetools','names','buildsite','budgetPlanner','breakEven','walink',
+    'quote','services','contact','freetools','names','buildsite','budgetPlanner','breakEven','businessPlan','walink',
     'uiux','terms','privacy','refunds','shipping','disclaimer'];
 
   /* path → view key: /audit → 'audit', / → 'home' */
@@ -801,6 +801,7 @@ const HI = {
   /* camelCase views need a kebab path mapping */
   PATH_MAP['/budgetplanner'] = 'budgetPlanner';
   PATH_MAP['/breakeven']     = 'breakEven';
+  PATH_MAP['/businessplan']  = 'businessPlan';
   PATH_MAP['/buildsite']     = 'buildsite';
   PATH_MAP['/walink']        = 'walink';
 
@@ -841,6 +842,7 @@ const HI = {
     buildsite: 'Get Your Business Website Built | Horex IT Solutions',
     budgetPlanner: 'Free Startup Budget Planner | Horex IT Solutions',
     breakEven: 'Free Price & Break-Even Calculator | Horex IT Solutions',
+    businessPlan: 'Free One-Page Business Plan Template | Horex IT Solutions',
     walink: 'Free WhatsApp Link & QR Code Maker | Horex IT Solutions',
     terms: 'Terms of Service | Horex IT Solutions',
     privacy: 'Privacy Policy | Horex IT Solutions',
@@ -877,6 +879,7 @@ const HI = {
     buildsite: 'Tell us about your business and we build your website for free. You pay only to put it on your own domain. Horex IT Solutions, Pali.',
     budgetPlanner: 'Free startup budget planner: list your costs, see how much money you need to start, and print a one-page budget. No login.',
     breakEven: 'Free price and break-even calculator: find your margin, cost per unit, and how many sales you need each month. No login.',
+    businessPlan: 'Free one-page business plan template in English and Hindi: answer 8 simple questions, then print or save one page. Stays on your device. No login.',
     walink: 'Free WhatsApp chat link and QR code maker. Type your number, copy the link, download the QR. Made on your phone, nothing saved, no login.',
     terms: 'Terms of service for using the Horex IT Solutions website and our website, app, SEO and AI chatbot services.',
     privacy: 'How Horex IT Solutions collects, uses and protects the details you share through our forms and website, including analytics and your choices.',
