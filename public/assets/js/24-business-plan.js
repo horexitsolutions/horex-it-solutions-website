@@ -161,7 +161,6 @@
   </div>
  </div></main>`;
     shown = window.LANG || 'en';
-    sheet();
   }
 
   /* ---------- the printed page ---------- */
@@ -189,7 +188,8 @@
   /* ---------- printing ---------- */
   let printing = false;
   const on = () => { if (printing) return; printing = true; sheet(); document.body.classList.add('pl-printing'); };
-  const off = () => { printing = false; document.body.classList.remove('pl-printing'); };
+  /* The printout is built only while printing and emptied afterwards, so no print text can ever sit in the page on screen. */
+  const off = () => { printing = false; document.body.classList.remove('pl-printing'); const el = document.getElementById('pl-sheet'); if (el) el.innerHTML = ''; };
   window.addEventListener('beforeprint', () => { if (!root.classList.contains('hidden')) on(); });
   window.addEventListener('afterprint', off);
   function doPrint() { on(); setTimeout(off, 60000); try { window.print(); } catch (e) { off(); } }
@@ -197,7 +197,7 @@
   /* ---------- events (delegated, set up once) ---------- */
   root.addEventListener('input', e => {
     const f = e.target.dataset && e.target.dataset.f; if (!f) return;
-    set(f, e.target.value); save(); sheet();
+    set(f, e.target.value); save();
   });
   root.addEventListener('click', async e => {
     const lb = e.target.closest('[data-lang]');

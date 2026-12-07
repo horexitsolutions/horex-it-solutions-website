@@ -7,7 +7,7 @@
 
    USE (from the repo root, needs Node 18+ and Playwright):
      npm i -D playwright && npx playwright install chromium
-     node scripts/prerender.js            -> qr, dash, followup
+     node scripts/prerender.js            -> qr, dash, followup, businessPlan
      node scripts/prerender.js seo gbp    -> only those routes
      node scripts/prerender.js all        -> every route in sitemap.xml except home
    RE-RUN it after you edit a page's content, title or description, then commit the generated public/<route>.html files.
@@ -15,7 +15,7 @@
 const fs = require('fs'), path = require('path'), http = require('http');
 const { chromium } = require('playwright');
 const PUB = path.join(__dirname, '..', 'public');
-const DEFAULT = ['qr', 'dash', 'followup'];
+const DEFAULT = ['qr', 'dash', 'followup', 'businessPlan'];
 let routes = process.argv.slice(2);
 if (routes[0] === 'all') routes = [...fs.readFileSync(path.join(PUB, 'sitemap.xml'), 'utf8').matchAll(/<loc>https:\/\/horexitsolutions\.com\/([^<]+)<\/loc>/g)].map(m => m[1]);
 if (!routes.length) routes = DEFAULT;
@@ -59,13 +59,15 @@ const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g,
     rep(/<meta name="twitter:title" content="[^"]*">/, '<meta name="twitter:title" content="' + attr(d.title) + '">');
     rep(/<meta name="twitter:description" content="[^"]*">/, '<meta name="twitter:description" content="' + attr(d.desc) + '">');
     const ld = d.schema.map(s => '<script type="application/ld+json" id="' + s.id.replace('schema-', 'schema-') + '">' + s.json + '</script>\n').join('');
-    rep(/(<link rel="stylesheet" href="assets\/css\/styles\.css[^>]*>)/, ld + '$1');
+    { const m = out.match(/<link rel="stylesheet" href="assets\/css\/styles\.css[^>]*>/); if (!m) throw new Error('styles.css link not found'); out = out.replace(m[0], () => ld + m[0]); }
     /* show this route's view, hide home (JavaScript still takes over on load) */
     rep(/<div id="view-home">/, '<div id="view-home" class="hidden">');
     const start = out.indexOf('<div id="view-' + v + '"'); if (start < 0) throw new Error('no view-' + v);
     const next = out.indexOf('<div id="view-', start + 10);
     const end = next > 0 ? next : out.indexOf('</div>', start) + 6;
     out = out.slice(0, start) + '<div id="view-' + v + '">' + d.html + '</div>\n' + out.slice(end);
+    /* the business-plan printout must stay empty and hidden in every snapshot */
+    out = out.replace(/<div id="pl-sheet"[^>]*>[\s\S]*?<\/div>/, '<div id="pl-sheet" class="pl-sheet" hidden aria-hidden="true" style="display:none"></div>');
     fs.writeFileSync(path.join(PUB, v + '.html'), out);
     console.log('wrote public/' + v + '.html  |  ' + d.canonical + '  |  ' + d.title);
     await page.close();

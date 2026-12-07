@@ -24,7 +24,7 @@
   }
 
 /* ---- One-page business plan (/businessPlan): printout shown only when printing ---- */
-.pl-sheet{display:none}
+.pl-sheet,.pl-sheet[hidden]{display:none}
 @page pl{size:A4;margin:10mm}
 @media print{
   body.pl-printing{background:#fff!important}
