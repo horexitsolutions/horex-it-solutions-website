@@ -89,107 +89,297 @@
 </header>
 <a id="waFloat" href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +91 9414122762" class="fixed bottom-5 right-5 z-40 btn flex items-center gap-2 bg-em hover:bg-em2 text-white font-extrabold px-4 sm:px-5 py-3.5 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.25),0_20px_40px_-12px_rgba(0,51,102,.5)]"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.8-2-1-1 .8a4.5 4.5 0 0 1-2.2-2.2l.8-1-1-2L9 8.5z" fill="#fff" stroke="none"/></svg><span class="hidden sm:inline">WhatsApp us</span></a>
 
-<div id="view-home"><main id="top">
+<div id="view-home"><style>#view-home{--hn:#001F5B;--hn2:#0A3280;--he:#009A49;--he2:#007A3A;--hbg:#F7F9FC;--hbg2:#F4F7F5;--hmint:#E6F4EC;--hsl:#3D5675;--hl:rgba(0,31,91,.1);--hease:cubic-bezier(.22,1,.36,1);position:relative;isolation:isolate;overflow-x:clip;color:var(--hn);background:var(--hbg)}
+#view-home *{box-sizing:border-box}
+#view-home .hm-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(60% 38% at 88% 2%,rgba(0,154,73,.10),transparent 70%),radial-gradient(52% 34% at 4% 14%,rgba(0,31,91,.07),transparent 70%),linear-gradient(180deg,#F7F9FC 0,#F4F7F5 38%,#F7F9FC 70%,#F4F7F5 100%)}
+#view-home .hm-bg::before{content:"";position:absolute;inset:0;opacity:.9;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='78' height='136'%3E%3Cpath d='M39 3 75 24v42L39 87 3 66V24zM39 87v46M3 111l36-21 36 21' fill='none' stroke='%23001F5B' stroke-opacity='.055' stroke-width='1.2'/%3E%3C/svg%3E"),linear-gradient(rgba(0,31,91,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,31,91,.035) 1px,transparent 1px);background-size:78px 136px,72px 72px,72px 72px;-webkit-mask-image:linear-gradient(180deg,#000 0,rgba(0,0,0,.55) 60%,#000);mask-image:linear-gradient(180deg,#000 0,rgba(0,0,0,.55) 60%,#000)}
+#view-home .hm-w{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+#view-home .hm-sec{padding:4.5rem 0;position:relative}
+#view-home .hm-alt{background:linear-gradient(180deg,rgba(244,247,245,.92),rgba(230,244,236,.55));border-top:1px solid var(--hl);border-bottom:1px solid var(--hl)}
+#view-home .hm-eb{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--he2)}
+#view-home .hm-eb::before{content:"";width:16px;height:16px;background:var(--he);clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%)}
+#view-home h1,#view-home h2,#view-home h3{color:var(--hn);letter-spacing:-.02em}
+#view-home .hm-h2{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:800;line-height:1.15;margin-top:.7rem;text-wrap:balance}
+#view-home .hm-lead{margin:.9rem auto 0;max-width:46rem;color:var(--hsl);font-size:1.06rem;line-height:1.65}
+#view-home .hm-c{text-align:center}
+#view-home .hm-c .hm-eb{justify-content:center}
+/* masked line reveal */
+#view-home .hm-ln{display:block;overflow:hidden;padding:.02em 0 .14em;margin-bottom:-.08em}
+#view-home .hm-li{display:block;transition:transform 1.1s var(--hease)}
+.js #view-home [data-hm-m] .hm-li{transform:translateY(112%)}
+.js #view-home [data-hm-m].m-in .hm-li{transform:none}
+#view-home h1 .hm-ln:nth-child(2) .hm-li{transition-delay:.12s}#view-home h1 .hm-ln:nth-child(3) .hm-li{transition-delay:.24s}
+/* entrance */
+.js #view-home .hm-rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--hease),transform 1.1s var(--hease);transition-delay:var(--rd,0s)}
+.js #view-home .hm-rv.in{opacity:1;transform:none}
+/* surfaces */
+#view-home .hm-card{background:#fff;border:1px solid var(--hl);border-radius:20px;box-shadow:0 1px 2px rgba(0,31,91,.05),0 18px 40px -26px rgba(0,31,91,.38);transition:transform .45s var(--hease),box-shadow .45s var(--hease),border-color .45s var(--hease)}
+#view-home .hm-card:hover{transform:translateY(-6px);border-color:rgba(0,154,73,.55);box-shadow:0 0 0 3px rgba(0,154,73,.14),0 30px 50px -24px rgba(0,31,91,.42)}
+#view-home .hm-btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;border-radius:999px;padding:.8rem 1.5rem;background:var(--he);color:#fff;transition:transform .35s var(--hease),box-shadow .35s var(--hease),background .3s}
+#view-home .hm-btn:hover{background:var(--he2);transform:translateY(-3px);box-shadow:0 14px 26px -12px rgba(0,154,73,.7)}
+#view-home .hm-btn.ghost{background:#fff;color:var(--hn);border:1.5px solid var(--hn)}
+#view-home .hm-btn.ghost:hover{background:var(--hn);color:#fff}
+#view-home .chip{border-color:var(--hl);color:var(--hn)}#view-home .chip:hover{border-color:var(--he)}
+#view-home :focus-visible{outline:3px solid var(--he);outline-offset:3px}
+/* hero */
+#view-home #demos{padding:3.2rem 0 3rem}
+#view-home .hm-hero{display:grid;gap:2.5rem;align-items:center}
+@media(min-width:1024px){#view-home .hm-hero{grid-template-columns:1.2fr .8fr}}
+#view-home h1{font-size:clamp(2.05rem,3.4vw + .4rem,2.9rem);font-weight:800;line-height:1.12;margin-top:1rem}
+#view-home h1 em{font-style:normal;color:var(--he)}
+#view-home .hm-hl{margin-top:1.1rem;font-size:1.08rem;line-height:1.7;color:var(--hsl);max-width:40rem}
+#view-home .hm-paths{display:grid;gap:1rem;margin-top:1.6rem}
+@media(min-width:640px){#view-home .hm-paths{grid-template-columns:1fr 1fr}}
+#view-home .hm-path{padding:1.3rem;display:flex;flex-direction:column;gap:.85rem}
+#view-home .hm-path .tag{align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:.06em;padding:.25rem .7rem;border-radius:999px;background:var(--hmint);color:var(--he2)}
+#view-home .hm-path p{font-weight:600;line-height:1.5}
+#view-home .hm-path .hm-btn{align-self:flex-start;margin-top:auto}
+#view-home .hm-path.p2{background:linear-gradient(150deg,var(--hn),var(--hn2));border-color:transparent}
+#view-home .hm-path.p2 p{color:#fff}#view-home .hm-path.p2 .tag{background:var(--he);color:#fff}
+#view-home .hm-kps{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;margin-top:1.2rem}
+@media(min-width:640px){#view-home .hm-kps{grid-template-columns:repeat(4,1fr)}}
+#view-home .hm-kp{background:rgba(255,255,255,.85);border:1px solid var(--hl);border-radius:16px;padding:.7rem .9rem}
+#view-home .hm-kp b{display:block;font-size:1.4rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}
+#view-home .hm-kp small{display:block;color:var(--hsl);font-weight:600;font-size:.75rem;line-height:1.3}
+#view-home .hm-cities{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem;padding:0;list-style:none}
+#view-home .hm-cities li{background:#fff;border:1px solid var(--hl);border-radius:999px;padding:.3rem .85rem;font-weight:700;font-size:.82rem;transition:transform .3s var(--hease),border-color .3s}
+#view-home .hm-cities li:first-child{background:var(--hn);color:#fff;border-color:var(--hn)}
+#view-home .hm-cities li:hover{transform:translateY(-2px);border-color:var(--he)}
+/* hero scene */
+#view-home .hm-scene{position:relative;min-height:470px;--mx:0;--my:0;max-width:30rem;margin:0 auto;width:100%}
+#view-home .hm-ly{position:absolute;transform:translate3d(calc(var(--mx)*var(--dx,0)*1px),calc(var(--my)*var(--dx,0)*1px),0);will-change:transform}
+#view-home .hm-back{inset:5% 0 0 8%;--dx:8;border-radius:26px;background:linear-gradient(160deg,#fff,var(--hmint));border:1px solid var(--hl);box-shadow:0 30px 60px -34px rgba(0,31,91,.45);overflow:hidden}
+#view-home .hm-back svg.hx{position:absolute;right:-30px;top:-20px;opacity:.9}
+#view-home .hm-hexline{stroke-dasharray:240;stroke-dashoffset:240;animation:hmdraw 2.2s var(--hease) .5s forwards}
+@keyframes hmdraw{to{stroke-dashoffset:0}}
+#view-home .hm-bars{position:absolute;left:14%;right:6%;bottom:6%;height:46%;display:flex;align-items:flex-end;gap:10px}
+#view-home .hm-bars i{flex:1;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#35c47a,var(--he));transform-origin:bottom;transform:scaleY(.12);transition:transform 1.3s var(--hease)}
+#view-home .hm-bars i:nth-child(even){background:linear-gradient(180deg,var(--hn2),var(--hn))}
+#view-home .hm-scene.in .hm-bars i{transform:scaleY(var(--h))}
+#view-home .hm-as{left:0;top:0;width:min(21.5rem,92%);--dx:-14;z-index:2;padding:1.05rem;transition:opacity .5s var(--hease)}
+#view-home .hm-as-h{display:flex;align-items:center;gap:.7rem}
+#view-home .hm-av{width:38px;height:38px;border-radius:50%;background:var(--hn);color:#fff;font-weight:800;display:grid;place-items:center}
+#view-home .hm-as-h b{display:block;line-height:1.2}
+#view-home .hm-as-h small{display:flex;align-items:center;gap:.35rem;color:var(--he2);font-weight:700;font-size:.72rem}
+#view-home .hm-as-h small::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--he);box-shadow:0 0 0 4px rgba(0,154,73,.18)}
+#view-home .hm-pl{margin-left:auto;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--hl);background:#fff;color:var(--hn);font-size:.68rem;display:grid;place-items:center;cursor:pointer;transition:transform .45s var(--hease),border-color .3s,background .3s}
+#view-home .hm-pl:hover{border-color:var(--he);background:var(--hmint);transform:scale(1.08)}
+#view-home .hm-stp{display:flex;gap:.35rem;margin:.8rem 0 0;padding:0;list-style:none}
+#view-home .hm-stp li{flex:1}
+#view-home .hm-stp button{width:100%;font:inherit;font-size:.64rem;font-weight:800;color:var(--hsl);background:none;border:0;padding:.5rem 0 0;cursor:pointer;position:relative;opacity:.6;transition:opacity .3s,color .3s}
+#view-home .hm-stp button::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:3px;background:rgba(0,31,91,.12);transition:background .4s}
+#view-home .hm-stp button.on,#view-home .hm-stp button.done{opacity:1;color:var(--hn)}
+#view-home .hm-stp button.on::before,#view-home .hm-stp button.done::before{background:var(--he)}
+#view-home #chat{margin-top:.5rem;min-height:236px;display:flex;flex-direction:column;gap:.6rem;background:var(--hbg2);border-radius:16px;padding:.9rem}
+#view-home .hm-b{font-size:.86rem;line-height:1.45;padding:.55rem .9rem;border-radius:16px;max-width:88%}
+#view-home .hm-b.u{background:var(--hn);color:#fff;border-bottom-right-radius:5px}
+#view-home .hm-b.b{background:#fff;border:1px solid var(--hl);border-bottom-left-radius:5px}
+#view-home .hm-b.dots{display:flex;gap:.3rem;padding:.7rem .9rem}
+#view-home .dot{background:var(--he)}
+#view-home .hm-lead-row{display:flex;align-items:center;gap:.6rem;background:#fff;border:1px solid rgba(0,154,73,.4);border-radius:14px;padding:.5rem .7rem;font-size:.8rem;width:100%}
+#view-home .hm-lead-row .av{width:30px;height:30px;border-radius:50%;background:var(--hn);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.68rem}
+#view-home .hm-lead-row small{display:block;color:var(--hsl)}
+#view-home .hm-lead-row .st{margin-left:auto;background:var(--he);color:#fff;font-weight:800;font-size:.62rem;padding:.15rem .5rem;border-radius:999px}
+#view-home .hm-saved{background:var(--hmint);color:var(--he2);font-size:.76rem;font-weight:800;border-radius:999px;padding:.45rem .9rem;box-shadow:0 0 0 4px rgba(0,154,73,.12);text-align:center;margin:0 auto}
+#view-home .hm-tagp{right:0;bottom:-6px;--dx:-24;z-index:3;background:var(--hn);color:#fff;font-weight:800;font-size:.8rem;border-radius:14px;padding:.55rem .9rem;box-shadow:0 18px 30px -16px rgba(0,31,91,.7)}
+#view-home .hm-chev{left:2%;bottom:7%;--dx:12;z-index:1;display:flex;flex-direction:column;gap:4px;opacity:.6}
+#view-home .hm-chev i{width:22px;height:22px;border-left:4px solid var(--he);border-top:4px solid var(--he);transform:rotate(45deg) scale(.7);opacity:0;animation:hmchev 2.4s var(--hease) infinite}
+#view-home .hm-chev i:nth-child(2){animation-delay:.3s}#view-home .hm-chev i:nth-child(3){animation-delay:.6s}
+@keyframes hmchev{0%{opacity:0;transform:rotate(45deg) translate(6px,6px) scale(.7)}40%{opacity:.9}100%{opacity:0;transform:rotate(45deg) translate(-8px,-8px) scale(.7)}}
+/* services */
+#view-home #services .tab{border:1px solid rgba(255,255,255,.12)}
+#view-home #services .tab.active{box-shadow:0 0 0 3px var(--he),0 22px 36px -16px rgba(0,31,91,.5)}
+#view-home #panel{background:#fff;border:1px solid var(--hl);border-radius:20px;box-shadow:0 1px 2px rgba(0,31,91,.05),0 24px 48px -30px rgba(0,31,91,.4)}
+#view-home #panel li{border:1px solid var(--hl);background:var(--hbg)}
+#view-home #panel .text-em2,#view-home #panel .font-extrabold.text-em2{color:var(--he2)}
+#view-home #panel a.inline-block{background:var(--he)}
+#view-home .hm-svc{margin-top:2.2rem}
+/* steps */
+#view-home .hm-steps{position:relative;display:grid;gap:1.3rem;margin-top:2.6rem}
+@media(min-width:768px){#view-home .hm-steps{grid-template-columns:repeat(3,1fr)}#view-home .hm-steps::before{content:"";position:absolute;left:16%;right:16%;top:46px;height:2px;background:linear-gradient(90deg,var(--he),rgba(0,154,73,.2));transform:scaleX(0);transform-origin:left;transition:transform 1.8s var(--hease) .3s}#view-home .hm-steps.in::before{transform:scaleX(1)}}
+#view-home .hm-step{padding:1.6rem;position:relative}
+#view-home .hm-num{width:46px;height:52px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.1rem;background:var(--he);clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%);margin-bottom:1rem;transition:transform .6s var(--hease)}
+#view-home .hm-step:hover .hm-num{transform:rotate(60deg) scale(1.08)}
+#view-home .hm-step:hover .hm-num span{display:inline-block;transform:rotate(-60deg)}
+#view-home .hm-step h3{font-size:1.25rem;font-weight:800}
+#view-home .hm-step p{margin-top:.5rem;color:var(--hsl);line-height:1.6}
+#view-home .hm-step .tg{display:inline-block;margin-top:.8rem;font-weight:800;font-size:.78rem;color:var(--he2);background:var(--hmint);border-radius:999px;padding:.2rem .7rem}
+/* tools */
+#view-home .hm-tools{display:grid;gap:1.3rem;margin-top:2.4rem}
+@media(min-width:768px){#view-home .hm-tools{grid-template-columns:repeat(3,1fr)}}
+#view-home .hm-tool{display:flex;flex-direction:column;overflow:hidden}
+#view-home .hm-vis{height:128px;display:grid;place-items:center;background:linear-gradient(180deg,var(--hmint),#fff);border-bottom:1px solid var(--hl)}
+#view-home .hm-tb{padding:1.2rem 1.4rem 1.4rem;display:flex;flex-direction:column;flex:1}
+#view-home .hm-tb h3{font-size:1.15rem;font-weight:800}
+#view-home .hm-tb p{margin-top:.4rem;color:var(--hsl);flex:1;line-height:1.55;font-size:.95rem}
+#view-home .hm-go{margin-top:1rem;font-weight:800;color:var(--he2);transition:transform .35s var(--hease)}
+#view-home .hm-tool:hover .hm-go{transform:translateX(6px)}
+#view-home .hm-qr{position:relative;width:78px;height:78px;display:grid;grid-template-columns:repeat(6,1fr);gap:3px;overflow:hidden}
+#view-home .hm-qr i{background:var(--hn);border-radius:2px}#view-home .hm-qr i:nth-child(3n){background:transparent}#view-home .hm-qr i:nth-child(5n){background:var(--he)}
+#view-home .hm-qr::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--he);box-shadow:0 0 12px var(--he);animation:hmscan 2.4s var(--hease) infinite alternate}
+@keyframes hmscan{from{transform:translateY(0)}to{transform:translateY(75px)}}
+#view-home .hm-ring{position:relative;width:92px;height:92px}
+#view-home .hm-ring svg{transform:rotate(-90deg)}
+#view-home .hm-ring .bg{fill:none;stroke:rgba(0,31,91,.1);stroke-width:9}
+#view-home .hm-ring .fg{fill:none;stroke:var(--he);stroke-width:9;stroke-linecap:round;stroke-dasharray:264;stroke-dashoffset:264;transition:stroke-dashoffset 1.6s var(--hease) .2s}
+#view-home .hm-tools.in .hm-ring .fg{stroke-dashoffset:calc(264 - 264*.66)}
+#view-home .hm-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:1.35rem;font-weight:800;font-variant-numeric:tabular-nums}
+#view-home .hm-mock{width:150px;background:#fff;border:1px solid var(--hl);border-radius:10px;overflow:hidden;box-shadow:0 14px 24px -16px rgba(0,31,91,.5)}
+#view-home .hm-mock .tbr{display:flex;gap:4px;padding:6px 8px;background:var(--hbg2)}#view-home .hm-mock .tbr i{width:6px;height:6px;border-radius:50%;background:rgba(0,31,91,.25)}
+#view-home .hm-mock .hb{margin:8px;height:34px;border-radius:6px;background:linear-gradient(90deg,var(--hn),var(--he));clip-path:inset(0 100% 0 0);transition:clip-path 1.2s var(--hease) .3s}
+#view-home .hm-tools.in .hm-mock .hb{clip-path:inset(0)}
+#view-home .hm-mock .ln2{margin:0 8px 8px;height:6px;border-radius:3px;background:var(--hbg2)}
+#view-home .hm-mini{display:grid;gap:.9rem;margin-top:1.3rem}
+@media(min-width:640px){#view-home .hm-mini{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){#view-home .hm-mini{grid-template-columns:repeat(3,1fr)}}
+#view-home .hm-m{display:flex;align-items:center;gap:.8rem;padding:.85rem 1rem}
+#view-home .hm-m .ic{flex:none;width:40px;height:44px;display:grid;place-items:center;background:var(--hmint);clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%);transition:background .4s,transform .5s var(--hease)}
+#view-home .hm-m:hover .ic{background:var(--he);transform:rotate(60deg)}
+#view-home .hm-m .ic svg{transition:transform .5s var(--hease),stroke .3s}#view-home .hm-m:hover .ic svg{transform:rotate(-60deg);stroke:#fff}
+#view-home .hm-m b{display:block;font-weight:800;font-size:.95rem;line-height:1.3}#view-home .hm-m small{color:var(--hsl);font-size:.8rem}
+/* answer cards, glance, faq */
+#view-home .hm-qa{display:grid;gap:1.1rem;margin-top:2.2rem}
+@media(min-width:768px){#view-home .hm-qa{grid-template-columns:1fr 1fr}}
+#view-home .hm-qa>div,#view-home .hm-gl>div{padding:1.4rem}
+#view-home .hm-qa h3,#view-home .hm-gl h3{font-size:1.1rem;font-weight:800}
+#view-home .hm-qa p,#view-home .hm-gl p{margin-top:.5rem;color:var(--hsl);line-height:1.65}
+#view-home .hm-gl{display:grid;gap:1.1rem;margin-top:2.2rem}
+@media(min-width:640px){#view-home .hm-gl{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){#view-home .hm-gl{grid-template-columns:repeat(4,1fr)}}
+#view-home .hm-gi{width:44px;height:50px;display:grid;place-items:center;margin-bottom:.8rem;background:var(--he);clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%)}
+#view-home #homeFaq{display:grid;gap:.8rem}
+#view-home #homeFaq .faq{background:#fff;border:1px solid var(--hl);border-radius:16px;box-shadow:none;transition:border-color .35s var(--hease),box-shadow .35s var(--hease)}
+#view-home #homeFaq .faq:hover,#view-home #homeFaq .faq.open{border-color:rgba(0,154,73,.5);box-shadow:0 18px 34px -26px rgba(0,31,91,.45)}
+#view-home #homeFaq .faq-body p{color:var(--hsl);line-height:1.7}
+#view-home #homeFaq .faq svg{stroke:var(--he)}
+#view-home #homeFaq .faq.open>button{color:var(--he2)}
+/* final cta */
+#view-home #contact{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--hn),var(--hn2));color:#fff;padding:4.5rem 0}
+#view-home #contact::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 70% at 85% 0,rgba(0,154,73,.34),transparent 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='78' height='136'%3E%3Cpath d='M39 3 75 24v42L39 87 3 66V24zM39 87v46M3 111l36-21 36 21' fill='none' stroke='%23fff' stroke-opacity='.07' stroke-width='1.2'/%3E%3C/svg%3E")}
+#view-home #contact .hm-cta{position:relative;text-align:center;max-width:46rem;margin:0 auto}
+#view-home #contact h2{color:#fff;font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800;line-height:1.2;text-wrap:balance}
+#view-home #contact .sub{margin-top:.9rem;color:rgba(255,255,255,.82);line-height:1.6}
+#view-home #contact .acts{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.6rem}
+#view-home #contact .hm-btn.wa{background:transparent;border:1.5px solid rgba(255,255,255,.7)}#view-home #contact .hm-btn.wa:hover{background:#fff;color:var(--hn)}
+#view-home #contact .ct{margin-top:1.2rem;font-weight:700;font-size:.95rem;color:rgba(255,255,255,.9)}#view-home #contact .ct a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){#view-home #demos{padding-top:2rem}#view-home .hm-sec{padding:3.2rem 0}#view-home .hm-scene{min-height:440px}}
+@media(prefers-reduced-motion:reduce){
+ #view-home .hm-li,#view-home [data-hm-m] .hm-li{transform:none!important}
+ .js #view-home .hm-rv{opacity:1!important;transform:none!important}
+ #view-home .hm-ly{transform:none!important}
+ #view-home .hm-hexline{stroke-dashoffset:0!important}
+ #view-home .hm-bars i{transform:scaleY(var(--h))!important}
+ #view-home .hm-ring .fg{stroke-dashoffset:calc(264 - 264*.66)!important}
+ #view-home .hm-mock .hb{clip-path:inset(0)!important}
+ #view-home .hm-steps::before{transform:scaleX(1)!important}
+ #view-home .hm-chev,#view-home .hm-pl{display:none}
+}
+</style>
+<div class="hm-bg" aria-hidden="true"></div>
+<main id="top">
 <!-- Hero -->
-<section id="demos" class="relative overflow-hidden">
-  <div class="glow -top-24 -right-24 w-[30rem] h-[30rem]" style="background:radial-gradient(circle,rgba(0,168,107,.4),transparent 70%)"></div>
-  <div class="glow bottom-0 -left-24 w-96 h-96" style="background:radial-gradient(circle,rgba(0,51,102,.28),transparent 70%)"></div>
-  <div class="relative max-w-6xl mx-auto px-5 pt-12 pb-16 grid lg:grid-cols-5 gap-10 items-center">
-    <div class="lg:col-span-3">
-      <h1 class="text-4xl sm:text-[2.6rem] lg:text-[2.75rem] font-extrabold leading-tight">Business website banwana hai? Get a custom website, mobile app and more customers.</h1>
-      <p class="mt-4 text-lg text-slate2">Running a business or starting a new one? We build custom business websites, Android &amp; iOS mobile apps and AI chatbots, so small businesses and startups get more customer inquiries and better online visibility.</p>
-      <p class="mt-3 text-slate2">Mobile app banwana ho, customer inquiries badhani ho, ya Google par online visibility badhani ho: Horex IT Solutions aapke business ke liye simple aur practical solution banata hai. Pali se lekar Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar aur Sikar tak, Rajasthan ke shops, clinics aur institutes ke saath hum kaam karte hain.</p>
-      <div class="mt-8 grid sm:grid-cols-2 gap-5">
-        <div class="reveal card-glow bg-white rounded-2xl p-6 deep border-2 border-navy flex flex-col float">
-          <span class="self-start text-xs font-bold bg-mint text-em2 rounded-full px-3 py-1 mb-3">GROWING BUSINESS</span>
-          <p class="text-navy font-semibold mb-5">I run an active business. Let’s find out what is stopping my growth with a quick checkup.</p>
-          <a href="/audit" data-go="audit" class="mt-auto self-start bg-em hover:bg-em2 text-white font-bold px-6 py-3 rounded-full transition hover:-translate-y-0.5">Get Free Checkup</a>
-        </div>
-        <div class="reveal card-glow bg-navy rounded-2xl p-6 deep flex flex-col float2" style="transition-delay:.1s">
-          <span class="self-start text-xs font-bold bg-em text-white rounded-full px-3 py-1 mb-3">NEW STARTUP</span>
-          <p class="text-white font-semibold mb-5">I am starting a new business. Build my complete website and setup.</p>
-          <a href="/build" data-go="build" class="mt-auto self-start bg-em hover:bg-em2 text-white font-bold px-6 py-3 rounded-full transition hover:-translate-y-0.5">Build My Business</a>
-        </div>
+<section id="demos" aria-labelledby="hm-h1">
+  <div class="hm-w hm-hero">
+    <div>
+      <span class="hm-eb hm-rv">Pali, Rajasthan · Serving all of Rajasthan &amp; India</span>
+      <h1 id="hm-h1" data-hm-m aria-label="Custom Websites, Mobile Apps &amp; AI Solutions That Bring Customers"><span class="hm-ln"><span class="hm-li">Custom Websites,</span></span><span class="hm-ln"><span class="hm-li">Mobile Apps &amp; AI Solutions</span></span><span class="hm-ln"><span class="hm-li"><span>That</span> <em>Bring Customers</em></span></span></h1>
+      <p class="hm-hl hm-rv" style="--rd:.2s">Horex IT Solutions, based in Pali, builds websites, apps, Google listings and AI tools that help small businesses, clinics, institutes and startups in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar and across India get found online and win more enquiries.</p>
+      <div class="hm-paths">
+        <div class="hm-card hm-path p1 hm-rv" style="--rd:.25s"><span class="tag">GROWING BUSINESS</span><p>Already running? Find out what is holding your growth back.</p><a href="/audit" data-go="audit" class="hm-btn">Get Free Checkup</a></div>
+        <div class="hm-card hm-path p2 hm-rv" style="--rd:.32s"><span class="tag">NEW STARTUP</span><p>Starting out? Get your website and online setup built end to end.</p><a href="/build" data-go="build" class="hm-btn">Build My Business</a></div>
       </div>
+      <div class="hm-kps hm-rv" style="--rd:.4s"><div class="hm-kp"><b><span data-count="2">2</span> <span>min</span></b><small>to fill the form</small></div><div class="hm-kp"><b><span data-count="1">1</span> <span>day</span></b><small>working-day reply</small></div><div class="hm-kp"><b><span data-count="9">9</span></b><small>free tools, no login</small></div><div class="hm-kp"><b><span data-count="9">9</span>+</b><small>Rajasthan cities served</small></div></div>
+      <ul class="hm-cities hm-rv" style="--rd:.46s" aria-label="Cities served"><li>Pali</li><li>Jaipur</li><li>Jodhpur</li><li>Udaipur</li><li>Kota</li><li>Ajmer</li><li>Bikaner</li><li>Alwar</li><li>Sikar</li><li>+ all Rajasthan &amp; India</li></ul>
     </div>
-    <div class="reveal lg:col-span-2">
-      <div class="bg-white rounded-2xl deep border border-navy/10 p-5 max-w-md float3 mx-auto w-full">
-        <div class="flex items-center gap-3 mb-4">
-          <span class="w-10 h-10 rounded-full bg-em text-white font-bold grid place-items-center">H</span>
-          <div><p class="font-bold leading-tight">Horex Assistant</p><p class="text-xs text-em2 font-semibold flex items-center gap-1.5"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-em opacity-70"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-em"></span></span>Live · Replying now</p></div>
-        </div>
-        <div id="chat" class="space-y-3 min-h-[260px] bg-cream rounded-2xl p-4">
-          <div id="m1" class="msg flex justify-end"><p class="bg-navy text-white text-sm rounded-2xl rounded-br-md px-4 py-2.5 max-w-[85%]">Can we schedule a demo this week?</p></div>
-          <div id="typing" class="msg flex hidden"><p class="bg-white soft rounded-2xl rounded-bl-md px-4 py-3.5 flex gap-1.5"><span class="dot"></span><span class="dot"></span><span class="dot"></span></p></div>
-          <div id="m2" class="msg flex hidden"><p class="bg-white soft text-sm rounded-2xl rounded-bl-md px-4 py-2.5 max-w-[85%]">Yes! Thursday at 4 PM works. Invite sent to your email.</p></div>
-          <div id="m3" class="msg flex justify-center"><p class="bg-mint text-em2 text-xs font-bold rounded-full px-4 py-2 shadow-[0_0_0_4px_rgba(0,168,107,.12)]">✓ New lead saved automatically to pipeline.</p></div>
+    <div class="hm-scene hm-rv" id="hmScene" style="--rd:.2s">
+      <div class="hm-ly hm-back" aria-hidden="true"><svg class="hx" width="230" height="230" viewBox="0 0 230 230" fill="none" stroke="#009A49" stroke-width="2"><path class="hm-hexline" d="M115 14l86 50v102l-86 50-86-50V64z"/><path class="hm-hexline" style="animation-delay:.9s" d="M115 56l50 29v58l-50 29-50-29V85z"/></svg><div class="hm-bars"><i style="--h:.4"></i><i style="--h:.55"></i><i style="--h:.5"></i><i style="--h:.78"></i><i style="--h:.7"></i><i style="--h:1"></i></div></div>
+      <div class="hm-ly hm-chev" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="hm-ly hm-as hm-card" role="group" aria-label="Horex Assistant live preview: a customer question becomes a saved lead">
+        <div class="hm-as-h"><span class="hm-av" aria-hidden="true">H</span><span><b>Horex Assistant</b><small>Online · replies in Hindi &amp; English</small></span><button type="button" class="hm-pl" id="hmPlay" aria-label="Pause the Horex Assistant preview" aria-pressed="false"><span id="hmPlayIc" aria-hidden="true">❚❚</span></button></div>
+        <ol class="hm-stp" id="hmStp" aria-label="Preview steps"><li><button type="button" data-s="0" aria-label="Show step 1: customer question">Question</button></li><li><button type="button" data-s="1" aria-label="Show step 2: assistant reply">Reply</button></li><li><button type="button" data-s="2" aria-label="Show step 3: lead row added">Lead</button></li><li><button type="button" data-s="3" aria-label="Show step 4: saved to pipeline">Saved</button></li></ol>
+        <div id="chat" aria-live="polite">
+          <div id="m1" class="msg flex justify-end"><p class="hm-b u">Hi, do you have a clinic near Sikar?</p></div>
+          <div id="typing" class="msg flex hidden"><p class="hm-b b dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span></p></div>
+          <div id="m2" class="msg flex hidden"><p class="hm-b b">Yes! Open 9 to 8 today. Want an appointment?</p></div>
+          <div id="hmLead" class="msg flex hidden"><div class="hm-lead-row"><span class="av" aria-hidden="true">RS</span><span><b>Ravi · Sikar</b><small>Appointment · Tomorrow 11 AM</small></span><span class="st">NEW</span></div></div>
+          <div id="m3" class="msg flex justify-center"><p class="hm-saved">✓ New lead saved automatically to pipeline.</p></div>
         </div>
       </div>
+      <div class="hm-ly hm-tagp" aria-hidden="true"><span>▲</span> <span>Illustrative preview</span></div>
     </div>
   </div>
 </section>
 
 <!-- Services -->
-<section id="services" class="bg-white py-16">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="reveal text-3xl sm:text-4xl font-extrabold text-center">Four Simple Ways We Help Your Business</h2>
-    <p data-hx-lead class="reveal mt-3 text-center text-slate2 text-lg max-w-3xl mx-auto leading-relaxed">We build business websites, mobile apps, AI chatbots, website SEO and Google Maps setup for small businesses across Rajasthan. Every project starts with a written quote that fixes scope and price, and a simple website usually takes one to two weeks. We work remotely from Pali, so shops, clinics and institutes in any Rajasthan city can work with us by phone and WhatsApp.</p>
-    <p class="reveal mt-3 text-center text-slate2 text-lg">Tap a card to see what you get.</p>
-    <p class="reveal mt-2 text-center text-slate2 max-w-3xl mx-auto">Custom website development, mobile apps, AI chatbots, website SEO and free audit, Google Maps setup, and easy-to-use design: all from one team.</p>
-    <div class="mt-12 grid lg:grid-cols-5 gap-8 items-start">
+<section id="services" class="hm-sec hm-alt">
+  <div class="hm-w">
+    <div class="hm-c"><span class="hm-eb">Services</span><h2 class="hm-h2" data-hm-m id="hm-h-ways"><span class="hm-ln"><span class="hm-li">Four Simple Ways We Help Your Business</span></span></h2>
+    <p data-hx-lead class="hm-lead hm-rv">One Pali-based team builds your website, app, Google Maps listing, SEO, ads, chatbots and automation. Every project starts with a written quote, and a standard website takes one to two weeks.</p>
+    <p class="hm-lead hm-rv" style="margin-top:.4rem">Tap a card to see what you get.</p></div>
+    <div class="mt-10 grid lg:grid-cols-5 gap-8 items-start">
       <div id="tabs" class="lg:col-span-2 space-y-4" role="tablist"></div>
-      <div id="panel" class="lg:col-span-3 bg-cream rounded-2xl deep border border-navy/10 p-7 lg:sticky lg:top-24" aria-live="polite"></div>
+      <div id="panel" class="lg:col-span-3 p-7 lg:sticky lg:top-24" aria-live="polite"></div>
     </div>
-    <nav aria-label="All Horex services" class="reveal mt-10 flex flex-wrap justify-center gap-2.5"><a href="/website" data-go="website" class="chip">Custom website development</a><a href="/app" data-go="app" class="chip">Mobile app development</a><a href="/uiux" data-go="uiux" class="chip">UI/UX design</a><a href="/gbp" data-go="gbp" class="chip">Google Maps &amp; Business Profile</a><a href="/seo" data-go="seo" class="chip">Website SEO &amp; free audit</a><a href="/chatbot" data-go="chatbot" class="chip">AI chatbots</a><a href="/whatsapp" data-go="whatsapp" class="chip">WhatsApp auto-reply</a><a href="/meta" data-go="meta" class="chip">Facebook &amp; Instagram ads</a><a href="/social" data-go="social" class="chip">Social media management</a><a href="/voice" data-go="voice" class="chip">AI voice calling agent</a><a href="/followup" data-go="followup" class="chip">Automatic lead follow-up</a><a href="/booking" data-go="booking" class="chip">Booking &amp; reminders</a><a href="/dash" data-go="dash" class="chip">Sales &amp; lead dashboard</a></nav>
-    <p class="reveal mt-6 text-center"><a href="/services" data-go="services" class="font-extrabold text-em2 hover:text-em transition">See all services →</a></p>
+    <div class="hm-svc"><nav aria-label="All Horex services" class="hm-rv flex flex-wrap justify-center gap-2.5"><a href="/website" data-go="website" class="chip">Custom website development</a><a href="/app" data-go="app" class="chip">Mobile app development</a><a href="/uiux" data-go="uiux" class="chip">UI/UX design</a><a href="/gbp" data-go="gbp" class="chip">Google Maps &amp; Business Profile</a><a href="/seo" data-go="seo" class="chip">Website SEO &amp; free audit</a><a href="/chatbot" data-go="chatbot" class="chip">AI chatbots</a><a href="/whatsapp" data-go="whatsapp" class="chip">WhatsApp auto-reply</a><a href="/meta" data-go="meta" class="chip">Facebook &amp; Instagram ads</a><a href="/social" data-go="social" class="chip">Social media management</a><a href="/voice" data-go="voice" class="chip">AI voice calling agent</a><a href="/followup" data-go="followup" class="chip">Automatic lead follow-up</a><a href="/booking" data-go="booking" class="chip">Booking &amp; reminders</a><a href="/dash" data-go="dash" class="chip">Sales &amp; lead dashboard</a></nav>
+    <p class="hm-rv mt-6 text-center"><a href="/services" data-go="services" class="font-extrabold hover:underline" style="color:var(--he2)">See all services →</a></p></div>
   </div>
 </section>
 
 <!-- Steps -->
-<section class="max-w-6xl mx-auto px-5 py-16">
-  <h2 class="reveal text-3xl sm:text-4xl font-extrabold text-center">Three Simple Steps</h2>
-  <p data-hx-lead class="reveal mt-3 text-center text-slate2 text-lg max-w-3xl mx-auto leading-relaxed">Working with us takes three steps: tell us what you need, get a clear written quote, then review and approve your work before it goes live. We reply within 1 working day, and everything happens online, so you never need to visit an office. This works the same for a shop in Pali or a clinic in Jaipur.</p>
-  <div class="mt-12 grid md:grid-cols-3 gap-6">
-    <div class="reveal card-glow bg-white rounded-2xl p-7 deep border border-navy/10">
-      <span class="w-11 h-11 rounded-full bg-em text-white font-extrabold grid place-items-center mb-4 shadow-[0_0_0_6px_rgba(0,168,107,.18)]">1</span>
-      <h3 class="font-bold text-xl">Tell Us What You Need</h3>
-      <p class="mt-2 text-slate2">Fill out a short 2-minute form.</p>
-    </div>
-    <div class="reveal card-glow bg-white rounded-2xl p-7 deep border border-navy/10" style="transition-delay:.1s">
-      <span class="w-11 h-11 rounded-full bg-em text-white font-extrabold grid place-items-center mb-4 shadow-[0_0_0_6px_rgba(0,168,107,.18)]">2</span>
-      <h3 class="font-bold text-xl">We Call You Back</h3>
-      <p class="mt-2 text-slate2">We review your request and contact you within 1 working day.</p>
-    </div>
-    <div class="reveal card-glow bg-white rounded-2xl p-7 deep border border-navy/10" style="transition-delay:.2s">
-      <span class="w-11 h-11 rounded-full bg-em text-white font-extrabold grid place-items-center mb-4 shadow-[0_0_0_6px_rgba(0,168,107,.18)]">3</span>
-      <h3 class="font-bold text-xl">We Build It</h3>
-      <p class="mt-2 text-slate2">Clear written price first. Work starts only after you say yes.</p>
+<section class="hm-sec" aria-labelledby="hm-h-steps">
+  <div class="hm-w">
+    <div class="hm-c"><span class="hm-eb">How it works</span><h2 class="hm-h2" data-hm-m id="hm-h-steps"><span class="hm-ln"><span class="hm-li">Three Simple Steps</span></span></h2>
+    <p data-hx-lead class="hm-lead hm-rv">Three steps, all online from Pali: share what you need, get a written quote, then review your work before it goes live.</p></div>
+    <div class="hm-steps" data-hm-in>
+      <div class="hm-card hm-step hm-rv"><div class="hm-num"><span>1</span></div><h3>Tell Us What You Need</h3><p>Fill a short 2-minute form.</p><span class="tg">2 minutes</span></div>
+      <div class="hm-card hm-step hm-rv" style="--rd:.12s"><div class="hm-num"><span>2</span></div><h3>We Call You Back</h3><p>We reply within 1 working day, usually by call or WhatsApp.</p><span class="tg">1 working day</span></div>
+      <div class="hm-card hm-step hm-rv" style="--rd:.24s"><div class="hm-num"><span>3</span></div><h3>We Build It</h3><p>You get a written price first. Work starts only after you say yes.</p><span class="tg">Price in writing</span></div>
     </div>
   </div>
 </section>
 
 <!-- Free tools -->
-<section id="tools" class="bg-mint/60 py-16 relative overflow-hidden">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="reveal text-3xl sm:text-4xl font-extrabold text-center">Free online tools for business owners</h2>
-    <p data-hx-lead class="reveal mt-3 text-center text-slate2 text-lg max-w-3xl mx-auto leading-relaxed">These tools are free, need no login and run in your own browser, so the numbers you type stay on your phone. They suit shop owners, clinics, institutes and service providers who want a QR poster, a budget or a price check in a few minutes. You can use them from anywhere in Rajasthan.</p>
-    <p class="reveal mt-3 text-center text-slate2 text-lg max-w-2xl mx-auto">Free tools for your business. Start with a Google review QR poster.</p>
-    <div class="mt-12 grid md:grid-cols-3 gap-6">
-      <div class="reveal card-glow bg-white rounded-2xl p-7 deep border border-navy/10 flex flex-col ring-2 ring-em/40" style="transition-delay:0.0s"><span class="w-12 h-12 rounded-2xl bg-mint grid place-items-center mb-4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h.01M20 14h.01"/></svg></span><h3 class="font-bold text-xl">Free QR Poster Maker</h3><p class="mt-2 text-slate2 flex-1">Create custom QR codes for customer reviews instantly.</p><a href="/qr" data-go="qr" class="mt-5 self-start bg-em hover:bg-em2 text-white font-bold px-5 py-2.5 rounded-full transition">Make My Poster</a></div>
-      <div class="reveal card-glow bg-white rounded-2xl p-7 deep border border-navy/10 flex flex-col" style="transition-delay:0.1s"><span class="w-12 h-12 rounded-2xl bg-mint grid place-items-center mb-4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3 class="font-bold text-xl">Free Business Checkup</h3><p class="mt-2 text-slate2 flex-1">Check how your online presence is performing.</p><a href="/audit" data-go="audit" class="mt-5 self-start bg-em hover:bg-em2 text-white font-bold px-5 py-2.5 rounded-full transition">Start Checkup</a></div>
-      <div class="reveal card-glow bg-white rounded-2xl p-7 deep border border-navy/10 flex flex-col" style="transition-delay:0.2s"><span class="w-12 h-12 rounded-2xl bg-mint grid place-items-center mb-4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M3 9h18"/></svg></span><h3 class="font-bold text-xl">Free Website Preview</h3><p class="mt-2 text-slate2 flex-1">Share a few details and see a free sample website.</p><a href="/demo" data-go="demo" class="mt-5 self-start bg-em hover:bg-em2 text-white font-bold px-5 py-2.5 rounded-full transition">See My Preview</a></div>
-    </div>
-    <div class="mt-10 flex flex-wrap justify-center gap-2.5" aria-label="More free tools"><a href="/budgetPlanner" data-go="budgetPlanner" class="chip">Startup Budget Planner</a><a href="/breakEven" data-go="breakEven" class="chip">Price &amp; Break-Even Calculator</a><a href="/businessPlan" data-go="businessPlan" class="chip">One-page Business Plan</a><a href="/names" data-go="names" class="chip">Business Name Generator</a><a href="/freetools" data-go="freetools" data-scroll="ft-print-and-pay" class="chip">UPI QR Standee</a><a href="/walink" data-go="walink" class="chip">WhatsApp Link &amp; QR</a><a href="/qr" data-go="qr" class="chip">Google Review QR</a></div>
-    <div class="mt-8 text-center"><a href="/freetools" data-go="freetools" class="btn inline-block bg-white text-navy border-2 border-navy hover:bg-navy hover:text-white font-extrabold px-7 py-3 rounded-full">See all free tools →</a></div>
+<section id="tools" class="hm-sec hm-alt" aria-labelledby="hm-h-tools">
+  <div class="hm-w">
+    <div class="hm-c"><span class="hm-eb">Free online tools</span><h2 class="hm-h2" data-hm-m id="hm-h-tools"><span class="hm-ln"><span class="hm-li">Free online tools for business owners</span></span></h2>
+    <p data-hx-lead class="hm-lead hm-rv">Nine free tools that run in your browser with no login. What you type stays on your device.</p></div>
+    <div class="hm-tools" data-hm-in><a href="/qr" data-go="qr" class="hm-card hm-tool hm-rv" style="--rd:0s"><div class="hm-vis" aria-hidden="true"><div class="hm-qr"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="hm-tb"><h3>Free QR Poster Maker</h3><p>Make a Google review QR poster in A4, A5 or sticker size, in Hindi or English.</p><span class="hm-go"><span>Make a poster</span> <span aria-hidden="true">→</span></span></div></a><a href="/audit" data-go="audit" class="hm-card hm-tool hm-rv" style="--rd:0.08s"><div class="hm-vis" aria-hidden="true"><div class="hm-ring"><svg width="92" height="92" viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42"/></svg><b data-count="66">66</b></div></div><div class="hm-tb"><h3>Free Business Checkup</h3><p>See what to fix first on your website and Google listing in about 2 minutes.</p><span class="hm-go"><span>Start Checkup</span> <span aria-hidden="true">→</span></span></div></a><a href="/demo" data-go="demo" class="hm-card hm-tool hm-rv" style="--rd:0.16s"><div class="hm-vis" aria-hidden="true"><div class="hm-mock"><div class="tbr"><i></i><i></i><i></i></div><div class="hb"></div><div class="ln2"></div><div class="ln2" style="width:60%"></div></div></div><div class="hm-tb"><h3>Free Website Preview</h3><p>Get a sample website for your business before you decide anything.</p><span class="hm-go"><span>See my preview</span> <span aria-hidden="true">→</span></span></div></a></div>
+    <div class="hm-mini" data-hm-in aria-label="More free tools"><a href="/budgetPlanner" data-go="budgetPlanner" class="hm-card hm-m hm-rv" style="--rd:0s"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span><b>Startup Budget Planner</b><small>Start costs and how long your money lasts</small></span></a><a href="/breakEven" data-go="breakEven" class="hm-card hm-m hm-rv" style="--rd:0.05s"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19L21 5M3 5l18 14"/></svg></span><span><b>Price &amp; Break-Even Calculator</b><small>Your margin and monthly sales target</small></span></a><a href="/businessPlan" data-go="businessPlan" class="hm-card hm-m hm-rv" style="--rd:0.1s"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><span><b>One-page Business Plan</b><small>Eight questions, one printable page</small></span></a><a href="/names" data-go="names" class="hm-card hm-m hm-rv" style="--rd:0.15s"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/></svg></span><span><b>Business Name Generator</b><small>Name ideas for a new business</small></span></a><a href="/freetools" data-go="freetools" data-scroll="ft-print-and-pay" class="hm-card hm-m hm-rv" style="--rd:0.2s"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M14 14h6v6h-6z"/></svg></span><span><b>UPI QR Standee</b><small>A payment QR stand for your counter</small></span></a><a href="/walink" data-go="walink" class="hm-card hm-m hm-rv" style="--rd:0.25s"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span><b>WhatsApp Link &amp; QR</b><small>A click-to-chat link and QR code</small></span></a></div>
+    <div class="mt-9 text-center hm-rv"><a href="/freetools" data-go="freetools" class="hm-btn ghost">See all free tools →</a></div>
   </div>
 </section>
-<section class="max-w-6xl mx-auto px-5 py-16"><h2 class="text-3xl sm:text-4xl font-extrabold text-center">Quick answers for business owners</h2><p class="mt-3 text-center text-slate2 text-lg">Simple answers to what most owners ask before they start.</p><div data-hx-qa class="mt-6 grid md:grid-cols-2 gap-5"><div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>What does Horex IT Solutions do?</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>Horex IT Solutions, based in Pali, Rajasthan, builds custom business websites, Android and iOS mobile apps, and AI chatbots for small businesses and startups across Rajasthan and India. We also check your website and Google listing for free, so more customers can find you and send inquiries.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>How long does it take to make a business website?</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>A simple business or shop website is usually ready in about one to two weeks after you share your photos, text and logo. Larger websites with many pages or special features take longer. You can see a free demo first, and you get the exact timeline in writing before work starts.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>What decides the cost of a website or app?</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>Cost depends on the number of pages or screens, the features you need such as booking, payments or chatbots, the amount of design work, and whether you want Android, iPhone or both. We send a clear written price first, and work starts only after you say yes.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>How do I get started?</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>Fill in the two-minute quote form, start the free business audit, or call or WhatsApp +91 9414122762. We reply within 1 working day, understand your business, and send a written plan and price. You can also ask for a free demo website before you decide.</p></div></div></section>
-<section class="bg-white py-16"><div class="max-w-6xl mx-auto px-5"><h2 class="text-3xl sm:text-4xl font-extrabold text-center">Horex IT Solutions at a glance</h2><div data-hx-glance class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5"><div class="card hov deep p-6"><h3 class="font-extrabold text-xl">What it is</h3><p class="mt-2 text-slate2 leading-relaxed">Horex IT Solutions is a technology company in Pali, Rajasthan, India. We build business websites, mobile apps, AI chatbots and simple automation, and we help businesses show up better on Google Search and Google Maps.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-xl">Who it is for</h3><p class="mt-2 text-slate2 leading-relaxed">Small business owners, shopkeepers, clinics, salons, coaching institutes, service companies and new startups across Rajasthan, from Pali to Jaipur, Jodhpur, Udaipur and Kota, that want more customers and inquiries online.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-xl">What you get</h3><p class="mt-2 text-slate2 leading-relaxed">A fast, mobile-friendly website or app, a free business audit, a free demo website, clear written pricing, and help to keep everything running. You own your domain, hosting accounts and app source code.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-xl">How the process works</h3><p class="mt-2 text-slate2 leading-relaxed">1. Tell us what you need in a short form. 2. We reply within 1 working day with a written price. 3. We build it, you review it, and we launch it. Work starts only after you say yes.</p></div></div></div></section>
-<section class="max-w-3xl mx-auto px-5 py-16"><h2 class="text-3xl sm:text-4xl font-extrabold text-center">Frequently Asked Questions</h2><div id="homeFaq" data-faq-static class="mt-8 space-y-4"><div class="faq open card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="true"><span>I want a website for my shop. Where do I start?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">Start with the free demo website: share a few details about your shop and see a sample. If you like it, send a quote request. We reply within 1 working day with a written price. You do not pay anything to ask.</p></div></div></div><div class="faq  card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Do you make mobile apps for both Android and iPhone?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">Yes. We build Android and iOS apps for businesses, such as customer booking apps and order apps, and help you publish them on Google Play and the Apple App Store.</p></div></div></div><div class="faq  card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>What is the free business audit?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">It is a quick online checkup of your Google presence, website speed and mobile view, compared with nearby competitors. It takes about two minutes and shows what to fix first so more customers find you.</p></div></div></div><div class="faq  card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Can you help my business show up on Google Maps?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">Yes. We set up and improve your Google Business Profile, so customers searching near you can find your address, phone number, photos and reviews on Google Search and Google Maps.</p></div></div></div><div class="faq  card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Do you work with businesses in Jaipur, Jodhpur, Udaipur and other Rajasthan cities?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">Yes. We are based in Pali and work with small businesses, shops, clinics and institutes across Rajasthan, including Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar, and with businesses elsewhere in India. We work by phone, WhatsApp and email.</p></div></div></div><div class="faq  card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Can you help my shop or clinic show up in "near me" searches?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">Yes. When people search "near me", Google shows businesses with a complete Google Business Profile, good reviews and a clear website. We set up and improve these for shops, clinics and institutes, so customers nearby can find and call you.</p></div></div></div><div class="faq  card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Will I own my website, domain and app?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">Yes. Your domain and hosting accounts stay registered under your name, and for mobile apps you receive the full source code.</p></div></div></div><div class="faq  card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>What free tools do you offer?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">We offer a Startup Budget Planner, a Price &amp; Break-Even Calculator, a Business Name Generator, a UPI QR Standee (coming soon), a WhatsApp Link &amp; QR maker, and a Google Review QR poster maker. No login is needed.</p></div></div></div></div></section>
-</main><section id="contact" class="bg-navy text-cream relative overflow-hidden"><div class="glow -top-20 left-1/2 w-[34rem] h-72" style="background:radial-gradient(circle,rgba(0,168,107,.35),transparent 70%)"></div><div class="relative max-w-6xl mx-auto px-5 py-16 text-center"><div class="reveal rounded-2xl p-8 sm:p-12 text-center deep" style="background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(0,168,107,.22))">
-      <h2 class="text-2xl sm:text-4xl font-extrabold max-w-2xl mx-auto leading-snug">Your next customer is searching right now. Tell us what you need!</h2>
-      <a href="/quote" data-go="quote" class="mt-7 inline-block bg-em hover:bg-em2 text-white font-bold px-8 py-3.5 rounded-full transition hover:-translate-y-1 hover:shadow-[0_0_0_5px_rgba(0,168,107,.3)]">Get a Quote</a>
-    </div></div></section></div>
+
+<!-- Quick answers -->
+<section class="hm-sec" aria-labelledby="hm-h-qa">
+  <div class="hm-w">
+    <div class="hm-c"><span class="hm-eb">Quick answers</span><h2 class="hm-h2" data-hm-m id="hm-h-qa"><span class="hm-ln"><span class="hm-li">Quick answers for business owners</span></span></h2>
+    <p class="hm-lead hm-rv">Simple answers to what most owners ask before they start.</p></div>
+    <div data-hx-qa class="hm-qa"><div class="hm-card hm-rv" style="--rd:0.00s"><h3 data-q>What does Horex IT Solutions do?</h3><p data-a>Horex IT Solutions is a technology company in Pali, Rajasthan. We build custom business websites, Android and iOS apps and AI chatbots for small businesses and startups across Rajasthan and India, and check your website and Google listing for free.</p></div><div class="hm-card hm-rv" style="--rd:0.08s"><h3 data-q>How long does it take to make a business website?</h3><p data-a>A standard business website usually takes one to two weeks after you share your logo, photos and text. Larger sites or special features take longer, and the timeline is written in your quote before work starts.</p></div><div class="hm-card hm-rv" style="--rd:0.16s"><h3 data-q>What decides the cost of a website or app?</h3><p data-a>Pages or screens, features such as booking, payments or chatbots, design work, and Android, iPhone or both. You get a written price first, and work starts only after you approve it.</p></div><div class="hm-card hm-rv" style="--rd:0.24s"><h3 data-q>How do I get started?</h3><p data-a>Fill the two-minute quote form, start the free business audit, or call or WhatsApp +91 9414122762. We reply within 1 working day.</p></div></div>
+  </div>
+</section>
+
+<!-- At a glance -->
+<section class="hm-sec hm-alt" aria-labelledby="hm-h-gl">
+  <div class="hm-w">
+    <div class="hm-c"><span class="hm-eb">At a glance</span><h2 class="hm-h2" data-hm-m id="hm-h-gl"><span class="hm-ln"><span class="hm-li">Horex IT Solutions at a glance</span></span></h2></div>
+    <div data-hx-glance class="hm-gl"><div class="hm-card hm-rv" style="--rd:0.00s"><span class="hm-gi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span><h3>What it is</h3><p>A technology company in Pali, Rajasthan, India that builds business websites, mobile apps, AI chatbots and automation, and improves how businesses appear on Google Search and Maps.</p></div><div class="hm-card hm-rv" style="--rd:0.08s"><span class="hm-gi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.5-6 7-6s6.2 2 7 6"/></svg></span><h3>Who it is for</h3><p>Small businesses, shops, clinics, salons, coaching institutes, service companies and startups in Pali, Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar and across India.</p></div><div class="hm-card hm-rv" style="--rd:0.16s"><span class="hm-gi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>What you get</h3><p>A fast, mobile-friendly website or app, a free audit and demo, a written price, and ongoing help. You own your domain, hosting accounts and app source code.</p></div><div class="hm-card hm-rv" style="--rd:0.24s"><span class="hm-gi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h3>How the process works</h3><p>1. Share your needs in a short form. 2. Get a written price within 1 working day. 3. We build, you review, we launch. Work starts only after you say yes.</p></div></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="hm-sec" aria-labelledby="hm-h-faq">
+  <div class="hm-w" style="max-width:48rem">
+    <div class="hm-c"><span class="hm-eb">FAQ</span><h2 class="hm-h2" data-hm-m id="hm-h-faq"><span class="hm-ln"><span class="hm-li">Frequently Asked Questions</span></span></h2></div>
+    <div id="homeFaq" data-faq-static class="mt-9"><div class="faq open card soft hm-rv"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="true"><span>I want a website for my shop. Where do I start?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5">Start with the free demo website: share a few details about your shop and see a sample. If you like it, send a quote request and we reply within 1 working day with a written price. Asking costs nothing.</p></div></div></div><div class="faq card soft hm-rv"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Do you make mobile apps for both Android and iPhone?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5">Yes. We build Android and iOS apps, such as customer booking and order apps, and help you publish them on Google Play and the Apple App Store.</p></div></div></div><div class="faq card soft hm-rv"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>What is the free business audit?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5">A two-minute online checkup of your Google presence, website speed and mobile view, compared with nearby competitors. It shows what to fix first so more customers find you.</p></div></div></div><div class="faq card soft hm-rv"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Can you help my business show up on Google Maps?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5">Yes. We set up and improve your Google Business Profile so customers nearby can find your address, phone number, photos and reviews on Google Search and Maps.</p></div></div></div><div class="faq card soft hm-rv"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Do you work with businesses in Jaipur, Jodhpur, Udaipur and other Rajasthan cities?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5">Yes. We are based in Pali and work remotely with businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar, across Rajasthan and elsewhere in India, by phone, WhatsApp and email.</p></div></div></div><div class="faq card soft hm-rv"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Can you help my shop or clinic show up in "near me" searches?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5">Yes. Google favours businesses with a complete Business Profile, good reviews and a clear website. We set these up so nearby customers can find and call you. Google decides final rankings, so we cannot promise first place.</p></div></div></div><div class="faq card soft hm-rv"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>Will I own my website, domain and app?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5">Yes. Your domain and hosting accounts are registered in your name, and you receive the custom source code for your website and app once the agreed price is paid in full.</p></div></div></div><div class="faq card soft hm-rv"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>What free tools do you offer?</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#009A49" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5">Nine free tools: a Google review QR poster maker, Business Checkup, Website Preview, Startup Budget Planner, Price &amp; Break-Even Calculator, One-page Business Plan, Business Name Generator, UPI QR Standee and WhatsApp Link &amp; QR. No login is needed, and what you type stays on your device.</p></div></div></div></div>
+  </div>
+</section>
+</main>
+<section id="contact" aria-labelledby="hm-h-final"><div class="hm-w"><div class="hm-cta">
+  <h2 id="hm-h-final" data-hm-m><span class="hm-ln"><span class="hm-li">Your next customer is searching right now. Tell us what you need!</span></span></h2>
+  <p class="sub hm-rv">Get a free checkup, a free demo website or a written quote from a Pali, Rajasthan team that works with businesses across India.</p>
+  <div class="acts hm-rv"><a href="/quote" data-go="quote" class="hm-btn">Get a Quote</a><a href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" class="hm-btn wa" aria-label="WhatsApp us on +91 9414122762">WhatsApp us</a></div>
+  <p class="ct hm-rv"><a href="tel:+919414122762">+91 9414122762</a> · <a href="mailto:hello@horexitsolutions.com">hello@horexitsolutions.com</a></p>
+</div></div></section></div>
 <div id="view-audit" class="hidden"><main class="relative overflow-hidden">
   <div class="glow -top-24 -right-24 w-[28rem] h-[28rem]" style="background:radial-gradient(circle,rgba(0,168,107,.35),transparent 70%)"></div>
   <div class="glow top-96 -left-24 w-96 h-96" style="background:radial-gradient(circle,rgba(0,51,102,.22),transparent 70%)"></div>
