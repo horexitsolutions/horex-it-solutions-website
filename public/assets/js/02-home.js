@@ -1,5 +1,7 @@
 (function(){
 document.documentElement.classList.add('js');
+// Very old browsers without IntersectionObserver: treat everything as visible so nothing stays hidden.
+if (!('IntersectionObserver' in window)) window.IntersectionObserver = class { constructor(cb) { this.cb = cb; } observe(el) { this.cb([{ isIntersecting: true, target: el }]); } unobserve() {} disconnect() {} };
 const SVC_GO = { 'Fast Business Websites': 'website', 'Mobile Apps for Android & iOS': 'app', 'Google Maps & Business Profile': 'gbp', 'Easy-to-Use Design (UI/UX)': 'uiux', 'Website SEO & Free Audit': 'seo', 'Facebook & Instagram Ads': 'meta', 'Social Media Management': 'social', 'AI Chatbots for Website & WhatsApp': 'chatbot', 'WhatsApp Auto-Reply': 'whatsapp', 'Voice Calling Assistants': 'voice', 'Automatic Lead Follow-up': 'followup', 'Easy Booking & Reminders': 'booking', 'Simple Sales Dashboards': 'dash' };
 const check = '<svg class="shrink-0 mt-0.5" width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#E6F4EC"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#009A49" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
@@ -113,10 +115,16 @@ stepBtns.forEach(b => b.addEventListener('click', () => { setPlaying(false); sta
 if (pb) pb.addEventListener('click', () => { if (playing) { setPlaying(false); stop(); } else { setPlaying(true); play(); } });
 const chatIo = new IntersectionObserver(es => { if (es[0].isIntersecting && !started) { started = true; RM ? state(3) : play(); chatIo.disconnect(); } }, { threshold: 0.3 });
 const chatEl = document.getElementById('chat'); if (chatEl && m1 && pb) chatIo.observe(chatEl);
+const prevHomeView = window.onView;
+window.onView = v => { if (prevHomeView) prevHomeView(v); if (v === 'home' && started && playing && !RM) play(); };
+window.__hmHome = { reducedMotion: RM, build: '20261208' };
 document.addEventListener('visibilitychange', () => { if (playing && started && !RM) { document.hidden ? stop() : play(); } });
 
 // Home entrance choreography: masked headings, staggered cards, counters, scene depth
 const hv = document.getElementById('view-home') || document.body;
+// Hidden "before" states in the home CSS apply only while this class is present, so if this script ever fails to run
+// (stale cache, blocked file) the page shows its final static state instead of staying invisible.
+document.documentElement.classList.add('hm-js');
 const tween = el => { const to = parseFloat(el.dataset.count); if (RM) { el.textContent = to; return; } const t0 = performance.now(); (function f(t) { const p = Math.min(1, (t - t0) / 1500); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(f); })(t0); };
 const hio = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return; const el = e.target; hio.unobserve(el);
