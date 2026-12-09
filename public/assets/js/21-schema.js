@@ -5,7 +5,8 @@
      Organization, WebSite, LocalBusiness/ProfessionalService
 
    PER PAGE (this file, rebuilt on every route change from the page the visitor can actually see):
-     Service       – from [data-hx-what] on service pages
+     Service       – from [data-hx-what] on service pages and the services hub (areaServed = Pali, Jaipur, Jodhpur,
+                     Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar, Rajasthan, India)
      FAQPage       – from [data-hx-qa] answer cards and every .faq accordion on the page
      HowTo         – from [data-hx-steps] [data-step] on service pages
      BreadcrumbList– from the visible breadcrumb on the page
@@ -28,14 +29,22 @@
     seo:      ['Technical SEO and Website Audit', 'Search engine optimization'],
     meta:     ['Facebook and Instagram Ads Management', 'Social media advertising'],
     social:   ['Social Media Management', 'Social media marketing'],
-    chatbot:  ['AI Chatbot and Business Automation', 'AI chatbot development'],
+    chatbot:  ['WhatsApp and Website AI Chatbot', 'AI chatbot development'],
     whatsapp: ['WhatsApp Auto-Reply and Automation', 'WhatsApp business automation'],
     voice:    ['AI Voice Calling Agent', 'AI voice agent'],
     followup: ['Automatic Lead Follow-up', 'Business automation'],
     booking:  ['Online Booking and Appointment Reminders', 'Online booking software'],
     dash:     ['Sales and Lead Dashboards', 'Business dashboards'],
-    uiux:     ['UI/UX Design for Websites and Apps', 'UI/UX design']
+    uiux:     ['UI/UX Design for Websites and Apps', 'UI/UX design'],
+    services: ['Website Design, Mobile App, SEO and AI Chatbot Services', 'Website design and digital marketing services']
   };
+
+  /* service areas: the same cities as the LocalBusiness block in index.html and the visible copy */
+  var CITIES = ['Pali', 'Jaipur', 'Jodhpur', 'Udaipur', 'Kota', 'Ajmer', 'Bikaner', 'Alwar', 'Sikar'];
+  function areaServed() {
+    return CITIES.map(function (c) { return { '@type': 'City', name: c }; })
+      .concat([{ '@type': 'State', name: 'Rajasthan' }, { '@type': 'Country', name: 'India' }]);
+  }
 
   var PATHS = { home: '/', budgetPlanner: '/budgetPlanner', breakEven: '/breakEven', businessPlan: '/businessPlan' };
   function urlFor(v) { return SITE + (PATHS[v] || '/' + v).replace(/^\/$/, '/'); }
@@ -108,8 +117,8 @@
         serviceType: svc[1],
         description: what,
         url: pageUrl,
-        provider: { '@id': ORG_ID },
-        areaServed: [{ '@type': 'AdministrativeArea', name: 'Rajasthan' }, { '@type': 'Country', name: 'India' }],
+        provider: { '@id': SITE + '/#business' },
+        areaServed: areaServed(),
         availableLanguage: ['English', 'Hindi']
       });
     }

@@ -1,11 +1,11 @@
 (function () {
 const LISTS = [
  ['Get Online', 'A credible online presence, built to convert.', [
-  ['website', 'Custom website', 'A fast, mobile-friendly business website that builds trust and brings inquiries.', 1, 1], ['app', 'Mobile app', 'An Android and iOS app for your customers, for booking or ordering.', 1], ['gbp', 'Google Maps and Business Profile', 'Be the trusted name on Google Maps.', 1], ['uiux', 'UI/UX design', 'Clean, easy-to-use website and app design that gets visitors to take action.', 1]]],
+  ['website', 'Custom website', 'A fast, mobile-friendly business website for shops, clinics and institutes that builds trust and brings inquiries.', 1, 1], ['app', 'Mobile app', 'Mobile app development in Pali: an Android and iOS app for customer booking or ordering.', 1], ['gbp', 'Google Maps and Business Profile', 'Be the trusted name on Google Maps in Pali and across Rajasthan.', 1], ['uiux', 'UI/UX design', 'Clean, easy-to-use website and app design that gets visitors to take action.', 1]]],
  ['Get Customers', 'Reach the right buyers on Google, Instagram and Facebook.', [
-  ['seo', 'Website SEO and free audit', 'A speed and issue checkup, so people ready to buy can find you on Google.', 1], ['meta', 'Meta ads', 'Instagram and Facebook ads built to bring qualified leads.', 1], ['social', 'Social media', 'A steady brand presence, planned and published for you.', 1]]],
+  ['seo', 'Website SEO and free audit', 'A free website SEO audit and speed checkup, so people ready to buy can find you on Google.', 1], ['meta', 'Meta ads', 'Instagram and Facebook ads built to bring qualified leads.', 1], ['social', 'Social media', 'A steady brand presence, planned and published for you.', 1]]],
  ['Talk to customers automatically', 'Every lead answered fast, at any hour.', [
-  ['chatbot', 'AI chatbot', 'Answers customer questions and collects inquiries on your website and WhatsApp.', 1], ['whatsapp', 'WhatsApp agent', 'Replies to customers on WhatsApp for you.', 1], ['voice', 'Voice agent', 'Calls and follows up leads in their own language.', 1]]],
+  ['chatbot', 'AI chatbot', 'A WhatsApp AI chatbot that answers customer questions and collects inquiries on your website too.', 1], ['whatsapp', 'WhatsApp agent', 'Replies to customers on WhatsApp for you.', 1], ['voice', 'Voice agent', 'Calls and follows up leads in their own language.', 1]]],
  ['Save time', 'Let software handle the daily routine.', [
   ['followup', 'Lead follow-up', 'Every enquiry gets a reply without you chasing.', 1], ['booking', 'Booking and reminders', 'Customers book alone and never forget.', 1], ['invoices', 'Invoices and payment reminders', 'Bills go out and dues get chased for you.', 0], ['orders', 'Online orders', 'Take orders from your site or WhatsApp.', 0], ['dash', 'Dashboards', 'See sales and leads on one screen.', 1]]]
 ];
