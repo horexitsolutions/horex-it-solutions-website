@@ -751,6 +751,68 @@ const HI = {
 };
 
 /* home view (fills only keys that are not already translated) */
+/* Hindi lines for the Services hub (/services), same fill-missing rule */
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+"Services hub": "सर्विस हब",
+"Custom websites, mobile apps, easy-to-use design, Google Maps and SEO help, chatbots and WhatsApp automation for founders and growing companies. You tell us what you need. We build it and keep it running.": "कस्टम वेबसाइट, मोबाइल ऐप, आसान डिज़ाइन, Google Maps और SEO मदद, चैटबॉट और WhatsApp ऑटोमेशन, संस्थापकों और बढ़ती कंपनियों के लिए। आप बताइए क्या चाहिए। हम बनाते हैं और चलाए रखते हैं।",
+"What it is": "यह क्या है",
+"Horex IT Solutions is a website design company in Pali, Rajasthan. It offers custom website development, mobile apps for Android and iOS, AI chatbots and WhatsApp automation, website SEO and free audits, Google Business Profile setup, UI/UX design, ads, social media, booking reminders and dashboards for small businesses and startups across India.": "Horex IT Solutions पाली, राजस्थान की वेबसाइट डिज़ाइन कंपनी है। हम पूरे भारत के छोटे बिज़नेस और स्टार्टअप के लिए कस्टम वेबसाइट, Android और iOS मोबाइल ऐप, AI चैटबॉट और WhatsApp ऑटोमेशन, वेबसाइट SEO और फ्री ऑडिट, Google Business Profile सेटअप, UI/UX डिज़ाइन, विज्ञापन, सोशल मीडिया, बुकिंग रिमाइंडर और डैशबोर्ड बनाते हैं।",
+"All Rajasthan": "पूरा राजस्थान",
+"All services": "सभी सेवाएं",
+"Custom website": "कस्टम वेबसाइट",
+"Mobile app": "मोबाइल ऐप",
+"Google Maps and Business Profile": "Google Maps और Business Profile",
+"UI/UX design": "UI/UX डिज़ाइन",
+"Clean, easy-to-use website and app design that gets visitors to take action.": "साफ़, आसान वेबसाइट और ऐप डिज़ाइन जो विज़िटर से कदम उठवाता है।",
+"Website SEO and free audit": "वेबसाइट SEO और फ्री ऑडिट",
+"Meta ads": "Meta विज्ञापन",
+"Social media": "सोशल मीडिया",
+"AI chatbot": "AI चैटबॉट",
+"WhatsApp agent": "WhatsApp एजेंट",
+"Voice agent": "वॉइस एजेंट",
+"Lead follow-up": "लीड फॉलो-अप",
+"Booking and reminders": "बुकिंग और रिमाइंडर",
+"Invoices and payment reminders": "इनवॉइस और पेमेंट रिमाइंडर",
+"Online orders": "ऑनलाइन ऑर्डर",
+"Dashboards": "डैशबोर्ड",
+"Instagram and Facebook ads built to bring qualified leads.": "Instagram और Facebook विज्ञापन जो सही लीड लाते हैं।",
+"A steady brand presence, planned and published for you.": "लगातार ब्रांड मौजूदगी, आपके लिए प्लान और पब्लिश की गई।",
+"Replies to customers on WhatsApp for you.": "WhatsApp पर ग्राहकों को आपकी तरफ से जवाब देता है।",
+"Calls and follows up leads in their own language.": "लीड को उनकी अपनी भाषा में कॉल और फॉलो-अप करता है।",
+"Every enquiry gets a reply without you chasing.": "हर पूछताछ को जवाब मिलता है, आपको पीछे नहीं पड़ना पड़ता।",
+"Customers book alone and never forget.": "ग्राहक खुद बुक करते हैं और कभी नहीं भूलते।",
+"Bills go out and dues get chased for you.": "बिल भेजे जाते हैं और बकाया की याद दिलाई जाती है।",
+"Take orders from your site or WhatsApp.": "अपनी साइट या WhatsApp से ऑर्डर लीजिए।",
+"See sales and leads on one screen.": "बिक्री और लीड एक स्क्रीन पर देखिए।",
+"Free website SEO & speed checkup": "फ्री वेबसाइट SEO और स्पीड चेकअप",
+"Free demo website": "फ्री डेमो वेबसाइट",
+"Start a new business online": "नया बिज़नेस ऑनलाइन शुरू कीजिए",
+"Free business tools": "फ्री बिज़नेस टूल",
+"Google review QR poster": "Google रिव्यू QR पोस्टर",
+"WhatsApp link & QR maker": "WhatsApp लिंक और QR मेकर",
+"Startup budget planner": "स्टार्टअप बजट प्लानर",
+"Price & break-even calculator": "प्राइस और ब्रेक-ईवन कैलकुलेटर",
+"Business name generator": "बिज़नेस नाम जनरेटर",
+"Get a free quote": "फ्री कोट पाइए",
+"Contact Horex IT Solutions": "Horex IT Solutions से संपर्क करें",
+"More from Horex IT Solutions": "Horex IT Solutions से और",
+"Frequently Asked Questions": "अक्सर पूछे जाने वाले सवाल",
+"What we don’t do": "हम क्या नहीं करते",
+"GST registration or filing, Udyam registration, trademark search or filing, company incorporation, or tax, legal or accounting advice. Udyam registration is free on the government portal, udyamregistration.gov.in, and trademark work is done by a trademark agent or lawyer.": "GST रजिस्ट्रेशन या फाइलिंग, उद्यम रजिस्ट्रेशन, ट्रेडमार्क सर्च या फाइलिंग, कंपनी रजिस्ट्रेशन, या टैक्स, कानूनी या अकाउंटिंग सलाह। उद्यम रजिस्ट्रेशन सरकारी पोर्टल udyamregistration.gov.in पर मुफ़्त है, और ट्रेडमार्क का काम ट्रेडमार्क एजेंट या वकील करते हैं।",
+"Your next customer is searching right now. Tell us what you need. We reply within 1 working day.": "आपका अगला ग्राहक अभी खोज रहा है। बताइए आपको क्या चाहिए। हम 1 कार्य दिवस में जवाब देते हैं।",
+"Which service should I start with?": "मुझे किस सेवा से शुरू करना चाहिए?",
+"If you already have a business, start with the free audit. It shows what is stopping customers from finding you. If you are starting a new business, start with a website and a Google Business Profile.": "अगर आपका बिज़नेस पहले से है, तो फ्री ऑडिट से शुरू कीजिए। यह दिखाता है कि ग्राहक आपको क्यों नहीं ढूंढ पा रहे। नया बिज़नेस शुरू कर रहे हैं तो वेबसाइट और Google Business Profile से शुरू कीजिए।",
+"Do I need to know technical words to work with you?": "क्या आपके साथ काम करने के लिए तकनीकी शब्द जानना ज़रूरी है?",
+"No. Tell us what you want in simple words, in English or Hindi. We explain everything in plain language and send a written plan and price before any work starts.": "नहीं। आप सरल शब्दों में, हिंदी या अंग्रेज़ी में बताइए। हम सब कुछ आसान भाषा में समझाते हैं और काम शुरू होने से पहले लिखित प्लान और कीमत भेजते हैं।",
+"Can I pick more than one service?": "क्या मैं एक से ज़्यादा सेवा चुन सकता हूँ?",
+"Yes. Many businesses combine a website, Google Maps setup and a chatbot or WhatsApp auto-reply. On the quote form you can pick up to three services, and we help you choose the right order.": "हाँ। कई बिज़नेस वेबसाइट, Google Maps सेटअप और चैटबॉट या WhatsApp ऑटो-रिप्लाई एक साथ लेते हैं। कोट फ़ॉर्म में आप तीन सेवाएं तक चुन सकते हैं, और सही क्रम चुनने में हम मदद करते हैं।",
+"Do you work with businesses in my city in Rajasthan?": "क्या आप राजस्थान में मेरे शहर के बिज़नेस के साथ काम करते हैं?",
+"Yes. We are based in Pali and work with businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar and other towns across Rajasthan, mostly by phone, WhatsApp and email.": "हाँ। हम पाली में हैं और जयपुर, जोधपुर, उदयपुर, कोटा, अजमेर, बीकानेर, अलवर, सीकर और राजस्थान के दूसरे शहरों के बिज़नेस के साथ काम करते हैं, ज़्यादातर फ़ोन, WhatsApp और ईमेल से।",
+"Do you have app developers for Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar?": "क्या आपके पास जयपुर, जोधपुर, उदयपुर, कोटा, अजमेर, बीकानेर, अलवर और सीकर के लिए ऐप डेवलपर हैं?",
+"Yes. Our team in Pali builds Android and iOS apps for businesses in all of these cities and works online by phone, WhatsApp and video call, so you never need to travel.": "हाँ। पाली में हमारी टीम इन सभी शहरों के बिज़नेस के लिए Android और iOS ऐप बनाती है और फ़ोन, WhatsApp और वीडियो कॉल से ऑनलाइन काम करती है, इसलिए आपको यात्रा नहीं करनी पड़ती।",
+"Can you set up Google Maps and Business Profile in Pali?": "क्या आप पाली में Google Maps और Business Profile सेटअप कर सकते हैं?",
+"Yes. We set up and improve Google Business Profiles for shops, clinics and institutes in Pali and across Rajasthan, so customers nearby can find you on Google Maps.": "हाँ। हम पाली और पूरे राजस्थान में दुकानों, क्लिनिक और संस्थानों के लिए Google Business Profile सेटअप और बेहतर करते हैं, ताकि आसपास के ग्राहक आपको Google Maps पर ढूंढ सकें।"
+});
 /* Hindi lines for the local-SEO copy (same fill-missing rule as the block below) */
 (function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
 "Horex IT Solutions is a website developer and app development team in Pali, Rajasthan. We build business websites, mobile apps, Google Maps listings and WhatsApp AI chatbots for shops, clinics, coaching institutes and startups across Rajasthan and India.": "Horex IT Solutions पाली, राजस्थान की वेबसाइट डेवलपर और ऐप डेवलपमेंट टीम है। हम राजस्थान और पूरे भारत में दुकानों, क्लिनिक, कोचिंग संस्थानों और स्टार्टअप के लिए बिज़नेस वेबसाइट, मोबाइल ऐप, Google Maps लिस्टिंग और WhatsApp AI चैटबॉट बनाते हैं।",
@@ -865,6 +927,7 @@ const HI = {
       e.placeholder = hi && HI[e.dataset.en] ? HI[e.dataset.en] : e.dataset.en;
     });
     if (window.homeLang) window.homeLang(hi);
+    if (window.svLang) window.svLang(hi);
     document.documentElement.lang = hi ? 'hi' : 'en';
     const b = document.getElementById('langToggle'); if (b) b.textContent = hi ? 'Read in English' : 'हिंदी में पढ़ें';
     if (window.auditRender) window.auditRender();
