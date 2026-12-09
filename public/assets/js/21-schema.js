@@ -64,6 +64,10 @@
       var q = txt(c.querySelector('[data-q]')), a = txt(c.querySelector('[data-a]'));
       if (q && a) pairs.push([q, a]);
     });
+    root.querySelectorAll('[data-faq-details] details').forEach(function (d) {
+      var q = txt(d.querySelector('summary')), a = txt(d.querySelector('.a'));
+      if (q && a) pairs.push([q, a]);
+    });
     root.querySelectorAll('.faq').forEach(function (f) {
       var q = txt(f.querySelector('button span')), a = txt(f.querySelector('.faq-body p'));
       if (q && a) pairs.push([q, a]);
