@@ -842,6 +842,51 @@ const HI = {
 "A WhatsApp AI chatbot that answers customer questions and collects inquiries on your website too.": "WhatsApp AI चैटबॉट जो ग्राहकों के सवालों का जवाब देता है और आपकी वेबसाइट पर भी पूछताछ इकट्ठा करता है।"
 });
 (function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+/* Services hub redesign: explorer stage, positioning and closing call to action */
+"Horex IT Solutions is an execution-first digital and IT studio in Pali, Rajasthan.": "Horex IT Solutions पाली, राजस्थान का एक एक्ज़ीक्यूशन-फ़र्स्ट डिजिटल और आईटी स्टूडियो है।",
+"For businesses in Rajasthan:": "राजस्थान के बिज़नेस के लिए:",
+"In short": "संक्षेप में",
+"Free audits show what to fix first. Then search and ads bring people who are ready to buy.": "फ्री ऑडिट बताता है कि पहले क्या सुधारना है। फिर सर्च और विज्ञापन खरीदने को तैयार लोगों को लाते हैं।",
+"Chatbots and agents reply in Hindi and English, even at night, and pass real leads to your team.": "चैटबॉट और एजेंट हिंदी और अंग्रेज़ी में जवाब देते हैं, रात में भी, और असली लीड आपकी टीम को सौंपते हैं।",
+"Follow-ups, bookings, bills and orders run on their own, and one dashboard shows how the business is doing.": "फॉलो-अप, बुकिंग, बिल और ऑर्डर अपने आप चलते हैं, और एक डैशबोर्ड दिखाता है कि बिज़नेस कैसा चल रहा है।",
+"Chat on WhatsApp": "WhatsApp पर चैट करें",
+"Reply within 1 working day": "1 कार्य दिवस में जवाब",
+"Written quote first": "पहले लिखित कोटेशन",
+"100% ownership": "100% मालिकाना हक़"
+});
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+/* Services hub redesign: hero stage, explorer, process */
+"Horex IT Solutions builds the websites, apps, Google listings and chatbots that help shops, clinics, institutes and startups get found and get enquiries. You tell us what you need in plain words. We send the scope and price in writing, then build it.": "Horex IT Solutions वेबसाइट, ऐप, Google लिस्टिंग और चैटबॉट बनाता है, जिससे दुकानें, क्लिनिक, संस्थान और स्टार्टअप ढूंढे जाएं और उन्हें पूछताछ मिले। आप सादे शब्दों में बताइए कि क्या चाहिए। हम लिखित में स्कोप और कीमत भेजते हैं, फिर बनाते हैं।",
+"Get free business checkup": "फ्री बिज़नेस चेकअप पाएं",
+"Fast website": "तेज़ वेबसाइट",
+"Google Maps": "Google Maps",
+"Works on every phone": "हर फोन पर चलती है",
+"Fast": "तेज़",
+"Order on WhatsApp in one tap": "एक टैप में WhatsApp पर ऑर्डर करें",
+"Business website": "बिज़नेस वेबसाइट",
+"Illustrative sample": "उदाहरण के लिए नमूना",
+"Sample conversation": "नमूना बातचीत",
+"WhatsApp AI chatbot": "WhatsApp AI चैटबॉट",
+"Online · replies in Hindi and English": "ऑनलाइन · हिंदी और अंग्रेज़ी में जवाब",
+"Clinic assistant": "क्लिनिक असिस्टेंट",
+"Call": "कॉल",
+"Scope and price in writing within 1 working day": "1 कार्य दिवस में लिखित स्कोप और कीमत",
+"Four groups of services. Choose one to see a short animated preview and the services inside it.": "सेवाओं के चार समूह। एक चुनिए और छोटा एनिमेटेड प्रीव्यू और उसके अंदर की सेवाएं देखिए।",
+"Build trust": "भरोसा बनाएं",
+"Reach buyers": "खरीदारों तक पहुंचें",
+"Answer fast": "तुरंत जवाब दें",
+"Automate routine": "रोज़ का काम ऑटोमेट करें",
+"Your website, app and Google listing work together so customers find you and trust you before they call.": "आपकी वेबसाइट, ऐप और Google लिस्टिंग साथ काम करती हैं, ताकि ग्राहक आपको ढूंढें और कॉल करने से पहले ही भरोसा करें।",
+"2 minutes": "2 मिनट",
+"Fill the short form or message us on WhatsApp. Plain words are fine, in English or Hindi.": "छोटा फ़ॉर्म भरिए या WhatsApp पर मैसेज कीजिए। सादे शब्द चलेंगे, हिंदी या अंग्रेज़ी में।",
+"1 working day": "1 कार्य दिवस",
+"Get the plan and price in writing": "प्लान और कीमत लिखित में पाएं",
+"We reply with a clear scope, timeline and fixed price. Nothing starts before you agree.": "हम साफ़ स्कोप, समय-सीमा और तय कीमत के साथ जवाब देते हैं। आपके हामी भरने से पहले कुछ शुरू नहीं होता।",
+"1–2 weeks": "1–2 हफ़्ते",
+"We build, you own it": "हम बनाते हैं, मालिक आप रहते हैं",
+"Standard websites go live in 1–2 weeks. The domain, hosting and custom code are yours.": "स्टैंडर्ड वेबसाइट 1–2 हफ़्तों में लाइव हो जाती हैं। डोमेन, होस्टिंग और कस्टम कोड आपके अपने हैं।"
+});
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
 "Pali, Rajasthan · Serving all of Rajasthan & India": "पाली, राजस्थान · पूरे राजस्थान और भारत में सेवा",
 "Custom Websites,": "कस्टम वेबसाइट,",
 "Mobile Apps & AI Solutions": "मोबाइल ऐप और AI समाधान",
