@@ -751,6 +751,59 @@ const HI = {
 };
 
 /* home view (fills only keys that are not already translated) */
+/* Hindi lines for the Free tools hub (/freetools): goal bar, preview stage and cards. Same fill-missing rule as the blocks below.
+   Sample names and the sample chat line in the previews stay in English on purpose. */
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+'Free · No login':'फ्री · कोई लॉगिन नहीं',
+'Free business tools for shops, clinics and startups in Rajasthan':'राजस्थान की दुकानों, क्लिनिक और स्टार्टअप के लिए फ्री बिज़नेस टूल',
+'Startup Budget Planner, Price & Break-Even Calculator, Business Name Generator, UPI QR Standee, WhatsApp Link & QR and Google Review QR. Made for Indian shops, clinics, salons and service businesses. No login, no fees. Everything is made on your own phone; we do not save what you type.':'स्टार्टअप बजट प्लानर, प्राइस और ब्रेक-ईवन कैलकुलेटर, बिज़नेस नेम जनरेटर, UPI QR स्टैंडी, WhatsApp लिंक और QR तथा Google रिव्यू QR। भारतीय दुकानों, क्लिनिक, सैलून और सर्विस बिज़नेस के लिए बनाए गए। कोई लॉगिन नहीं, कोई फीस नहीं। सब कुछ आपके अपने फोन पर बनता है; आप जो टाइप करते हैं उसे हम सेव नहीं करते।',
+'No login':'कोई लॉगिन नहीं',
+'No fees':'कोई फीस नहीं',
+'Runs on your phone · Nothing saved':'आपके फोन पर चलता है · कुछ सेव नहीं होता',
+'Browse the tools ↓':'टूल देखें ↓',
+'tool':'टूल','tools':'टूल','ready':'तैयार','coming soon':'जल्द आ रहा है',
+'ready to open':'खुलने के लिए तैयार','logins needed':'लॉगिन चाहिए',
+'Startup budget':'स्टार्टअप बजट','Start costs':'शुरुआती खर्च','Your money lasts':'आपका पैसा चलेगा','6 months':'6 महीने',
+'Print on one page':'एक पेज पर प्रिंट करें','Scan & Pay':'स्कैन करें और पेमेंट करें','Break-even':'ब्रेक-ईवन','Sales you need':'ज़रूरी बिक्री',
+'WhatsApp link':'WhatsApp लिंक','Nothing saved':'कुछ सेव नहीं','Review QR':'रिव्यू QR','A4 · A5 · sticker':'A4 · A5 · स्टिकर',
+'What it is':'यह क्या है',
+'Horex IT Solutions free tools are simple online tools for business owners: Startup Budget Planner, Price & Break-Even Calculator, Business Name Generator, UPI QR Standee, WhatsApp Link & QR, and Google Review QR. They run on your own phone, need no login, and we do not save what you type.':'Horex IT Solutions के फ्री टूल बिज़नेस मालिकों के लिए आसान ऑनलाइन टूल हैं: स्टार्टअप बजट प्लानर, प्राइस और ब्रेक-ईवन कैलकुलेटर, बिज़नेस नेम जनरेटर, UPI QR स्टैंडी, WhatsApp लिंक और QR, और Google रिव्यू QR। ये आपके अपने फोन पर चलते हैं, लॉगिन नहीं चाहिए, और आप जो टाइप करते हैं उसे हम सेव नहीं करते।',
+'For businesses in Rajasthan':'राजस्थान के बिज़नेस के लिए',
+'Made for shops, clinics, salons and startups in Rajasthan and across India. For example, a cafe in Jaipur can plan its opening budget, and a shop in Pali can print a Google review poster for its counter.':'राजस्थान और पूरे भारत की दुकानों, क्लिनिक, सैलून और स्टार्टअप के लिए बनाया गया। जैसे, जयपुर का कैफे अपना ओपनिंग बजट बना सकता है, और पाली की दुकान अपने काउंटर के लिए Google रिव्यू पोस्टर प्रिंट कर सकती है।',
+'Cafe in Jaipur':'जयपुर का कैफे','plans its opening budget':'अपना ओपनिंग बजट बनाता है',
+'Shop in Pali':'पाली की दुकान','prints a Google review poster':'Google रिव्यू पोस्टर प्रिंट करती है',
+'The tools':'टूल',
+'Pick a goal, find the tool':'लक्ष्य चुनें, सही टूल पाएँ',
+'Choose what you are doing today. The preview shows what each tool gives you, and the matching cards light up below.':'आज आप क्या कर रहे हैं, यह चुनें। प्रीव्यू दिखाता है कि हर टूल से आपको क्या मिलता है, और नीचे मेल खाते कार्ड चमक उठते हैं।',
+'Starting from scratch':'शून्य से शुरुआत','Getting local customers':'लोकल ग्राहक पाना','Counter print & UPI pay':'काउंटर प्रिंट और UPI पेमेंट',
+'Ready to open':'खोलने के लिए तैयार','Live':'लाइव',
+'Your kind of business':'आपका बिज़नेस','Self-check list':'खुद जाँचने की सूची','Easy to say and spell':'बोलने और लिखने में आसान',
+'Not too close to another shop':'किसी दूसरी दुकान के नाम से ज़्यादा मिलता-जुलता नहीं','Handles free on social media':'सोशल मीडिया हैंडल उपलब्ध',
+'Ideas only, not a legal check. Sample names.':'सिर्फ़ आइडिया, कानूनी जाँच नहीं। नमूना नाम।',
+'Browse all tools':'सभी टूल देखें','All tools':'सभी टूल',
+'Starting a business':'बिज़नेस शुरू करना','Get more customers':'ज़्यादा ग्राहक पाएँ','Print and pay':'प्रिंट और पेमेंट',
+'Name it, cost it, price it, plan it.':'नाम रखें, खर्च जोड़ें, कीमत तय करें, प्लान बनाएँ।','Preview':'प्रीव्यू',
+'Look good online and get found.':'ऑनलाइन अच्छे दिखें और ढूँढे जाएँ।','Counter-ready prints and payment.':'काउंटर के लिए तैयार प्रिंट और पेमेंट।',
+'Next step':'अगला कदम','Need more than a free tool?':'फ्री टूल से ज़्यादा चाहिए?',
+'All Horex services':'Horex की सभी सर्विस','Custom website development':'कस्टम वेबसाइट डेवलपमेंट','Google Maps & Business Profile setup':'Google Maps और Business Profile सेटअप','AI chatbots':'AI चैटबॉट',
+'Frequently Asked Questions':'अक्सर पूछे जाने वाले सवाल',
+'Are the free tools really free?':'क्या ये फ्री टूल सच में फ्री हैं?',
+'Yes. There is no login, no payment and no hidden fee. Everything runs on your own phone or computer.':'हाँ। कोई लॉगिन नहीं, कोई पेमेंट नहीं और कोई छिपी फीस नहीं। सब कुछ आपके अपने फोन या कंप्यूटर पर चलता है।',
+'Do you save the numbers or names I type?':'क्या आप मेरे टाइप किए नंबर या नाम सेव करते हैं?',
+'No. The tools work in your browser and your budget numbers, WhatsApp number and name ideas are not saved or sent to us.':'नहीं। टूल आपके ब्राउज़र में चलते हैं और आपके बजट के नंबर, WhatsApp नंबर और नाम के आइडिया न सेव होते हैं, न हमें भेजे जाते हैं।',
+'Which tool should I use first?':'मुझे पहले कौन सा टूल इस्तेमाल करना चाहिए?',
+'If you are starting a business, begin with the Business Name Generator and the Startup Budget Planner. If you already sell something, try the Price & Break-Even Calculator and the Google Review QR poster.':'अगर आप बिज़नेस शुरू कर रहे हैं, तो बिज़नेस नेम जनरेटर और स्टार्टअप बजट प्लानर से शुरू करें। अगर आप पहले से कुछ बेचते हैं, तो प्राइस और ब्रेक-ईवन कैलकुलेटर और Google रिव्यू QR पोस्टर आज़माएँ।',
+'Want your own website too?':'क्या आपको अपनी वेबसाइट भी चाहिए?',
+'Pali, Rajasthan · Serving all India':'पाली, राजस्थान · पूरे भारत में सेवा',
+'Loved your visit?':'आपकी विज़िट पसंद आई?','Review us on Google':'हमें Google पर रिव्यू दें','Scan & review':'स्कैन करें और रिव्यू दें',
+'Size':'साइज़','Language':'भाषा','Sticker':'स्टिकर','A shop in Pali can print this for its counter.':'पाली की दुकान इसे अपने काउंटर के लिए प्रिंट कर सकती है।',
+'Your number':'आपका नंबर','Your link':'आपका लिंक','Scan to chat':'चैट के लिए स्कैन करें',
+'Interiors':'इंटीरियर','Equipment':'उपकरण','Stock':'स्टॉक','Licences':'लाइसेंस',
+'Sample numbers':'नमूना आँकड़े','How long your money lasts':'आपका पैसा कितने समय चलेगा',
+'You keep per sale':'हर बिक्री पर आपकी बचत','Your margin':'आपका मार्जिन','Sales to break even':'ब्रेक-ईवन के लिए बिक्री','Costs':'लागत','Sales':'बिक्री',
+'My business plan':'मेरा बिज़नेस प्लान','One page':'एक पेज'
+});
+
 /* Hindi lines for the Services hub (/services), same fill-missing rule */
 (function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
 "Services hub": "सर्विस हब",
@@ -973,6 +1026,7 @@ const HI = {
     });
     if (window.homeLang) window.homeLang(hi);
     if (window.svLang) window.svLang(hi);
+    if (window.ftLang) window.ftLang(hi);
     document.documentElement.lang = hi ? 'hi' : 'en';
     const b = document.getElementById('langToggle'); if (b) b.textContent = hi ? 'Read in English' : 'हिंदी में पढ़ें';
     if (window.auditRender) window.auditRender();
