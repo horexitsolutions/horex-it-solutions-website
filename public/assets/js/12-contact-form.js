@@ -165,6 +165,20 @@
     document.documentElement.classList.add('cx-js');
   } catch (err) { document.documentElement.classList.remove('cx-js'); }
 
+
+  /* ---------- extra motion: form fields stagger in, hero card tilts with the pointer ---------- */
+  if (!RM && 'IntersectionObserver' in window) {
+    var fc = $('#cxFormc');
+    [].forEach.call(fc.querySelectorAll('#ct-body>*'), function (e, i) { e.style.setProperty('--n', i); });
+    var fo = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { fc.classList.add('cx-stg'); setTimeout(function () { fc.classList.remove('cx-stg'); }, 1900); fo.disconnect(); } }); }, { threshold: .15 });
+    fo.observe(fc);
+    var hero = $('.cx-hero'), fr = $('.cx-frame svg.cx-main');
+    if (hero && fr && window.matchMedia('(hover:hover)').matches) {
+      hero.addEventListener('pointermove', function (e) { var r = fr.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; fr.style.setProperty('--ry', (Math.max(-.7, Math.min(.7, x)) * 9) + 'deg'); fr.style.setProperty('--rx', (Math.max(-.7, Math.min(.7, y)) * -7) + 'deg'); });
+      hero.addEventListener('pointerleave', function () { fr.style.setProperty('--ry', '0deg'); fr.style.setProperty('--rx', '0deg'); });
+    }
+  }
+
   render();
 
   /* router hooks: a fresh form when coming back after sending, and the admin/quote re-render chain */
