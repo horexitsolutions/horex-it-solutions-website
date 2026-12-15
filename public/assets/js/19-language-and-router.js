@@ -804,6 +804,63 @@ const HI = {
 'My business plan':'मेरा बिज़नेस प्लान','One page':'एक पेज'
 });
 
+/* Hindi lines for the Contact page (/contact), same fill-missing rule */
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+  "Ask about websites, apps and AI add-ons and get a fixed price.": "वेबसाइट, ऐप और AI ऐड-ऑन के बारे में पूछें और तय कीमत पाएँ।",
+  "Tell us what you need": "हमें बताइए आपको क्या चाहिए",
+  "We are based in Pali, Rajasthan, and work with businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar and across Rajasthan by phone, WhatsApp and email.": "हम पाली, राजस्थान में हैं और जयपुर, जोधपुर, उदयपुर, कोटा, अजमेर, बीकानेर, अलवर, सीकर और पूरे राजस्थान के व्यवसायों के साथ फ़ोन, WhatsApp और ईमेल पर काम करते हैं।",
+  "Your request": "आपकी रिक्वेस्ट",
+  "Written scope": "लिखित स्कोप",
+  "What we build": "हम क्या बनाएँगे",
+  "Fixed price": "तय कीमत",
+  "Timeline": "समय-सीमा",
+  "we reply in writing": "हम लिखित में जवाब देते हैं",
+  "Pali, Rajasthan": "पाली, राजस्थान",
+  "All India by phone": "पूरे भारत में फ़ोन पर",
+  "9 am – 9 pm": "सुबह 9 – रात 9",
+  "When we contact you": "हम आपसे तब संपर्क करते हैं",
+  "Quick answers": "जल्दी जवाब",
+  "How fast do you reply?": "आप कितनी जल्दी जवाब देते हैं?",
+  "Within 1 working day": "1 कार्य दिवस के अंदर",
+  "Our team reads every request and replies with a written quote.": "हमारी टीम हर रिक्वेस्ट पढ़ती है और लिखित कोट के साथ जवाब देती है।",
+  "When do you contact me?": "आप मुझसे कब संपर्क करेंगे?",
+  "9 am to 9 pm": "सुबह 9 से रात 9 बजे तक",
+  "Free to ask. No payment is taken on this page.": "पूछना मुफ़्त है। इस पेज पर कोई भुगतान नहीं लिया जाता।",
+  "Where are you based?": "आप कहाँ स्थित हैं?",
+  "We work across Rajasthan and India by phone, WhatsApp and email.": "हम पूरे राजस्थान और भारत में फ़ोन, WhatsApp और ईमेल पर काम करते हैं।",
+  "Local service area": "स्थानीय सेवा क्षेत्र",
+  "Based in Pali, serving all Rajasthan": "पाली में स्थित, पूरे राजस्थान में सेवा",
+  "Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar": "जयपुर, जोधपुर, उदयपुर, कोटा, अजमेर, बीकानेर, अलवर और सीकर",
+  "By phone, WhatsApp and email, anywhere in India": "फ़ोन, WhatsApp और ईमेल पर, भारत में कहीं भी",
+  "Tap a city to fill it into the form below": "शहर पर टैप करें, वह नीचे फ़ॉर्म में भर जाएगा",
+  "Pali": "पाली",
+  "Jaipur": "जयपुर",
+  "Jodhpur": "जोधपुर",
+  "Udaipur": "उदयपुर",
+  "Kota": "कोटा",
+  "Ajmer": "अजमेर",
+  "Bikaner": "बीकानेर",
+  "Alwar": "अलवर",
+  "Sikar": "सीकर",
+  "Other ways to reach us": "हम तक पहुँचने के और तरीके",
+  "Please use the form, or call or WhatsApp us.": "कृपया फ़ॉर्म इस्तेमाल करें, या हमें कॉल या WhatsApp करें।",
+  "Free · about a minute": "मुफ़्त · लगभग एक मिनट",
+  "Send us your request": "हमें अपनी रिक्वेस्ट भेजें",
+  "0 of 3 required": "0 / 3 ज़रूरी",
+  "1 of 3 required": "1 / 3 ज़रूरी",
+  "2 of 3 required": "2 / 3 ज़रूरी",
+  "3 of 3 required": "3 / 3 ज़रूरी",
+  "Your request so far": "अब तक की आपकी रिक्वेस्ट",
+  "Not sent yet": "अभी भेजा नहीं गया",
+  "Name": "नाम",
+  "Mobile": "मोबाइल",
+  "Needs": "ज़रूरतें",
+  "Start": "शुरुआत",
+  "Send another request": "एक और रिक्वेस्ट भेजें",
+  "Not sure what to ask for?": "पक्का नहीं कि क्या माँगें?",
+  "Start with the free audit. It shows what to fix first, and we can quote from there.": "मुफ़्त ऑडिट से शुरू करें। यह दिखाता है कि पहले क्या ठीक करना है, और वहीं से हम कोट दे सकते हैं।"
+});
+
 /* Hindi lines for the Services hub (/services), same fill-missing rule */
 (function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
 "Services hub": "सर्विस हब",
@@ -1027,6 +1084,7 @@ const HI = {
     if (window.homeLang) window.homeLang(hi);
     if (window.svLang) window.svLang(hi);
     if (window.ftLang) window.ftLang(hi);
+    if (window.cxLang) window.cxLang(hi);
     document.documentElement.lang = hi ? 'hi' : 'en';
     const b = document.getElementById('langToggle'); if (b) b.textContent = hi ? 'Read in English' : 'हिंदी में पढ़ें';
     if (window.auditRender) window.auditRender();

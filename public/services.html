@@ -1674,53 +1674,414 @@ html.hm-js #view-home .zrv{transition:opacity .9s var(--ease),transform 1.1s var
   </main>
 </div>
 </div>
-<div id="view-contact" class="hidden">
-<main class="relative overflow-hidden">
- <div class="glow -top-24 -right-24 w-[28rem] h-[28rem]" style="background:radial-gradient(circle,rgba(0,168,107,.35),transparent 70%)"></div>
- <div class="glow top-[50rem] -left-28 w-96 h-96" style="background:radial-gradient(circle,rgba(0,51,102,.2),transparent 70%)"></div>
- <div class="relative max-w-6xl mx-auto px-5 pb-16">
-  <nav class="pt-8 text-sm font-semibold text-slate2 flex flex-wrap items-center gap-2" aria-label="Breadcrumb"><a href="/" data-go="home" class="hover:text-em2 transition">Home</a><span>/</span><span class="text-navy">Contact</span></nav>
-  <section class="pt-8 pb-10 grid lg:grid-cols-3 gap-8 items-end">
-   <div class="lg:col-span-2"><h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Tell us what you need</h1>
-    <p class="mt-5 text-lg text-slate2 leading-relaxed">One short form is the fastest way. Our team reads every request, and we reply within 1 working day.</p><p class="mt-3 text-slate2 leading-relaxed">We are based in Pali, Rajasthan, and work with businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar and across Rajasthan by phone, WhatsApp and email.</p></div>
-   <div class="card deep p-6 text-center"><a href="/contact" data-go="contact" data-scroll="ct-form" class="btn inline-block bg-em hover:bg-em2 text-white font-extrabold px-8 py-3.5 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.22)]">Get a quote</a><p class="mt-3 text-sm text-slate2 font-semibold">Free to ask. We contact you between 9 am and 9 pm.</p></div>
-  </section>
-  <section class="grid md:grid-cols-3 gap-5">
-   <div class="card hov deep p-6 flex flex-col"><span class="w-12 h-12 rounded-2xl bg-mint grid place-items-center mb-4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></svg></span><h2 class="text-xl font-extrabold">Prefer email?</h2><div id="ct-email" class="mt-3 text-slate2 flex-1"></div></div>
-   <div class="card hov deep p-6 flex flex-col"><span class="w-12 h-12 rounded-2xl bg-mint grid place-items-center mb-4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></span><h2 class="text-xl font-extrabold">Talk to our AI sales assistant</h2><p class="mt-3 text-slate2 flex-1">Ask about websites, apps and AI add-ons and get a fixed price. This line is answered by AI only, not by a person.</p>
-    <a href="tel:+919414122762" class="mt-4 inline-block text-2xl font-extrabold text-navy hover:text-em2 transition">+91 9414122762</a>
-    <div class="mt-4 flex flex-wrap gap-2"><a href="tel:+919414122762" class="btn bg-em hover:bg-em2 text-white font-bold text-sm px-5 py-2.5 rounded-full">Call +91 9414122762</a><a href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" class="btn bg-white text-navy border-2 border-navy hover:bg-navy hover:text-white font-bold text-sm px-5 py-2.5 rounded-full">WhatsApp us</a></div></div>
-   <div class="card hov deep p-6 flex flex-col"><span class="w-12 h-12 rounded-2xl bg-mint grid place-items-center mb-4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h2 class="text-xl font-extrabold">Want to check your business first?</h2><p class="mt-3 text-slate2 flex-1">The free audit scores your business in about a minute and shows what to fix first.</p><a href="/audit" data-go="audit" class="btn mt-5 self-start bg-em hover:bg-em2 text-white font-bold px-6 py-2.5 rounded-full">Get my free audit</a></div>
-  </section>
-  <section id="ct-form" class="mt-12 max-w-3xl mx-auto card deep p-6 sm:p-9">
-   <h2 class="text-2xl sm:text-3xl font-extrabold">Send us your request</h2>
-   <div id="ct-body">
-    <label class="lbl" for="ct-name">Name *</label><input id="ct-name" class="inp" type="text" autocomplete="name">
-    <div class="grid sm:grid-cols-2 gap-x-5"><div><label class="lbl" for="ct-mobile">Mobile number *</label><input id="ct-mobile" class="inp" type="tel" inputmode="tel" autocomplete="tel"></div><div><label class="lbl" for="ct-city">City *</label><input id="ct-city" class="inp" type="text" autocomplete="address-level2"></div></div>
-    <label class="lbl" for="ct-biz">Business (optional)</label><input id="ct-biz" class="inp" type="text" autocomplete="organization">
-    <div class="flex items-baseline justify-between gap-3"><span class="lbl">What do you need? (pick up to 3)</span><span id="ct-count" class="text-sm font-bold text-em2"></span></div>
-    <div id="ct-pills" class="flex flex-wrap gap-2.5"></div>
-    <p id="ct-limit" class="hidden mt-3 text-sm font-semibold text-em2">You can pick up to 3.</p>
-    <div class="grid sm:grid-cols-2 gap-x-5">
-     <div><label class="lbl" for="ct-budget">Budget</label><select id="ct-budget" class="inp sel-menu"><option value="">Choose a budget</option><option value="Under 10k">Under 10k</option><option value="10k to 50k">10k to 50k</option><option value="50k to 2 lakh">50k to 2 lakh</option><option value="Above 2 lakh">Above 2 lakh</option><option value="Not sure yet">Not sure yet</option></select></div>
-     <div><label class="lbl" for="ct-start">When do you want to start?</label><select id="ct-start" class="inp sel-menu"><option value="">Choose when</option><option value="Start now">Start now</option><option value="Within a month">Within a month</option><option value="Just exploring">Just exploring</option></select></div>
-    </div>
-    <button id="ct-noteBtn" type="button" class="mt-5 font-extrabold text-em2 hover:text-em transition" aria-expanded="false">+ Add a note</button>
-    <textarea id="ct-note" class="inp mt-3 hidden" rows="4" maxlength="1000" aria-label="Note" placeholder="Anything else we should know about your project?"></textarea>
-    <p id="ct-err" role="alert" class="hidden mt-5 rounded-2xl bg-amber-100 text-navy text-sm font-semibold px-4 py-3"></p>
-    <button id="ct-go" type="button" class="btn mt-7 w-full sm:w-auto bg-em hover:bg-em2 text-white font-extrabold text-lg px-12 py-4 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.2)]">Get a quote</button>
-    <p class="mt-3 text-sm text-slate2 font-semibold">We contact you between 9 am and 9 pm. No payment is taken here.</p>
-   </div>
-   <div id="ct-done" class="hidden text-center py-6">
-    <div class="mx-auto w-20 h-20 rounded-full bg-em grid place-items-center shadow-[0_0_0_10px_rgba(0,168,107,.18)]"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-    <h3 class="mt-6 text-3xl font-extrabold"><span>Thank you,</span> <span id="ct-doneName"></span>!</h3>
-    <p class="mt-3 text-slate2 text-lg max-w-md mx-auto">We got your request. We will reply within 1 working day with a written quote.</p>
-    <p class="mt-6 text-sm font-semibold text-slate2">Need help right now?</p>
-    <div class="mt-3 flex flex-wrap justify-center gap-3"><a href="tel:+919414122762" class="btn bg-em hover:bg-em2 text-white font-extrabold px-6 py-3 rounded-full">Call +91 9414122762</a><a href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" class="btn bg-white text-navy border-2 border-navy hover:bg-navy hover:text-white font-extrabold px-6 py-3 rounded-full">WhatsApp us</a></div>
-   </div>
-  </section>
- </div>
-</main>
+<div id="view-contact" class="hidden"><style>
+#view-contact{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
+#view-contact *,#view-contact *::before,#view-contact *::after{box-sizing:border-box}
+#view-contact [hidden]{display:none!important}
+#view-contact a{color:inherit;text-decoration:none}
+#view-contact button{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit}
+#view-contact h1,#view-contact h2,#view-contact h3{font-family:var(--font)}
+#view-contact p{margin:0}
+#view-contact svg{vertical-align:middle}
+#view-contact .cx-page{overflow:hidden;overflow:clip}
+#view-contact{
+  --navy:#001F5B; --navy2:#0A3A86; --em:#009A49; --em2:#007D3B;
+  --bg:#F7F9FC; --bg2:#F4F7F5; --card:#FFFFFF; --line:#DCE4EE; --mint:#E4F5EC; --mint2:#CBE8D8; --sky:#EAF0FA;
+  --ink:#001F5B; --body:#44546A; --mute:#6A7A90; --warn:#FFF4D6;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  color-scheme:light}
+#view-contact *{box-sizing:border-box}
+#view-contact input, #view-contact select, #view-contact textarea{font:inherit;color:inherit}
+#view-contact p{margin:0}
+#view-contact :focus-visible{outline:3px solid var(--em);outline-offset:3px;border-radius:10px}
+#view-contact .cx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view-contact .cx-page{position:relative;overflow:clip;background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 30%,var(--bg) 62%,var(--bg2) 100%)}
+#view-contact .cx-hex{position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17z M28 64v33M2 79l26-15 26 15' fill='none' stroke='%23001F5B' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-image:linear-gradient(180deg,#000 0,#000 20%,transparent 55%);mask-image:linear-gradient(180deg,#000 0,#000 20%,transparent 55%)}
+#view-contact .cx-glow{position:absolute;border-radius:50%;pointer-events:none;filter:blur(8px)}
+#view-contact .cx-wrap{position:relative;max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#view-contact .cx-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:999px;font-weight:800;padding:13px 26px;background:none;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s var(--ease),color .25s var(--ease)}
+#view-contact .cx-btn:hover{transform:translateY(-2px)}
+#view-contact .cx-btn:active{transform:translateY(0) scale(.97)}
+#view-contact .cx-btn-em{background:var(--em);color:#fff;box-shadow:0 0 0 5px rgba(0,154,73,.2)}
+#view-contact .cx-btn-em:hover{background:var(--em2);box-shadow:0 0 0 7px rgba(0,154,73,.22),0 10px 22px rgba(0,31,91,.14)}
+#view-contact .cx-btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+#view-contact .cx-btn-line:hover{background:var(--navy);color:#fff}
+#view-contact .cx-btn-sm{padding:9px 18px;font-size:14px}
+#view-contact h1, #view-contact h2, #view-contact h3{color:var(--ink);margin:0;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+#view-contact h1{font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:800}
+#view-contact h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:800}
+#view-contact h3{font-size:1.1rem;font-weight:800;line-height:1.25}
+#view-contact .cx-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--em2)}
+#view-contact .cx-eyebrow i{width:10px;height:11px;background:var(--em);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-contact .cx-sec{padding:52px 0}
+#view-contact .cx-lead{font-size:1.1rem;line-height:1.7}
+#view-contact .cx-card{background:var(--card);border:1px solid var(--line);border-radius:24px}
+#view-contact .cx-crumb{padding-top:26px;display:flex;flex-wrap:wrap;gap:8px;font-size:14px;font-weight:600;color:var(--mute)}
+#view-contact .cx-crumb a:hover{color:var(--em2)}
+#view-contact .cx-crumb span:last-child{color:var(--navy)}
+#view-contact .cx-hero{padding:30px 0 34px}
+#view-contact .cx-hero-g{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:36px;align-items:center}
+#view-contact .cx-hero .cx-lead{margin-top:16px;max-width:56ch}
+#view-contact .cx-local{margin-top:14px;max-width:62ch;font-size:15.5px;color:var(--body)}
+#view-contact .cx-cta-box{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px 16px;width:fit-content;max-width:100%}
+#view-contact .cx-cta-box p{font-size:14px;font-weight:700;color:var(--body);max-width:30ch;line-height:1.4}
+#view-contact .cx-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+#view-contact .cx-pill{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:700;font-size:13.5px;color:var(--navy)}
+#view-contact .cx-pill svg{width:16px;height:16px;flex:none}
+#view-contact .cx-mk .cx-w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.1em;margin-bottom:-.1em}
+#view-contact .cx-mk .cx-w>span{display:inline-block}
+html.cx-js #view-contact .cx-mk .cx-w>span{transform:translateY(108%);transition:transform .9s var(--ease);transition-delay:calc(var(--k)*45ms)}
+html.cx-js #view-contact .cx-mk.in .cx-w>span{transform:none}
+html.cx-js #view-contact .cx-rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
+html.cx-js #view-contact .cx-rv.in{opacity:1;transform:none}
+#view-contact .cx-frame{position:relative;aspect-ratio:1/.86;max-width:560px;margin-left:auto;width:100%}
+#view-contact .cx-frame .cx-plate{position:absolute;inset:4%;border-radius:34px;background:linear-gradient(145deg,#fff,var(--mint) 140%);border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,31,91,.25)}
+#view-contact .cx-frame svg.cx-main{position:absolute;inset:0;width:100%;height:100%}
+#view-contact .cx-fl{position:absolute;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 30px -14px rgba(0,31,91,.3);display:flex;align-items:center;gap:10px;padding:9px 14px;font-weight:800;font-size:13px;color:var(--navy);animation:cxk-bob 6s ease-in-out infinite}
+#view-contact .cx-fl small{display:block;font-weight:600;color:var(--mute);font-size:11px}
+#view-contact .cx-fl svg{width:30px;height:30px;flex:none}
+#view-contact .cx-fl.cx-a{left:-1%;top:8%}
+#view-contact .cx-fl.cx-b{right:-1%;bottom:10%;animation-delay:-2.5s}
+@keyframes cxk-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+#view-contact .cx-spin{transform-origin:center;transform-box:fill-box;animation:cxk-spin 26s linear infinite}
+@keyframes cxk-spin{to{transform:rotate(360deg)}}
+#view-contact .cx-dash{stroke-dasharray:6 8;animation:cxk-dash 3s linear infinite}
+@keyframes cxk-dash{to{stroke-dashoffset:-56}}
+#view-contact .cx-type{stroke-dasharray:100;animation:cxk-draw 3.6s var(--ease) infinite}
+@keyframes cxk-draw{0%{stroke-dashoffset:100}45%,100%{stroke-dashoffset:0}}
+#view-contact .cx-tick{animation:cxk-tickin 3.6s var(--ease) infinite;transform-origin:center;transform-box:fill-box}
+@keyframes cxk-tickin{0%,40%{transform:scale(0);opacity:0}60%,100%{transform:scale(1);opacity:1}}
+#view-contact .cx-hand{transform-origin:center;transform-box:fill-box;animation:cxk-spin 6s linear infinite}
+#view-contact .cx-pulse{animation:cxk-pulse 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes cxk-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+#view-contact .cx-qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+#view-contact .cx-qc{position:relative;overflow:clip;background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;transition:transform .45s var(--ease),border-color .3s,box-shadow .45s var(--ease)}
+#view-contact .cx-qc::before{content:"";position:absolute;right:-24px;top:-24px;width:96px;height:96px;background:var(--mint);opacity:.6;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transition:transform .6s var(--ease)}
+#view-contact .cx-qc:hover{transform:translateY(-5px);border-color:var(--em);box-shadow:0 0 0 1px var(--em),0 0 0 5px rgba(0,154,73,.1),0 22px 36px -22px rgba(0,31,91,.4)}
+#view-contact .cx-qc:hover::before{transform:scale(1.25) rotate(12deg)}
+#view-contact .cx-qc>*{position:relative}
+#view-contact .cx-qc .cx-ic{width:48px;height:48px;border-radius:15px;background:var(--sky);display:grid;place-items:center;margin-bottom:12px}
+#view-contact .cx-qc .cx-ic svg{width:30px;height:30px;animation:cxk-bob 6s ease-in-out infinite}
+#view-contact .cx-qc h3{font-size:1rem;color:var(--body);font-weight:700}
+#view-contact .cx-qc b{display:block;margin-top:4px;font-size:1.35rem;line-height:1.2;color:var(--navy);font-weight:800}
+#view-contact .cx-qc p{margin-top:8px;font-size:14px}
+#view-contact .cx-where{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:center}
+#view-contact .cx-map{position:relative;aspect-ratio:1/.72;background:linear-gradient(160deg,#fff,var(--bg2));border:1px solid var(--line);border-radius:28px;overflow:clip}
+#view-contact .cx-map svg{position:absolute;inset:0;width:100%;height:100%}
+#view-contact .cx-city{position:absolute;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:5px 11px;font-weight:800;font-size:12.5px;color:var(--navy);white-space:nowrap;transition:transform .35s var(--ease),border-color .3s,background .3s,color .3s;animation:cxk-pop .7s var(--ease) backwards;animation-delay:calc(var(--i)*90ms + .2s)}
+#view-contact .cx-city::before{content:"";width:8px;height:9px;background:var(--em);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-contact .cx-city:hover{transform:translate(-50%,-50%) scale(1.08);border-color:var(--em)}
+#view-contact .cx-city:active{transform:translate(-50%,-50%) scale(.95)}
+#view-contact .cx-city.cx-hub{background:var(--navy);color:#fff;border-color:var(--navy);font-size:14px;padding:8px 16px;cursor:default;box-shadow:0 0 0 6px rgba(0,31,91,.1)}
+#view-contact .cx-city.cx-hub::before{background:#7DEBB1}
+#view-contact .cx-city.cx-hub:hover{transform:translate(-50%,-50%)}
+#view-contact .cx-city.on{background:var(--mint);border-color:var(--em);color:var(--em2)}
+@keyframes cxk-pop{from{opacity:0;transform:translate(-50%,-50%) scale(.6)}}
+#view-contact .cx-where ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+#view-contact .cx-where li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
+#view-contact .cx-where li svg{width:20px;height:20px;flex:none;margin-top:3px}
+#view-contact .cx-work{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:22px;align-items:start}
+#view-contact .cx-chans{display:grid;gap:16px}
+#view-contact .cx-chan{position:relative;overflow:clip;background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;transition:transform .45s var(--ease),border-color .3s,box-shadow .45s var(--ease)}
+#view-contact .cx-chan:hover{transform:translateY(-4px);border-color:var(--em);box-shadow:0 0 0 1px var(--em),0 0 0 5px rgba(0,154,73,.1),0 22px 36px -22px rgba(0,31,91,.4)}
+#view-contact .cx-chan .cx-row{display:flex;gap:14px;align-items:flex-start}
+#view-contact .cx-chan .cx-ic{flex:none;width:52px;height:52px;border-radius:16px;background:var(--mint);display:grid;place-items:center}
+#view-contact .cx-chan .cx-ic svg{width:32px;height:32px}
+#view-contact .cx-chan p{margin-top:8px;font-size:15px}
+#view-contact .cx-chan .cx-mail{display:inline-block;margin-top:12px;font-weight:800;color:var(--em2);word-break:break-all;border-bottom:2px solid var(--mint2);transition:border-color .25s}
+#view-contact .cx-chan .cx-mail:hover{border-color:var(--em)}
+#view-contact .cx-chan .cx-num{display:block;margin-top:12px;font-size:1.6rem;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+#view-contact .cx-chan .cx-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+@keyframes cxk-ping{70%{box-shadow:0 0 0 8px rgba(0,154,73,0)}0%{box-shadow:0 0 0 0 rgba(0,154,73,.5)}100%{box-shadow:0 0 0 0 rgba(0,154,73,0)}}
+#view-contact .cx-audit{background:linear-gradient(160deg,#fff,var(--mint) 170%)}
+#view-contact .cx-audit .cx-gauge{position:absolute;right:16px;top:16px;width:84px;height:84px}
+#view-contact .cx-audit .cx-gauge circle{transform-origin:center;transform:rotate(-90deg)}
+#view-contact .cx-audit .cx-gauge .cx-arc{stroke-dasharray:226;stroke-dashoffset:226;animation:cxk-gauge 3.4s var(--ease) infinite}
+@keyframes cxk-gauge{0%{stroke-dashoffset:226}50%,85%{stroke-dashoffset:50}100%{stroke-dashoffset:226}}
+#view-contact .cx-audit .cx-badge{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:4px 12px;margin-bottom:10px}
+#view-contact .cx-audit h3, #view-contact .cx-audit p{max-width:calc(100% - 96px)}
+#view-contact .cx-audit .cx-btn{margin-top:14px}
+#view-contact .cx-formc{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(20px,3.2vw,36px);position:relative;overflow:clip;box-shadow:0 30px 60px -40px rgba(0,31,91,.35)}
+#view-contact .cx-formc::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;background:var(--mint);opacity:.55;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);pointer-events:none}
+#view-contact .cx-formc>*{position:relative}
+#view-contact .cx-fhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+#view-contact .cx-prog{display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:800;color:var(--em2)}
+#view-contact .cx-prog .cx-bar{width:96px;height:8px;border-radius:99px;background:var(--sky);overflow:hidden}
+#view-contact .cx-prog .cx-bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--em),#27B96E);border-radius:99px;transform-origin:left;transform:scaleX(0);transition:transform .7s var(--ease)}
+#view-contact .cx-lbl{display:block;margin:18px 0 6px;font-weight:800;color:var(--navy);font-size:14.5px}
+#view-contact .cx-inp{width:100%;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:12px 14px;font-size:16px;transition:border-color .25s var(--ease),box-shadow .35s var(--ease),background .25s}
+#view-contact .cx-inp:hover{border-color:#B8C7DA}
+#view-contact .cx-inp:focus{outline:none;border-color:var(--em);box-shadow:0 0 0 4px rgba(0,154,73,.14);background:#fff}
+#view-contact .cx-inp.bad{border-color:#C47A00;background:var(--warn);animation:cxk-shake .45s var(--ease)}
+@keyframes cxk-shake{20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+#view-contact select.cx-inp{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9' fill='none'%3E%3Cpath d='M1 1.5 7 7.5 13 1.5' stroke='%23001F5B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+#view-contact .cx-g2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+#view-contact .cx-chips{display:flex;flex-wrap:wrap;gap:8px}
+#view-contact .cx-chip{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;color:var(--navy);transition:transform .3s var(--ease),border-color .25s,background .25s,color .25s,box-shadow .3s var(--ease),opacity .3s}
+#view-contact .cx-chip:hover{transform:translateY(-2px);border-color:var(--em)}
+#view-contact .cx-chip:active{transform:scale(.93)}
+#view-contact .cx-chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;animation:cxk-chipin .45s var(--ease)}
+#view-contact .cx-chip[aria-pressed="true"]::before{content:"✓";font-size:12px;color:#7DEBB1}
+#view-contact .cx-chip.dis{opacity:.45}
+#view-contact .cx-chip.cx-small{font-size:13px;padding:5px 12px;font-weight:700;background:var(--bg2);border-style:dashed}
+#view-contact .cx-chip.cx-small[aria-pressed="true"]{background:var(--mint);border:1.5px solid var(--em);color:var(--em2);border-style:solid}
+#view-contact .cx-chip.cx-small[aria-pressed="true"]::before{color:var(--em2)}
+@keyframes cxk-chipin{0%{transform:scale(.88)}60%{transform:scale(1.07)}100%{transform:scale(1)}}
+#view-contact .cx-cnt{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:18px 0 8px}
+#view-contact .cx-cnt .cx-lbl{margin:0}
+#view-contact .cx-count{font-weight:800;color:var(--em2);background:var(--mint);border-radius:99px;padding:3px 12px;font-size:13px;transition:transform .35s var(--ease),background .3s,color .3s}
+#view-contact .cx-count.bump{animation:cxk-chipin .45s var(--ease)}
+#view-contact .cx-count.full{background:var(--navy);color:#fff}
+#view-contact .cx-limit{margin-top:10px;font-size:14px;font-weight:700;color:var(--em2);display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .45s var(--ease),opacity .35s}
+#view-contact .cx-limit>span{overflow:hidden}
+#view-contact .cx-limit.on{grid-template-rows:1fr;opacity:1}
+#view-contact .cx-noteb{margin-top:18px;background:none;border:0;padding:0;font-weight:800;color:var(--em2);display:inline-flex;gap:6px;transition:color .25s}
+#view-contact .cx-noteb:hover{color:var(--em)}
+#view-contact .cx-drawer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
+#view-contact .cx-drawer.open{grid-template-rows:1fr}
+#view-contact .cx-drawer>div{overflow:hidden;clip-path:inset(0 0 100% 0);opacity:0;transition:clip-path .55s var(--ease),opacity .4s var(--ease)}
+#view-contact .cx-drawer.open>div{clip-path:inset(0 -10px -10px -10px);opacity:1}
+#view-contact .cx-drawer textarea{margin-top:12px;resize:vertical;min-height:110px}
+#view-contact .cx-err{margin-top:18px;border-radius:16px;background:var(--warn);color:var(--navy);font-size:14px;font-weight:700;padding:12px 16px;display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .4s var(--ease),opacity .3s,padding .4s}
+#view-contact .cx-err.on{grid-template-rows:1fr;opacity:1}
+#view-contact .cx-err:not(.on){padding-top:0;padding-bottom:0;margin-top:0}
+#view-contact .cx-err span{overflow:hidden}
+#view-contact .cx-sum{margin-top:22px;background:var(--bg2);border:1px dashed var(--mint2);border-radius:20px;padding:16px 18px}
+#view-contact .cx-sum h3{font-size:.95rem;display:flex;justify-content:space-between;gap:10px}
+#view-contact .cx-sum dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:10px 0 0;font-size:14px}
+#view-contact .cx-sum dt{color:var(--mute);font-weight:700}
+#view-contact .cx-sum dd{margin:0;color:var(--navy);font-weight:700;overflow-wrap:anywhere}
+#view-contact .cx-sum dd.cx-empty{color:#9AA8BB;font-weight:600}
+#view-contact .cx-send{margin-top:22px;width:100%;font-size:1.1rem;padding:15px 30px}
+#view-contact .cx-fine{margin-top:12px;font-size:14px;font-weight:700;color:var(--body)}
+#view-contact .cx-done{text-align:center;padding:18px 4px;display:none}
+#view-contact .cx-done.on{display:block;animation:cxk-rise .8s var(--ease) backwards}
+@keyframes cxk-rise{from{opacity:0;transform:translateY(22px)}}
+#view-contact .cx-done .cx-ok{width:84px;height:84px;margin:0 auto;border-radius:50%;background:var(--em);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(0,154,73,.16);animation:cxk-chipin .7s var(--ease)}
+#view-contact .cx-done .cx-ok svg{width:42px;height:42px}
+#view-contact .cx-done h3{font-size:1.8rem;margin-top:22px}
+#view-contact .cx-done p{margin-top:10px;max-width:46ch;margin-inline:auto}
+#view-contact .cx-done .cx-btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+#view-contact .cx-form-body.off{display:none}
+#view-contact .cx-note-preview{margin-top:14px;font-size:12.5px;color:var(--mute);font-weight:600}
+#view-contact .cx-band{position:relative;overflow:clip;border-radius:30px;padding:clamp(30px,5vw,54px);color:#fff;background:linear-gradient(135deg,var(--navy) 0,var(--navy2) 55%,var(--em) 130%);display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+#view-contact .cx-band svg.cx-hexbg{position:absolute;inset:0;width:100%;height:100%;opacity:.14}
+#view-contact .cx-band>*:not(.cx-hexbg){position:relative}
+#view-contact .cx-band h2{color:#fff;max-width:20ch}
+#view-contact .cx-band p{margin-top:10px;color:rgba(255,255,255,.9);max-width:50ch}
+#view-contact .cx-band .cx-btn-line{border-color:#fff}
+#view-contact .cx-band .cx-btn-line:hover{background:var(--mint);color:var(--navy)}
+#view-contact .cx-band .cx-btns{display:flex;flex-wrap:wrap;gap:12px}
+#view-contact .cx-toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--navy);color:#fff;padding:11px 18px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:all .45s var(--ease);z-index:70;max-width:calc(100vw - 32px);text-align:center}
+#view-contact .cx-toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1000px){#view-contact .cx-hero-g, #view-contact .cx-where, #view-contact .cx-work{grid-template-columns:minmax(0,1fr)}
+#view-contact .cx-frame{margin:4px auto 0;max-width:500px}
+#view-contact .cx-qa{grid-template-columns:repeat(3,minmax(0,1fr))}
+#view-contact .cx-formc{order:-1}}
+@media (max-width:760px){#view-contact .cx-qa{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){#view-contact .cx-sec{padding:38px 0}
+#view-contact .cx-g2{grid-template-columns:minmax(0,1fr)}
+#view-contact .cx-fl{padding:7px 10px;font-size:12px}
+#view-contact .cx-fl svg{width:24px;height:24px}
+#view-contact .cx-city{font-size:11px;padding:4px 8px}
+#view-contact .cx-city.cx-hub{font-size:12.5px}
+#view-contact .cx-audit h3, #view-contact .cx-audit p{max-width:100%}
+#view-contact .cx-audit .cx-gauge{position:static;margin-bottom:6px}
+#view-contact .cx-cta-box{width:100%}
+#view-contact .cx-btn{padding:12px 20px}}
+@media (prefers-reduced-motion:reduce){#view-contact *, #view-contact *::before, #view-contact *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+html.cx-js #view-contact .cx-rv{opacity:1;transform:none}
+html.cx-js #view-contact .cx-mk .cx-w>span{transform:none}
+#view-contact .cx-type{stroke-dashoffset:0}
+#view-contact .cx-tick{opacity:1;transform:none}
+#view-contact .cx-audit .cx-gauge .cx-arc{stroke-dashoffset:50}}
+@media print{
+  #view-contact .cx-hex,#view-contact .cx-glow,#view-contact .cx-frame,#view-contact .cx-map,#view-contact .cx-band,#view-contact .cx-toast,#view-contact .cx-hexbg{display:none!important}
+  html.cx-js #view-contact .cx-rv,html.cx-js #view-contact .cx-mk .cx-w>span{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  #view-contact .cx-hero-g{display:block!important}
+  #view-contact .cx-drawer{grid-template-rows:1fr!important}
+  #view-contact .cx-drawer>div{opacity:1!important}
+  #view-contact .cx-qc,#view-contact .cx-chan,#view-contact .cx-formc,#view-contact .cx-sum{break-inside:avoid;box-shadow:none!important}
+}
+</style>
+<div class="cx-page"><div class="cx-hex" aria-hidden="true"></div><div class="cx-glow" aria-hidden="true" style="width:440px;height:440px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(0,154,73,.2),transparent 70%)"></div><div class="cx-glow" aria-hidden="true" style="width:380px;height:380px;left:-150px;top:900px;background:radial-gradient(circle,rgba(0,31,91,.12),transparent 70%)"></div>
+<div class="cx-wrap">
+    <nav class="cx-crumb" aria-label="Breadcrumb"><a href="/" data-go="home">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>
+
+    
+    <section class="cx-hero" aria-labelledby="cxH1">
+      <div class="cx-hero-g">
+        <div>
+          <span class="cx-eyebrow cx-rv"><i></i>Contact Horex IT Solutions</span>
+          <h1 id="cxH1" class="cx-mk" style="margin-top:12px">Tell us what you need</h1>
+          <p class="cx-lead cx-rv" style="--d:2">One short form is the fastest way. Our team reads every request, and we reply within 1 working day.</p>
+          <p class="cx-local cx-rv" style="--d:3" data-hx-local>We are based in Pali, Rajasthan, and work with businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar and across Rajasthan by phone, WhatsApp and email.</p>
+          <div class="cx-cta-box cx-rv" style="--d:4">
+            <a href="/contact#ct-form" class="cx-btn cx-btn-em" data-cx-jump="ct-form">Get a quote</a>
+            <p>Free to ask. We contact you between 9 am and 9 pm.</p>
+          </div>
+        </div>
+
+        <div class="cx-frame cx-rv" style="--d:2" aria-hidden="true">
+          <div class="cx-plate"></div>
+          <svg class="cx-main" viewBox="0 0 520 447" fill="none">
+            <defs><linearGradient id="cxGd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A3A86"/><stop offset="1" stop-color="#001F5B"/></linearGradient></defs>
+            <g class="cx-spin" opacity=".5"><path d="M452 66 478 81v30L452 126 426 111V81z" stroke="#009A49" stroke-width="2"/></g>
+            <g class="cx-spin" opacity=".4" style="animation-direction:reverse"><path d="M62 372 84 385v26L62 424 40 411v-26z" stroke="#001F5B" stroke-width="2"/></g>
+            
+            <g>
+              <rect x="38" y="96" width="166" height="232" rx="20" fill="#fff" stroke="#DCE4EE" stroke-width="1.5"/>
+              <rect x="38" y="96" width="166" height="40" rx="20" fill="#E4F5EC"/><rect x="38" y="116" width="166" height="20" fill="#E4F5EC"/>
+              <text x="54" y="122" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="800" fill="#001F5B">Your request</text>
+              <rect x="54" y="150" width="62" height="7" rx="3.5" fill="#CBE8D8"/>
+              <rect x="54" y="162" width="134" height="22" rx="8" fill="#F7F9FC" stroke="#DCE4EE"/>
+              <path class="cx-type" pathLength="100" d="M62 173h70" stroke="#001F5B" stroke-width="3" stroke-linecap="round"/>
+              <rect x="54" y="196" width="62" height="7" rx="3.5" fill="#CBE8D8"/>
+              <rect x="54" y="208" width="134" height="22" rx="8" fill="#F7F9FC" stroke="#DCE4EE"/>
+              <path class="cx-type" pathLength="100" d="M62 219h46" stroke="#001F5B" stroke-width="3" stroke-linecap="round" style="animation-delay:.5s"/>
+              <g><rect x="54" y="244" width="46" height="20" rx="10" fill="#001F5B"/><rect x="106" y="244" width="40" height="20" rx="10" fill="#fff" stroke="#DCE4EE"/><rect x="152" y="244" width="36" height="20" rx="10" fill="#fff" stroke="#DCE4EE"/></g>
+              <rect x="54" y="284" width="134" height="30" rx="15" fill="#009A49"/>
+              <text x="121" y="303" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12" font-weight="800" fill="#fff">Get a quote</text>
+            </g>
+            
+            <path class="cx-dash" d="M210 212C240 212 252 212 292 212" stroke="#009A49" stroke-width="3" stroke-linecap="round"/>
+            <path d="M286 203l12 9-12 9" stroke="#009A49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle r="5" fill="#009A49"><animateMotion dur="2.4s" repeatCount="indefinite" path="M210 212C240 212 252 212 292 212"/></circle>
+            
+            <g>
+              <rect x="304" y="66" width="182" height="276" rx="20" fill="url(#cxGd)"/>
+              <rect x="316" y="78" width="158" height="252" rx="14" fill="#F7F9FC"/>
+              <text x="330" y="104" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="800" fill="#001F5B">Written scope</text>
+              <rect x="330" y="112" width="40" height="3" rx="1.5" fill="#009A49"/>
+              <g font-family="Plus Jakarta Sans,sans-serif" font-size="10.5" font-weight="700" fill="#44546A">
+                <circle class="cx-tick" cx="338" cy="140" r="8" fill="#009A49"/><path class="cx-tick" d="M334.5 140.2l2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="354" y="144">What we build</text>
+                <circle class="cx-tick" cx="338" cy="172" r="8" fill="#009A49" style="animation-delay:.2s"/><path class="cx-tick" d="M334.5 172.2l2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:.2s"/><text x="354" y="176">Fixed price</text>
+                <circle class="cx-tick" cx="338" cy="204" r="8" fill="#009A49" style="animation-delay:.4s"/><path class="cx-tick" d="M334.5 204.2l2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:.4s"/><text x="354" y="208">Timeline</text>
+              </g>
+              <rect x="330" y="226" width="130" height="1.5" fill="#DCE4EE"/>
+              <rect x="330" y="240" width="96" height="7" rx="3.5" fill="#DCE4EE"/><rect x="330" y="254" width="70" height="7" rx="3.5" fill="#EAF0FA"/>
+              <g transform="translate(330 276)">
+                <circle cx="20" cy="20" r="19" fill="#E4F5EC" stroke="#009A49" stroke-width="2"/>
+                <path d="M20 8v12" stroke="#001F5B" stroke-width="2.4" stroke-linecap="round"/>
+                <g class="cx-hand"><path d="M20 20h11" stroke="#009A49" stroke-width="2.4" stroke-linecap="round"/></g>
+                <text x="50" y="18" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="800" fill="#001F5B">1 working day</text>
+                <text x="50" y="32" font-family="Plus Jakarta Sans,sans-serif" font-size="9.5" font-weight="600" fill="#6A7A90">we reply in writing</text>
+              </g>
+            </g>
+            <g transform="translate(398 20)" class="cx-pulse"><path d="M16 0l4.4 9.2 10.1 1.3-7.4 7 1.9 10L16 22.4 7 27.5l1.9-10-7.4-7 10.1-1.3z" fill="#009A49" opacity=".9"/></g>
+          </svg>
+          <div class="cx-fl cx-a"><svg viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="9" fill="#E4F5EC"/><path d="M15 23s6-5 6-9.5a6 6 0 0 0-12 0C9 18 15 23 15 23z" stroke="#009A49" stroke-width="2"/><circle cx="15" cy="13.5" r="2.2" fill="#001F5B"/></svg><span>Pali, Rajasthan<small>All India by phone</small></span></div>
+          <div class="cx-fl cx-b"><svg viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="9" fill="#EAF0FA"/><circle cx="15" cy="15" r="7" stroke="#001F5B" stroke-width="2"/><path d="M15 11v4l3 2" stroke="#009A49" stroke-width="2" stroke-linecap="round"/></svg><span>9 am – 9 pm<small>When we contact you</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="cx-sec" style="padding-top:20px" aria-labelledby="cxQaH">
+      <div class="cx-rv"><span class="cx-eyebrow"><i></i>At a glance</span><h2 id="cxQaH" class="cx-mk" style="margin-top:8px">Quick answers</h2></div>
+      <div class="cx-qa">
+        <article class="cx-qc cx-rv" style="--d:0"><div class="cx-ic"><svg viewBox="0 0 30 30" fill="none"><circle cx="15" cy="15" r="11" fill="#CBE8D8" stroke="#001F5B" stroke-width="2"/><path d="M15 8.5V15l4 2.5" stroke="#009A49" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>How fast do you reply?</h3><b>Within 1 working day</b><p>Our team reads every request and replies with a written quote.</p></article>
+        <article class="cx-qc cx-rv" style="--d:1"><div class="cx-ic"><svg viewBox="0 0 30 30" fill="none"><rect x="4" y="6" width="22" height="19" rx="4" fill="#fff" stroke="#001F5B" stroke-width="2"/><path d="M4 12h22" stroke="#001F5B" stroke-width="2"/><path d="M10 4v4M20 4v4" stroke="#009A49" stroke-width="2.4" stroke-linecap="round"/><circle cx="15" cy="19" r="2.6" fill="#009A49"/></svg></div><h3>When do you contact me?</h3><b>9 am to 9 pm</b><p>Free to ask. No payment is taken on this page.</p></article>
+        <article class="cx-qc cx-rv" style="--d:2"><div class="cx-ic"><svg viewBox="0 0 30 30" fill="none"><path d="M15 26s9-7.5 9-14a9 9 0 0 0-18 0c0 6.5 9 14 9 14z" fill="#CBE8D8" stroke="#001F5B" stroke-width="2"/><circle cx="15" cy="12" r="3.2" fill="#009A49"/></svg></div><h3>Where are you based?</h3><b>Pali, Rajasthan</b><p>We work across Rajasthan and India by phone, WhatsApp and email.</p></article>
+      </div>
+    </section>
+
+    
+    <section class="cx-sec" style="padding-top:20px" aria-labelledby="cxWhereH">
+      <div class="cx-where">
+        <div>
+          <span class="cx-eyebrow cx-rv"><i></i>Local service area</span>
+          <h2 id="cxWhereH" class="cx-mk" style="margin-top:8px">Based in Pali, serving all Rajasthan</h2>
+          <ul class="cx-rv" style="--d:2">
+            <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#E4F5EC"/><path d="M6 10.3 8.6 13 14 7.5" stroke="#009A49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#E4F5EC"/><path d="M6 10.3 8.6 13 14 7.5" stroke="#009A49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>By phone, WhatsApp and email, anywhere in India</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#E4F5EC"/><path d="M6 10.3 8.6 13 14 7.5" stroke="#009A49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tap a city to fill it into the form below</span></li>
+          </ul>
+        </div>
+        <div class="cx-map cx-rv" style="--d:2" id="cxMap" role="group" aria-label="Cities we work with">
+          <svg viewBox="0 0 100 72" preserveAspectRatio="none" aria-hidden="true" id="cxMapLines"></svg>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="cx-sec" style="padding-top:20px" id="ct-form" aria-labelledby="cxFormH">
+      <div class="cx-work">
+        <div class="cx-chans">
+          <h2 class="cx-mk" id="cxOtherH" style="font-size:clamp(1.3rem,2.4vw,1.7rem)">Other ways to reach us</h2>
+          <article class="cx-chan cx-rv" style="--d:0"><div class="cx-row"><span class="cx-ic"><svg viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="24" height="17" rx="4" fill="#fff" stroke="#001F5B" stroke-width="2"/><path d="m6 11 10 7.5L26 11" stroke="#009A49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Prefer email?</h3><p>Write to us and we will reply within 1 working day.</p><a class="cx-mail" id="ct-email-link" href="mailto:hello@horexitsolutions.com">hello@horexitsolutions.com</a><p id="ct-email-none" hidden>Please use the form, or call or WhatsApp us.</p></div></div></article>
+          <article class="cx-chan cx-rv" style="--d:1"><div class="cx-row"><span class="cx-ic"><svg viewBox="0 0 32 32" fill="none"><rect x="5" y="9" width="22" height="16" rx="6" fill="#CBE8D8" stroke="#001F5B" stroke-width="2"/><circle cx="12" cy="17" r="2" fill="#001F5B"/><circle cx="20" cy="17" r="2" fill="#001F5B"/><path d="M16 9V5" stroke="#009A49" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>Talk to our AI sales assistant</h3><p>Ask about websites, apps and AI add-ons and get a fixed price.</p></div></div>
+            <a class="cx-num" href="tel:+919414122762">+91 9414122762</a>
+            <div class="cx-btns"><a href="tel:+919414122762" class="cx-btn cx-btn-em cx-btn-sm">Call +91 9414122762</a><a href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" class="cx-btn cx-btn-line cx-btn-sm">WhatsApp us</a></div></article>
+          <article class="cx-chan cx-audit cx-rv" style="--d:2">
+            <svg class="cx-gauge" viewBox="0 0 84 84" fill="none" aria-hidden="true"><circle cx="42" cy="42" r="36" stroke="#DCE4EE" stroke-width="8"/><circle class="cx-arc" cx="42" cy="42" r="36" stroke="#009A49" stroke-width="8" stroke-linecap="round"/><text x="42" y="47" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="16" font-weight="800" fill="#001F5B">1 min</text></svg>
+            <span class="cx-badge">Free · about a minute</span>
+            <h3>Want to check your business first?</h3>
+            <p>The free audit scores your business in about a minute and shows what to fix first.</p>
+            <a href="/audit" data-go="audit" class="cx-btn cx-btn-em cx-btn-sm">Get my free audit</a>
+          </article>
+        </div>
+
+        <div class="cx-formc cx-rv" style="--d:1" id="cxFormc">
+          <div class="cx-fhead"><h2 id="cxFormH" class="cx-mk">Send us your request</h2><div class="cx-prog" aria-hidden="true"><span id="ct-progT">0 of 3 required</span><span class="cx-bar"><i id="ct-progB"></i></span></div></div>
+          <div class="cx-form-body" id="ct-body">
+            <label class="cx-lbl" for="ct-name">Name *</label><input id="ct-name" class="cx-inp" type="text" autocomplete="name">
+            <div class="cx-g2">
+              <div><label class="cx-lbl" for="ct-mobile">Mobile number *</label><input id="ct-mobile" class="cx-inp" type="tel" inputmode="tel" autocomplete="tel"></div>
+              <div><label class="cx-lbl" for="ct-city">City *</label><input id="ct-city" class="cx-inp" type="text" autocomplete="address-level2"></div>
+            </div>
+            <div class="cx-chips" id="ct-cities" role="group" aria-label="Quick-fill city" style="margin-top:10px"></div>
+            <label class="cx-lbl" for="ct-biz">Business (optional)</label><input id="ct-biz" class="cx-inp" type="text" autocomplete="organization">
+            <div class="cx-cnt"><span class="cx-lbl" id="ctNeedL">What do you need? (pick up to 3)</span><span class="cx-count" id="ct-count" aria-live="polite">0/3</span></div>
+            <div class="cx-chips" id="ct-pills" role="group" aria-labelledby="ctNeedL"></div>
+            <div class="cx-limit" id="ct-limit" role="status"><span>You can pick up to 3.</span></div>
+            <div class="cx-g2">
+              <div><label class="cx-lbl" for="ct-budget">Budget</label><select id="ct-budget" class="cx-inp"><option value="">Choose a budget</option><option>Under 10k</option><option>10k to 50k</option><option>50k to 2 lakh</option><option>Above 2 lakh</option><option>Not sure yet</option></select></div>
+              <div><label class="cx-lbl" for="ct-start">When do you want to start?</label><select id="ct-start" class="cx-inp"><option value="">Choose when</option><option>Start now</option><option>Within a month</option><option>Just exploring</option></select></div>
+            </div>
+            <button type="button" class="cx-noteb" id="ct-noteBtn" aria-expanded="false" aria-controls="ct-drawer">+ Add a note</button>
+            <div class="cx-drawer" id="ct-drawer"><div><textarea id="ct-note" class="cx-inp" rows="4" maxlength="1000" aria-label="Note" placeholder="Anything else we should know about your project?"></textarea></div></div>
+            <div class="cx-err" id="ct-err" role="alert"><span id="ct-errT"></span></div>
+            <div class="cx-sum" aria-live="polite">
+              <h3>Your request so far<span id="ct-sumTag" style="font-size:12px;color:var(--mute);font-weight:700">Not sent yet</span></h3>
+              <dl>
+                <dt>Name</dt><dd id="ct-s-name" class="cx-empty">—</dd>
+                <dt>Mobile</dt><dd id="ct-s-mobile" class="cx-empty">—</dd>
+                <dt>City</dt><dd id="ct-s-city" class="cx-empty">—</dd>
+                <dt>Needs</dt><dd id="ct-s-needs" class="cx-empty">—</dd>
+                <dt>Budget</dt><dd id="ct-s-budget" class="cx-empty">—</dd>
+                <dt>Start</dt><dd id="ct-s-start" class="cx-empty">—</dd>
+              </dl>
+            </div>
+            <button type="button" class="cx-btn cx-btn-em cx-send" id="ct-go">Get a quote</button>
+            <p class="cx-fine">We contact you between 9 am and 9 pm. No payment is taken here.</p>
+            
+          </div>
+          <div class="cx-done" id="ct-done" role="status">
+            <div class="cx-ok"><svg viewBox="0 0 42 42" fill="none"><path d="M10 22l8 8 14-16" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Thank you, <span id="ct-doneName"></span>!</h3>
+            <p>We got your request. We will reply within 1 working day with a written quote.</p>
+            <p style="font-weight:700;font-size:14px">Need help right now?</p>
+            <div class="cx-btns"><a href="tel:+919414122762" class="cx-btn cx-btn-em cx-btn-sm">Call +91 9414122762</a><a href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" class="cx-btn cx-btn-line cx-btn-sm">WhatsApp us</a></div>
+            <button type="button" class="cx-noteb" id="ct-again" style="margin-top:18px">Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding:8px 0 64px" class="cx-rv" aria-labelledby="cxBandH">
+      <div class="cx-band">
+        <svg class="cx-hexbg" aria-hidden="true"><defs><pattern id="cxHp" width="56" height="97" patternUnits="userSpaceOnUse"><path d="M28 2 54 17v30L28 62 2 47V17z M28 64v33M2 79l26-15 26 15" fill="none" stroke="#fff" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#cxHp)"/></svg>
+        <div><h2 id="cxBandH">Not sure what to ask for?</h2><p>Start with the free audit. It shows what to fix first, and we can quote from there.</p></div>
+        <div class="cx-btns"><a href="/audit" data-go="audit" class="cx-btn cx-btn-em">Get my free audit</a><a href="/contact#ct-form" class="cx-btn cx-btn-line" data-cx-jump="ct-form">Get a quote</a></div>
+      </div>
+    </section>
+  </div>
+</div>
+<div class="cx-toast" id="cxToast" role="status"></div>
 </div>
 <div id="view-freetools" class="hidden"><style>
 #view-freetools{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
