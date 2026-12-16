@@ -1083,13 +1083,58 @@ const HI = {
 "Save Time": "समय बचाइए",
 "Make Daily Work Easy": "रोज़ का काम आसान बनाइए"
 });
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+"Free demo website": "फ्री डेमो वेबसाइट",
+"Get a free demo website for your business.": "अपने बिज़नेस के लिए फ्री डेमो वेबसाइट पाएं।",
+"Tell us about your business and add a few photos. In about a minute you get a premium demo website, made just for you. It is free, whether you are in Pali, Jaipur or Jodhpur.": "अपने बिज़नेस के बारे में बताएं और कुछ फोटो जोड़ें। करीब एक मिनट में आपको सिर्फ आपके लिए बनी प्रीमियम डेमो वेबसाइट मिलेगी। यह फ्री है, चाहे आप पाली, जयपुर या जोधपुर में हों।",
+"What do you sell or do?": "आप क्या बेचते या करते हैं?",
+"Area (optional)": "एरिया (वैकल्पिक)",
+"Opening hours (optional)": "खुलने का समय (वैकल्पिक)",
+"How should it feel?": "वेबसाइट का फील कैसा हो?",
+"Language preference": "भाषा की पसंद",
+"Add photos (1 to 8)": "फोटो जोड़ें (1 से 8)",
+"Tap to choose photos": "फोटो चुनने के लिए टैप करें",
+"No file chosen": "कोई फाइल नहीं चुनी",
+"Your photos appear in the preview": "आपकी फोटो प्रीव्यू में दिखेंगी",
+"Links (optional)": "लिंक (वैकल्पिक)",
+"Where do we send it?": "हम इसे कहां भेजें?",
+"Email *": "ईमेल *",
+"Mobile (optional)": "मोबाइल (वैकल्पिक)",
+"Email me my demo and up to 3 follow-up notes.": "मुझे मेरा डेमो और 3 तक फॉलो-अप नोट ईमेल करें।",
+"Free · about a minute": "फ्री · करीब एक मिनट",
+"Sending 6-digit code to your email...": "आपके ईमेल पर 6 अंकों का कोड भेजा जा रहा है...",
+"Enter your code": "अपना कोड डालें",
+"We sent a 6-digit code to": "हमने 6 अंकों का कोड भेजा है:",
+". It works for 10 minutes.": "। यह 10 मिनट तक चलेगा।",
+"Your 6-digit code": "आपका 6 अंकों का कोड",
+"Confirm and make my demo": "कन्फर्म करें और मेरा डेमो बनाएं",
+"Send a new code": "नया कोड भेजें",
+"Wrong email? Go back": "गलत ईमेल? वापस जाएं",
+"Making your demo website": "आपकी डेमो वेबसाइट बन रही है",
+"About a minute left": "करीब एक मिनट बाकी",
+"Almost there": "बस होने वाला है",
+"Cancel and edit my details": "रद्द करें और डिटेल बदलें",
+"Your demo is ready,": "आपका डेमो तैयार है,",
+"Scroll the preview to see your site. Free demo preview. About 1% of what we can build.": "अपनी साइट देखने के लिए प्रीव्यू स्क्रॉल करें। फ्री डेमो प्रीव्यू। हम जो बना सकते हैं उसका सिर्फ लगभग 1%।",
+"Get my real website": "मेरी असली वेबसाइट पाएं",
+"Make another demo": "एक और डेमो बनाएं",
+"This preview updates as you type. Pick a feel to restyle it.": "यह प्रीव्यू टाइप करते ही बदलता है। स्टाइल बदलने के लिए कोई फील चुनें।",
+"Collecting your details...": "आपकी डिटेल जमा हो रही हैं...",
+"Reading your photos...": "आपकी फोटो पढ़ी जा रही हैं...",
+"Writing your words...": "आपके शब्द लिखे जा रहे हैं...",
+"Designing your layout...": "आपका लेआउट डिज़ाइन हो रहा है...",
+"Adding motion and checking readiness...": "मोशन जोड़ा जा रहा है और जांच हो रही है...",
+"Please enter the 6-digit code.": "कृपया 6 अंकों का कोड डालें।",
+"You can add up to 8 photos.": "आप अधिकतम 8 फोटो जोड़ सकते हैं।",
+"A new code has been sent to your email.": "आपके ईमेल पर नया कोड भेज दिया गया है।"
+});
 
 (function () {
   const orig = new WeakMap(), norm = s => s.replace(/\s+/g, ' ').trim();
   const cfg = { childList: true, subtree: true, characterData: true };
   let mo;
   function nodes() {
-    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: n => /^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: n => (/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName) || (n.parentNode.closest && n.parentNode.closest('[data-notr]'))) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
     const out = []; while (w.nextNode()) out.push(w.currentNode); return out;
   }
   function apply() {
@@ -1110,6 +1155,7 @@ const HI = {
     if (window.ftLang) window.ftLang(hi);
     if (window.cxLang) window.cxLang(hi);
     if (window.auLang) window.auLang(hi);
+    if (window.dmLang) window.dmLang(hi);
     document.documentElement.lang = hi ? 'hi' : 'en';
     const b = document.getElementById('langToggle'); if (b) b.textContent = hi ? 'Read in English' : 'हिंदी में पढ़ें';
     if (window.auditRender) window.auditRender();
