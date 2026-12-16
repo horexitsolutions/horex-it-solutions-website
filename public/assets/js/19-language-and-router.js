@@ -804,6 +804,30 @@ const HI = {
 'My business plan':'मेरा बिज़नेस प्लान','One page':'एक पेज'
 });
 
+/* Hindi lines for the Free audit page (/audit), same fill-missing rule */
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+  "Free business audit: website SEO and speed checkup": "मुफ़्त बिज़नेस ऑडिट: वेबसाइट SEO और स्पीड चेकअप",
+  "See how customers find you on Google, how you compare with nearby competitors, and what to fix first. Made for shops, clinics, institutes and service providers in Pali, Jaipur, Jodhpur and across Rajasthan.": "देखिए ग्राहक आपको Google पर कैसे ढूँढते हैं, आप आस-पास के प्रतिस्पर्धियों से कैसे तुलना करते हैं, और सबसे पहले क्या ठीक करना है। दुकानों, क्लिनिक, संस्थानों और सेवा प्रदाताओं के लिए, पाली, जयपुर, जोधपुर और पूरे राजस्थान में।",
+  "Google": "Google",
+  "Speed": "स्पीड",
+  "Nearby shops": "आस-पास की दुकानें",
+  "Your audit": "आपका ऑडिट",
+  "Nearby": "आस-पास",
+  "Fix first": "पहले ठीक करें",
+  "On Google": "Google पर",
+  "Public presence only": "सिर्फ़ सार्वजनिक मौजूदगी",
+  "About 2 minutes": "लगभग 2 मिनट",
+  "8 quick questions": "8 छोटे सवाल",
+  "Start again": "फिर से शुरू करें",
+  "Google visibility (SEO)": "Google विज़िबिलिटी (SEO)",
+  "Nearby competitors": "आस-पास के प्रतिस्पर्धी",
+  "(Google visibility)": "(Google विज़िबिलिटी)",
+  "You": "आप",
+  "Hide the sample report ↑": "सैंपल रिपोर्ट छिपाएँ ↑",
+  "Free audit": "मुफ़्त ऑडिट",
+  "Free audit ": "मुफ़्त ऑडिट"
+});
+
 /* Hindi lines for the Contact page (/contact), same fill-missing rule */
 (function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
   "Ask about websites, apps and AI add-ons and get a fixed price.": "वेबसाइट, ऐप और AI ऐड-ऑन के बारे में पूछें और तय कीमत पाएँ।",
@@ -1085,6 +1109,7 @@ const HI = {
     if (window.svLang) window.svLang(hi);
     if (window.ftLang) window.ftLang(hi);
     if (window.cxLang) window.cxLang(hi);
+    if (window.auLang) window.auLang(hi);
     document.documentElement.lang = hi ? 'hi' : 'en';
     const b = document.getElementById('langToggle'); if (b) b.textContent = hi ? 'Read in English' : 'हिंदी में पढ़ें';
     if (window.auditRender) window.auditRender();
