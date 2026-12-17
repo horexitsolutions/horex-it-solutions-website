@@ -2,19 +2,6 @@
 const tick = '<svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const TRUST = 'Free to ask. We reply within 1 working day.';
 const SP = {
- gbp: { crumb: 'Google Business Profile', pick: 'gbp',
-  h: 'Google Maps and Business Profile setup in Pali and across Rajasthan.', sub: 'Show up on Google Maps when customers search near you. Google Business Profile setup that helps shops, clinics and service businesses get more calls, directions and walk-in customers.',
-  local: "Many customers in Rajasthan search Google Maps for things like \"dentist near me in Jodhpur\" or \"coaching in Kota\". A complete profile helps your shop, clinic or institute in Pali, Jaipur, Ajmer, Bikaner or Alwar appear when people nearby search.", what: 'Google Business Profile is the free listing that appears on Google Search and Google Maps when people look for a business near them. Horex IT Solutions sets up, verifies and improves your profile so customers can find you, call you and visit you easily.',
-  aeo: [
-   ['What does Google Business Profile setup include?', 'We create or claim your listing, choose the right category, and add your address, timings, phone number, services and photos. We also help with verification and set up a review link, so your profile looks complete and trustworthy to people searching on Google Maps.'],
-   ['How long does Google Business Profile setup take?', 'Setup usually takes a few days. Google verification can take a few more days, depending on the method Google offers for your business. Ranking improves gradually: many businesses see more views and calls within a few weeks of keeping the profile complete and collecting reviews.'],
-   ['What affects the cost of Google Maps setup?', 'Cost depends on whether we create a new profile or fix an old one, how many locations you have, and if you need photos, service lists or monthly updates. A suspended or duplicate profile needs extra work. We share the price in writing before we begin.'],
-   ['How do I start?', 'Share your business name, address, phone number and working hours on the quote form or WhatsApp. If you already have a profile, send its link. We reply within 1 working day and tell you what to fix first. The free business audit also shows your current Google status.']],
-  who: ['Local shops, cafes, and restaurants looking for walk-in customers.', 'Clinics, salons, and local service providers.', 'Businesses struggling to appear in Google Maps top results.'],
-  get: ['Verified and optimized Google Business Profile setup.', 'Correct category, business hours, services, and photos.', 'Local SEO optimization to rank higher in your city.'],
-  steps: ['Share your business address and working details.', 'We clean up and optimize your profile data.', 'Verification support and live map ranking boost.'],
-  faq: [['Do you do Google Maps and Business Profile setup in Pali?', 'Yes. We are based in Pali and set up Google Business Profiles for shops, clinics and institutes in Pali, Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar. Everything is done online, and you approve the profile before it goes live.'], ['Can you help recover a suspended profile?', 'Yes. We help you find the reason and apply to get it back.'], ['How fast does local ranking improve?', 'Usually within a few weeks of optimization.'], ['Is Google Business Profile free?', 'Yes. The listing itself is free from Google. You pay Horex IT Solutions only for our setup and improvement work.'], ['Do I need a website to be on Google Maps?', 'No. You can have a profile without a website. A website still helps customers trust you and gives Google more information about your business.']],
-  more: [['Custom Business Websites', 'website'], ['Website SEO & Free Audit', 'seo'], ['All Services', 'all']] },
  seo: { crumb: 'Technical SEO & Audits', pick: 'seo', cta2: ['Get my free audit', 'audit'],
   h: 'Free website SEO audit for Rajasthan businesses: get found on Google.', sub: 'We check your website speed, mobile view and Google settings, fix the problems, and help more local customers find you on Google Search and Google Maps.',
   local: "Competition on Google differs from place to place. Shops in Jaipur or Jodhpur compete with many similar businesses, while in smaller towns like Pali or Sikar the field is less crowded and careful basics matter. The audit shows where you stand for your own city and nearby searches.", what: 'Technical SEO means fixing the behind-the-scenes problems that stop a website from showing up well on Google, such as slow loading, broken pages, missing titles and poor mobile view. Horex IT Solutions runs a free audit, explains the issues in simple words, and fixes them.',
@@ -143,7 +130,6 @@ const SP = {
   more: [['Custom Business Websites', 'website'], ['Mobile Apps', 'app'], ['All Services', 'all']] }
 };
 const art = {
- gbp: '<div class="card deep p-5 max-w-sm mx-auto"><div class="rounded-2xl h-32 relative overflow-hidden" style="background:linear-gradient(135deg,#E4F6EE,#FAF9F6)"><div class="absolute inset-0 opacity-60" style="background-image:linear-gradient(rgba(0,51,102,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(0,51,102,.08) 1px,transparent 1px);background-size:28px 28px"></div><svg class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" width="48" height="48" viewBox="0 0 24 24" fill="#00A86B"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><div class="mt-4 h-3.5 w-40 rounded-full bg-navy/70"></div><p class="mt-2 text-em2 tracking-widest" aria-hidden="true">★★★★★</p><div class="mt-3 flex gap-2"><span class="h-8 w-20 rounded-full bg-em"></span><span class="h-8 w-20 rounded-full bg-mint"></span></div></div>',
  seo: '<div class="card deep p-5 max-w-sm mx-auto"><div class="flex items-center gap-2 rounded-full bg-cream px-4 py-2.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="h-2.5 w-32 rounded-full bg-navy/25"></span></div><div class="mt-4 rounded-2xl bg-mint p-3 ring-2 ring-em/50"><span class="block h-3 w-36 rounded-full bg-navy/70"></span><span class="block mt-2 h-2 w-full rounded-full bg-navy/20"></span><span class="block mt-1.5 h-2 w-2/3 rounded-full bg-navy/15"></span></div><div class="mt-3 p-3"><span class="block h-3 w-28 rounded-full bg-navy/30"></span><span class="block mt-2 h-2 w-5/6 rounded-full bg-navy/15"></span></div><div class="p-3"><span class="block h-3 w-24 rounded-full bg-navy/20"></span><span class="block mt-2 h-2 w-3/4 rounded-full bg-navy/10"></span></div></div>',
  meta: '<div class="card deep p-4 max-w-sm mx-auto"><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em"></span><span><span class="block h-2.5 w-24 rounded-full bg-navy/70"></span><span class="block mt-1.5 h-2 w-16 rounded-full bg-navy/20"></span></span></div><div class="mt-3 h-32 rounded-2xl" style="background:linear-gradient(135deg,#003366,#00A86B)"></div><div class="mt-3 flex items-center justify-between"><span class="h-8 w-28 rounded-full bg-em"></span><span class="text-em2 text-sm font-extrabold" aria-hidden="true">♥ 1.2k</span></div></div>',
  social: '<div class="card deep p-4 max-w-sm mx-auto"><div class="grid grid-cols-3 gap-2"><div class="aspect-square rounded-2xl bg-em"></div><div class="aspect-square rounded-2xl bg-navy"></div><div class="aspect-square rounded-2xl bg-mint"></div><div class="aspect-square rounded-2xl bg-navy"></div><div class="aspect-square rounded-2xl bg-mint"></div><div class="aspect-square rounded-2xl bg-em"></div></div><div class="mt-3 flex gap-1.5"><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-em"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-em"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span></div></div>',
@@ -158,11 +144,6 @@ const art = {
 const grid = (arr, cols) => `<div class="mt-6 grid ${cols} gap-5">${arr.map(t => `<div class="card hov deep p-6 flex gap-3">${tick}<p class="font-semibold leading-relaxed">${t}</p></div>`).join('')}</div>`;
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const LEAD = {
-  gbp: {
-    who: 'Google Business Profile suits any local business in Rajasthan that wants to appear in Google Maps and "near me" searches, such as shops, clinics, coaching institutes and repair or service providers. It matters most if customers search by area, for example "clinic in Pali" or "tuition in Kota". We set it up remotely for any city.',
-    get: 'You get a verified, complete profile with correct name, address, timings, categories, services, photos and a link to your website or WhatsApp. We also show you how to reply to reviews and post updates. The scope and any monthly care are written in your quote.',
-    how: 'Setup usually takes a few days of work, and Google verification can add a few more days, depending on your business type. You share your details by WhatsApp or email, we prepare the profile, and you approve it before it goes live. Google decides the final ranking, so we do not promise a position.'
-  },
   seo: {
     who: 'SEO suits Rajasthan businesses that already have a website and want more local customers from Google, such as clinics, institutes, stores and service providers. It is a slow, steady channel, so it fits owners who can wait a few months for results. Without a website, start with a website or Google Business Profile.',
     get: 'You get a checked and fixed website: page titles, descriptions, headings, speed, mobile view, local keywords and a simple monthly report. We choose terms your customers really search, including city and "near me" searches. The exact work is listed in your written quote.',
@@ -257,5 +238,63 @@ Object.keys(SP).forEach(k => {
     if (visible()) arm();
     var prevOnView = window.onView;
     window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'app') arm(); };
+  }
+})();
+
+/* Custom web development page (/website): hero, quick answers, six niche cards, benefits, process and FAQ for #view-gbp.
+   Markup and CSS live in index.html (#view-gbp; every rule is scoped under it and every class carries the gb- prefix).
+   Hidden "before" states exist only under html.gb-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="gbp" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-gbp');
+  if (!root || !root.querySelector('#gbFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'gb-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[
+  ['Can you help recover a suspended profile?','Yes. We help you find the reason and apply to get it back. Google makes the final decision, so we cannot promise the outcome, but we prepare a clean, accurate request.'],
+  ['How fast does local ranking improve?','Many businesses see more views and calls within a few weeks of keeping the profile complete and collecting reviews. Ranking builds gradually, and Google controls the final position, so we never promise a rank.'],
+  ['Is Google Business Profile free?','Yes. The listing itself is free from Google. You pay Horex IT Solutions only for our setup and improvement work, with the price in writing first.'],
+  ['Do I need a website to be on Google Maps?','No. You can have a profile without a website. A website still helps customers trust you and gives Google more information about your business.']
+  ];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#gbFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="gbA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="gbA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#gbFaq .gb-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.gb-q'), o = !q.classList.contains('open');
+      $$('#gbFaq .gb-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.gb-rv,.gb-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('gb-js'); } catch (e) { document.documentElement.classList.remove('gb-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'gbp') arm(); };
   }
 })();
