@@ -1795,7 +1795,351 @@ html.ws-js #view-website .ws-steps::before{transform:none}}
   </div>
 </div>
 </div>
-<div id="view-app" class="hidden"></div>
+<div id="view-app" class="hidden"><style>
+#view-app{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
+#view-app *,#view-app *::before,#view-app *::after{box-sizing:border-box}
+#view-app [hidden]{display:none!important}
+#view-app a{color:inherit;text-decoration:none}
+#view-app button{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit}
+#view-app h1,#view-app h2,#view-app h3{font-family:var(--font)}
+#view-app p{margin:0}
+#view-app svg{vertical-align:middle}
+#view-app .ap-btn{border:2px solid transparent}
+#view-app .ap-btn-line{border-color:var(--navy)}
+#view-app .ap-btn-em{border-color:transparent}
+#view-app .ap-final .ap-btn-line{border-color:rgba(255,255,255,.7)}
+#view-app{
+  --navy:#001F5B; --navy2:#0A3A86; --royal:#2150C8; --em:#009A49; --em2:#007D3B; --teal:#0E8FA8;
+  --bg:#F7F9FC; --cream:#FBF9F3; --bg2:#F4F7F5; --card:#FFFFFF; --line:#DCE4EE; --mint:#E4F5EC; --sky:#EAF0FA; --aqua:#E3F4F7;
+  --ink:#001F5B; --body:#44546A; --mute:#667790;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(0,31,91,.05),0 10px 28px rgba(0,31,91,.07);
+  --shadow2:0 2px 4px rgba(0,31,91,.06),0 18px 40px rgba(0,31,91,.13);
+  color-scheme:light}
+#view-app *{box-sizing:border-box}
+#view-app p{margin:0}
+#view-app :focus-visible{outline:3px solid var(--em);outline-offset:3px;border-radius:10px}
+#view-app .ap-page{position:relative;overflow:clip;background:linear-gradient(180deg,var(--bg) 0,var(--cream) 26%,var(--bg2) 52%,var(--bg) 78%,var(--cream) 100%)}
+#view-app .ap-hex{position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17z M28 64v33M2 79l26-15 26 15' fill='none' stroke='%23001F5B' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%);mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%)}
+#view-app .ap-glow{position:absolute;border-radius:50%;pointer-events:none}
+#view-app .ap-wrap{position:relative;max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#view-app .ap-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view-app .ap-toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;z-index:60;transition:transform .4s var(--ease),opacity .3s;max-width:calc(100vw - 32px)}
+#view-app .ap-toast.on{opacity:1;transform:translate(-50%,0)}
+#view-app h1, #view-app h2, #view-app h3{color:var(--ink);margin:0;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+#view-app h1{font-size:clamp(2rem,4.6vw,3.35rem);font-weight:800}
+#view-app h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:800}
+#view-app h3{font-size:1.1rem;font-weight:800;line-height:1.28}
+#view-app .ap-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--em2)}
+#view-app .ap-eyebrow i{width:10px;height:11px;background:var(--em);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-app .ap-lead{font-size:1.1rem;line-height:1.7}
+#view-app .ap-sec{padding:56px 0}
+#view-app .ap-sec-h{max-width:720px;margin:0 auto 30px;text-align:center}
+#view-app .ap-sec-h p{margin-top:12px}
+#view-app .ap-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:999px;font-weight:800;padding:13px 26px;background:none;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+#view-app .ap-btn:hover{transform:translateY(-2px)}
+#view-app .ap-btn:active{transform:translateY(0) scale(.97)}
+#view-app .ap-btn svg{transition:transform .35s var(--ease)}
+#view-app .ap-btn:hover svg{transform:translateX(3px)}
+#view-app .ap-btn-em{background:var(--em);color:#fff;box-shadow:0 0 0 5px rgba(0,154,73,.2)}
+#view-app .ap-btn-em:hover{background:var(--em2);box-shadow:0 0 0 7px rgba(0,154,73,.22),0 10px 22px rgba(0,31,91,.14)}
+#view-app .ap-btn-navy{background:var(--navy);color:#fff}
+#view-app .ap-btn-navy:hover{background:var(--navy2);box-shadow:0 10px 22px rgba(0,31,91,.18)}
+#view-app .ap-btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+#view-app .ap-btn-line:hover{background:var(--navy);color:#fff}
+#view-app .ap-crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:20px 0 0;font-size:14px;color:var(--mute)}
+#view-app .ap-crumb a{font-weight:600;color:var(--royal)}
+#view-app .ap-crumb a:hover{text-decoration:underline}
+#view-app .ap-crumb span:last-child{color:var(--navy);font-weight:700}
+#view-app .ap-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:34px 0 56px}
+#view-app .ap-hero h1{margin:16px 0 18px}
+#view-app .ap-hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--em),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+#view-app .ap-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#view-app .ap-micro{margin-top:14px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
+#view-app .ap-micro i{width:8px;height:8px;border-radius:50%;background:var(--em);box-shadow:0 0 0 4px rgba(0,154,73,.18)}
+#view-app .ap-trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#view-app .ap-trust span{font-size:13px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;transition:transform .3s var(--ease),border-color .3s}
+#view-app .ap-trust span:hover{transform:translateY(-2px);border-color:var(--em)}
+#view-app .ap-vis{position:relative;min-height:470px;display:grid;place-items:center}
+#view-app .ap-phone{position:relative;width:min(270px,70%);background:#fff;border:1px solid var(--line);border-radius:38px;padding:12px;box-shadow:var(--shadow2);animation:apk-floatA 7s var(--ease) infinite alternate}
+#view-app .ap-phone .ap-nt{width:64px;height:6px;border-radius:9px;background:var(--line);margin:2px auto 12px}
+#view-app .ap-phone .ap-app{border-radius:26px;background:linear-gradient(170deg,#fff,var(--mint) 150%);padding:16px 14px 16px;border:1px solid var(--line)}
+#view-app .ap-phone .ap-ah{display:flex;align-items:center;justify-content:space-between}
+#view-app .ap-phone .ap-ah b{font-size:13px;color:var(--navy);font-weight:800}
+#view-app .ap-phone .ap-ah i{width:26px;height:26px;border-radius:9px;background:var(--navy);display:grid;place-items:center;color:#fff;font-style:normal;font-size:12px;font-weight:800}
+#view-app .ap-phone h4{margin:14px 0 4px;font-size:1.05rem;color:var(--navy);font-weight:800;line-height:1.2}
+#view-app .ap-phone .ap-as{font-size:11.5px;color:var(--mute)}
+#view-app .ap-phone .ap-days{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+#view-app .ap-phone .ap-days span{display:grid;place-items:center;padding:6px 0;border-radius:11px;background:#fff;border:1px solid var(--line);font-size:10.5px;font-weight:700;color:var(--mute);line-height:1.25;text-align:center}
+#view-app .ap-phone .ap-days span b{display:block;font-size:14px;color:var(--navy)}
+#view-app .ap-phone .ap-days span.on{background:var(--navy);border-color:var(--navy);color:#C9D7F0}
+#view-app .ap-phone .ap-days span.on b{color:#fff}
+#view-app .ap-phone .ap-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+#view-app .ap-phone .ap-slots span{text-align:center;padding:7px 0;border-radius:10px;background:var(--sky);font-size:11px;font-weight:700;color:var(--navy)}
+#view-app .ap-phone .ap-slots span.on{background:var(--em);color:#fff}
+#view-app .ap-phone .ap-go{margin-top:14px;text-align:center;background:var(--em);color:#fff;font-weight:800;font-size:12.5px;padding:10px;border-radius:13px}
+#view-app .ap-chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 13px;box-shadow:var(--shadow);font-size:12.5px;font-weight:800;color:var(--navy)}
+#view-app .ap-chip i{display:grid;place-items:center;width:26px;height:26px;border-radius:9px;background:var(--mint);color:var(--em2);font-style:normal}
+#view-app .ap-chip.ap-c1{left:4%;top:0;animation:apk-floatB 5.5s var(--ease) infinite alternate}
+#view-app .ap-chip.ap-c2{right:4%;bottom:0;animation:apk-floatA 6.5s var(--ease) infinite alternate}
+#view-app .ap-chip.ap-c2 i{background:var(--aqua);color:var(--teal)}
+@keyframes apk-floatA{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+@keyframes apk-floatB{from{transform:translateY(0)}to{transform:translateY(-9px)}}
+#view-app .ap-what{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+#view-app .ap-what.ap-one{grid-template-columns:1fr;max-width:780px;margin:0 auto;text-align:center}
+#view-app .ap-panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+#view-app .ap-panel h3{margin-bottom:14px}
+#view-app .ap-cities{display:flex;flex-wrap:wrap;gap:9px}
+#view-app .ap-cities li{list-style:none;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:12px;padding:9px 14px;transition:transform .3s var(--ease),background .3s}
+#view-app .ap-cities li:hover{transform:translateY(-3px);background:var(--mint)}
+#view-app .ap-cities li small{font-weight:600;color:var(--mute);font-size:12.5px}
+#view-app .ap-cities{margin:0;padding:0}
+#view-app .ap-what p+p{margin-top:12px}
+#view-app .ap-qa{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-app .ap-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+#view-app .ap-card:hover{transform:translateY(-6px);box-shadow:var(--shadow2);border-color:#BFD0E6}
+#view-app .ap-card .ap-n{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--mint);color:var(--em2);font-weight:800;margin-bottom:14px;transition:transform .4s var(--ease)}
+#view-app .ap-card:hover .ap-n{transform:rotate(-8deg) scale(1.08)}
+#view-app .ap-qa .ap-card:nth-child(2) .ap-n{background:var(--sky);color:var(--royal)}
+#view-app .ap-qa .ap-card:nth-child(3) .ap-n{background:var(--aqua);color:var(--teal)}
+#view-app .ap-qa .ap-card:nth-child(4) .ap-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-app .ap-card h3{font-size:1rem;margin-bottom:8px}
+#view-app .ap-card p{font-size:14.5px;line-height:1.6}
+#view-app .ap-card a.in{color:var(--royal);font-weight:700;border-bottom:1px solid rgba(33,80,200,.3)}
+#view-app .ap-types{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#view-app .ap-type{display:flex;flex-direction:column}
+#view-app .ap-type .ap-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;margin-bottom:16px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line);color:var(--royal);transition:transform .4s var(--ease)}
+#view-app .ap-type:hover .ap-ic{transform:translateY(-3px) scale(1.06)}
+#view-app .ap-type:nth-child(2) .ap-ic, #view-app .ap-type:nth-child(5) .ap-ic{color:var(--em2);background:linear-gradient(140deg,var(--mint),#fff)}
+#view-app .ap-type:nth-child(3) .ap-ic, #view-app .ap-type:nth-child(6) .ap-ic{color:var(--teal);background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-app .ap-type .ap-ts{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--em2);margin:6px 0 10px;text-transform:uppercase}
+#view-app .ap-type p:not(.ap-ts){font-size:14.5px;line-height:1.65;margin-bottom:18px}
+#view-app .ap-type .ap-more{margin-top:auto;align-self:flex-start;font-weight:800;font-size:14px;color:var(--royal);display:inline-flex;gap:7px;align-items:center;border:2px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff;transition:transform .35s var(--ease),background .25s,color .25s,border-color .25s}
+#view-app .ap-type .ap-more:hover{transform:translateY(-2px);background:var(--royal);color:#fff;border-color:var(--royal)}
+#view-app .ap-type .ap-more svg{transition:transform .35s var(--ease)}
+#view-app .ap-type .ap-more:hover svg{transform:translateX(4px)}
+#view-app .ap-get{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+#view-app .ap-who{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#E6EEFB;border-radius:24px;padding:30px;position:relative;overflow:hidden}
+#view-app .ap-who::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(14,143,168,.45),transparent 70%)}
+#view-app .ap-who h3{color:#fff;margin-bottom:14px;position:relative}
+#view-app .ap-who ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;position:relative}
+#view-app .ap-who li{display:flex;gap:10px;font-weight:600}
+#view-app .ap-who li::before{content:"";flex:none;margin-top:8px;width:8px;height:8px;background:#5FD39A;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-app .ap-ben{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-app .ap-ben .ap-card{text-align:center}
+#view-app .ap-ben .ap-card .ap-n{margin-left:auto;margin-right:auto}
+#view-app .ap-ben .ap-card:nth-child(2) .ap-n{background:var(--sky);color:var(--royal)}
+#view-app .ap-ben .ap-card:nth-child(3) .ap-n{background:var(--aqua);color:var(--teal)}
+#view-app .ap-ben .ap-card:nth-child(4) .ap-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-app .ap-ben .ap-note{grid-column:1/-1;text-align:center;font-size:13.5px;color:var(--mute);max-width:720px;margin:6px auto 0}
+#view-app .ap-ben .ap-card{padding:20px}
+#view-app .ap-ben .ap-card h3{font-size:.98rem}
+#view-app .ap-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+#view-app .ap-steps::before{content:"";position:absolute;left:12%;right:12%;top:34px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--em),var(--teal),var(--royal));transform-origin:left;transform:scaleX(1);opacity:.35}
+html.ap-js #view-app .ap-steps::before{transform:scaleX(0);transition:transform 1.4s var(--ease) .2s}
+html.ap-js #view-app .ap-steps.in::before{transform:scaleX(1)}
+#view-app .ap-step{position:relative;text-align:center;padding:22px 20px 24px}
+#view-app .ap-step .ap-num{position:relative;display:grid;place-items:center;width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:#fff;border:3px solid var(--em);color:var(--navy);font-size:1.5rem;font-weight:800;box-shadow:0 0 0 6px rgba(0,154,73,.12);transition:transform .45s var(--ease)}
+#view-app .ap-step:hover .ap-num{transform:scale(1.08) rotate(-6deg)}
+#view-app .ap-step:nth-child(2) .ap-num{border-color:var(--teal);box-shadow:0 0 0 6px rgba(14,143,168,.12)}
+#view-app .ap-step:nth-child(3) .ap-num{border-color:var(--royal);box-shadow:0 0 0 6px rgba(33,80,200,.12)}
+#view-app .ap-step p{font-size:14.5px;margin-top:8px}
+#view-app .ap-faq{display:grid;gap:12px;max-width:860px;margin:0 auto}
+#view-app .ap-q{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:clip;transition:border-color .3s,box-shadow .35s var(--ease)}
+#view-app .ap-q:hover{border-color:#BFD0E6}
+#view-app .ap-q.open{border-color:var(--em);box-shadow:var(--shadow)}
+#view-app .ap-q button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:0;padding:17px 20px;font-weight:800;color:var(--navy);font-size:1rem}
+#view-app .ap-q .ap-pm{flex:none;position:relative;width:28px;height:28px;border-radius:50%;background:var(--sky);transition:background .3s,transform .45s var(--ease)}
+#view-app .ap-q .ap-pm::before, #view-app .ap-q .ap-pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;border-radius:2px;background:var(--navy);transition:transform .45s var(--ease)}
+#view-app .ap-q .ap-pm::after{transform:rotate(90deg)}
+#view-app .ap-q.open .ap-pm{background:var(--mint);transform:rotate(180deg)}
+#view-app .ap-q.open .ap-pm::after{transform:rotate(0)}
+#view-app .ap-q .ap-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+#view-app .ap-q.open .ap-body{grid-template-rows:1fr}
+#view-app .ap-q .ap-body>div{overflow:hidden;min-height:0}
+#view-app .ap-q .ap-body p{padding:0 20px 18px;opacity:0;transform:translateY(-6px);transition:opacity .35s var(--ease),transform .5s var(--ease)}
+#view-app .ap-q.open .ap-body p{opacity:1;transform:none;transition-delay:.08s}
+#view-app .ap-also{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#view-app .ap-also a.ap-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+#view-app .ap-also .ap-ic2{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--sky);color:var(--royal);margin-bottom:4px;transition:transform .4s var(--ease)}
+#view-app .ap-also a.ap-card:hover .ap-ic2{transform:translateY(-3px) scale(1.06)}
+#view-app .ap-also a.ap-card:nth-child(2) .ap-ic2{background:var(--mint);color:var(--em2)}
+#view-app .ap-also a.ap-card:nth-child(3) .ap-ic2{background:var(--aqua);color:var(--teal)}
+#view-app .ap-also a.ap-card b{color:var(--navy);font-size:1.05rem;font-weight:800;display:block;text-wrap:balance}
+#view-app .ap-also a.ap-card b svg{display:inline-block;margin-left:6px;vertical-align:-3px}
+#view-app .ap-also a.ap-card svg{flex:none;transition:transform .35s var(--ease);color:var(--em2)}
+#view-app .ap-also a.ap-card:hover svg{transform:translateX(5px)}
+#view-app .ap-also a.ap-card span{font-size:14.5px}
+#view-app .ap-final{margin:12px 0 64px;border-radius:28px;padding:44px 32px;background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#0B5E7E);color:#DCE8FA;display:flex;flex-direction:column;gap:22px;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+#view-app .ap-final::after{content:"";position:absolute;left:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(0,154,73,.4),transparent 70%)}
+#view-app .ap-final h2{color:#fff;max-width:620px;position:relative}
+#view-app .ap-final .ap-ctas{margin:0;position:relative;justify-content:center}
+#view-app .ap-final .ap-btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+#view-app .ap-final .ap-btn-line:hover{background:#fff;color:var(--navy)}
+#view-app .ap-final .ap-contact{width:100%;font-size:14px;position:relative}
+#view-app .ap-final .ap-contact a{font-weight:800;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+html.ap-js #view-app .ap-rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
+html.ap-js #view-app .ap-rv.in{opacity:1;transform:none}
+html.ap-js #view-app .ap-card.ap-rv.in{transition:opacity .8s var(--ease),transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+@media (max-width:980px){#view-app .ap-types{grid-template-columns:1fr 1fr}
+#view-app .ap-qa{grid-template-columns:1fr 1fr}
+#view-app .ap-hero, #view-app .ap-what, #view-app .ap-get{grid-template-columns:1fr}
+#view-app .ap-vis{max-width:520px;margin:0 auto;width:100%}
+#view-app .ap-also{grid-template-columns:1fr}
+#view-app .ap-steps{grid-template-columns:1fr}
+#view-app .ap-steps::before{display:none}}
+@media (max-width:980px){#view-app .ap-ben{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){#view-app .ap-types{grid-template-columns:1fr}}
+@media (max-width:560px){#view-app .ap-qa, #view-app .ap-ben{grid-template-columns:1fr}
+#view-app .ap-chip.ap-c1{left:-6px}
+#view-app .ap-chip.ap-c2{right:-6px}
+#view-app .ap-sec{padding:42px 0}
+#view-app .ap-final{padding:28px 22px}
+#view-app .ap-chip.ap-c1{left:0}
+#view-app .ap-ctas .ap-btn{width:100%}}
+@media (prefers-reduced-motion:reduce){#view-app *, #view-app *::before, #view-app *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+html.ap-js #view-app .ap-rv{opacity:1;transform:none}
+html.ap-js #view-app .ap-steps::before{transform:none}}
+@media print{
+  #view-app .ap-hex,#view-app .ap-glow,#view-app .ap-vis{display:none!important}
+  html.ap-js #view-app .ap-rv{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  #view-app .ap-card,#view-app .ap-q,#view-app .ap-step{break-inside:avoid;box-shadow:none!important}
+  #view-app .ap-q .ap-body{grid-template-rows:1fr!important}
+}
+</style>
+<div class="ap-page"><div class="ap-hex" aria-hidden="true"></div><div class="ap-glow" aria-hidden="true" style="width:440px;height:440px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(0,154,73,.18),transparent 70%)"></div><div class="ap-glow" aria-hidden="true" style="width:380px;height:380px;left:-150px;top:900px;background:radial-gradient(circle,rgba(14,143,168,.14),transparent 70%)"></div>
+<div class="ap-wrap">
+    <nav class="ap-crumb" aria-label="Breadcrumb"><a href="/" data-go="home">Home</a><span aria-hidden="true">/</span><a href="/services" data-go="services">Services</a><span aria-hidden="true">/</span><span>Mobile Apps</span></nav>
+
+    <section class="ap-hero" aria-labelledby="apH1">
+      <div>
+        <span class="ap-eyebrow"><i></i>Mobile app development · Pali, Rajasthan</span>
+        <h1 id="apH1">Mobile app development in Pali: get an <em>Android &amp; iOS</em> app for your business.</h1>
+        <p class="ap-lead">Mobile app banwana hai? Customer booking apps, order apps and service apps that run smoothly on every phone and bring repeat customers.</p>
+        <div class="ap-ctas">
+          <button type="button"  class="ap-btn ap-btn-em" data-pick="app">Get a quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <p class="ap-micro"><i></i>Free to ask. We reply within 1 working day.</p>
+      </div>
+      <div class="ap-vis" aria-hidden="true" data-notr>
+        <div class="ap-phone">
+          <div class="ap-nt"></div>
+          <div class="ap-app">
+            <div class="ap-ah"><b>Sharma Clinic</b><i>S</i></div>
+            <h4>Book your visit</h4>
+            <p class="ap-as">Pick a day and time</p>
+            <div class="ap-days"><span>Mon<b>14</b></span><span class="on">Tue<b>15</b></span><span>Wed<b>16</b></span><span>Thu<b>17</b></span></div>
+            <div class="ap-slots"><span>10:00</span><span class="on">11:30</span><span>12:00</span><span>4:00</span><span>5:30</span><span>6:00</span></div>
+            <div class="ap-go">Confirm booking</div>
+          </div>
+        </div>
+        <div class="ap-chip ap-c1"><i>&#10003;</i>Booking confirmed</div>
+        <div class="ap-chip ap-c2"><i>&#9206;</i>Reminder sent</div>
+      </div>
+    </section>
+
+    <section class="ap-sec" aria-labelledby="apWhatH" style="padding-top:20px">
+      <div class="ap-what ap-one">
+        <div class="ap-rv">
+          <span class="ap-eyebrow"><i></i>What it is</span>
+          <h2 id="apWhatH" style="margin:12px 0 14px">An app your customers keep on their phone.</h2>
+          <p data-hx-what>A mobile app is a program your customers install on their Android phone or iPhone to book, order, pay or contact you, without repeat phone calls. Horex IT Solutions designs, builds and launches business apps, and you keep full ownership of the source code.</p>
+          <p>We work fully online by video call, WhatsApp and email, so it does not matter where you are: Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar, Ajmer, Bikaner, Alwar or anywhere in India.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ap-sec" aria-labelledby="apQaH">
+      <div class="ap-sec-h ap-rv"><span class="ap-eyebrow"><i></i>Quick answers</span><h2 id="apQaH" style="margin-top:12px">The four things people ask first.</h2></div>
+      <div class="ap-qa" data-hx-qa>
+        <div class="ap-card ap-rv"><div class="ap-n">1</div><h3 data-q>What does a business mobile app do?</h3><p data-a>It lets customers book, order, track a delivery, pay or message you from their phone. Notifications bring them back, and you get fewer repeat calls.</p></div>
+        <div class="ap-card ap-rv" style="--i:1"><div class="ap-n">2</div><h3 data-q>How long does it take to make a mobile app?</h3><p data-a>A simple app usually takes about 6 to 10 weeks from the first call to the store launch. You get a written timeline before work starts.</p></div>
+        <div class="ap-card ap-rv" style="--i:2"><div class="ap-n">3</div><h3 data-q>What decides the cost of a mobile app?</h3><p data-a>The number of screens and features, Android, iPhone or both, payments or an admin panel, and custom design. You get a fixed written price first.</p></div>
+        <div class="ap-card ap-rv" style="--i:3"><div class="ap-n">4</div><h3 data-q>How do I start?</h3><p data-a>Use the quote form, message WhatsApp <a class="in" href="tel:+919414122762">+91 9414122762</a>, or begin with a <a class="in" href="/audit" data-go="audit">free business checkup</a>. We reply within 1 working day.</p></div>
+      </div>
+    </section>
+
+    <section class="ap-sec" aria-labelledby="apTypesH">
+      <div class="ap-sec-h ap-rv"><span class="ap-eyebrow"><i></i>Apps we build</span><h2 id="apTypesH" style="margin-top:12px">Apps we build for every business and niche.</h2><p>Whether you run a business in Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar or anywhere in India, we shape the app around how your customers book, order and come back.</p></div>
+      <div class="ap-types">
+        <article class="ap-card ap-type ap-rv"><div class="ap-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M9 20v-6h6v6"/></svg></div>
+          <h3>Shops, Retail &amp; D2C Brands</h3>
+          <p class="ap-ts">Repeat orders, catalog, offers and direct checkout.</p>
+          <p>Customers reorder faster from an app on their home screen. A product catalog, push offers and direct checkout help you sell without relying on marketplaces.</p>
+          <button type="button" class="ap-more" data-pick="app">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ap-card ap-type ap-rv" style="--i:1"><div class="ap-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></div>
+          <h3>Clinics, Doctors &amp; Healthcare</h3>
+          <p class="ap-ts">Appointments, schedules and reminders.</p>
+          <p>Patients book appointments in a few taps and see doctor schedules at any time. Prescription and report reminders keep them coming back, and your reception takes fewer missed calls.</p>
+          <button type="button" class="ap-more" data-pick="app">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ap-card ap-type ap-rv" style="--i:2"><div class="ap-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+          <h3>Schools, Colleges &amp; Coaching Institutes</h3>
+          <p class="ap-ts">Enquiries, batches, fees and notices.</p>
+          <p>Student enquiries, batch schedules, fee reminders, notices and parent updates all live in one app. Staff spend less time on calls and parents always know what is happening.</p>
+          <button type="button" class="ap-more" data-pick="app">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ap-card ap-type ap-rv"><div class="ap-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a3 3 0 0 0 3 3v7M7 3v5M4 3v5M10 3v5M17 21V3c-2 1-3.5 4-3.5 8h3.5"/></svg></div>
+          <h3>Restaurants, Cafes &amp; Food Businesses</h3>
+          <p class="ap-ts">Direct ordering, tables and loyalty.</p>
+          <p>Customers order food and book tables directly from your own app. Loyalty offers bring them back, and you pay zero commission on every order.</p>
+          <button type="button" class="ap-more" data-pick="app">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ap-card ap-type ap-rv" style="--i:1"><div class="ap-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v18M18 3v18M3 8h4M17 8h4M3 16h4M17 16h4M9 12h6"/></svg></div>
+          <h3>Salons, Gyms &amp; Service Providers</h3>
+          <p class="ap-ts">Slot booking, memberships and reminders.</p>
+          <p>Customers pick a slot in seconds and see your service packages clearly. Membership renewals and automatic reminders bring repeat visits without you chasing anyone.</p>
+          <button type="button" class="ap-more" data-pick="app">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ap-card ap-type ap-rv" style="--i:2"><div class="ap-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+          <h3>Founders &amp; Custom App Ideas</h3>
+          <p class="ap-ts">From idea to working MVP.</p>
+          <p>Turn a new startup or operational idea into a working MVP. We take it from clickable screens to a launch on Google Play and the Apple App Store.</p>
+          <button type="button" class="ap-more" data-pick="app">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+      </div>
+    </section>
+
+    <section class="ap-sec" aria-labelledby="apGetH">
+      <div class="ap-sec-h ap-rv"><span class="ap-eyebrow"><i></i>What you get</span><h2 id="apGetH" style="margin-top:12px">What you get</h2><p>Everything covered in your written quote to launch smoothly.</p></div>
+      <div class="ap-ben">
+        <div class="ap-card ap-rv"><div class="ap-n">1</div><h3>Android and iPhone apps</h3><p>A clean, easy-to-use design that works smoothly on both phones.</p></div>
+        <div class="ap-card ap-rv" style="--i:1"><div class="ap-n">2</div><h3>Login, booking and order screens</h3><p>Customer login, booking or order screens, and push notifications.</p></div>
+        <div class="ap-card ap-rv" style="--i:2"><div class="ap-n">3</div><h3>Store publishing help</h3><p>Help publishing on Google Play and the Apple App Store.</p></div>
+        <div class="ap-card ap-rv" style="--i:3"><div class="ap-n">4</div><h3>Full source code ownership</h3><p>The complete source code is delivered to you, so the app is always yours.</p></div>
+        <p class="ap-note ap-rv">Google Play and Apple charge their own store fees. An admin panel or payments are added only if they are in your quote.</p>
+      </div>
+    </section>
+
+    <section class="ap-sec" aria-labelledby="apProcH">
+      <div class="ap-sec-h ap-rv"><span class="ap-eyebrow"><i></i>How it works</span><h2 id="apProcH" style="margin-top:12px">Three simple steps from idea to app store.</h2></div>
+      <div class="ap-steps" id="apSteps" data-hx-steps>
+        <div class="ap-step ap-rv"><div class="ap-num">1</div><h3 data-step>Share your idea</h3><p>Tell us your app idea, the features you want and how customers will use it.</p></div>
+        <div class="ap-step ap-rv" style="--i:1"><div class="ap-num">2</div><h3 data-step>Approve simple screens</h3><p>We design simple, clickable screens for your approval before we build.</p></div>
+        <div class="ap-step ap-rv" style="--i:2"><div class="ap-num">3</div><h3 data-step>We build, test and launch</h3><p>We build and test the app, then launch it on the app stores.</p></div>
+      </div>
+    </section>
+
+    <section class="ap-sec" aria-labelledby="apFaqH">
+      <div class="ap-sec-h ap-rv"><span class="ap-eyebrow"><i></i>FAQ</span><h2 id="apFaqH" style="margin-top:12px">Frequently asked questions.</h2></div>
+      <div class="ap-faq" id="apFaq" data-ap-faq></div>
+    </section>
+
+    <section class="ap-sec" aria-labelledby="apAlsoH" style="padding-bottom:20px">
+      <div class="ap-sec-h ap-rv"><span class="ap-eyebrow"><i></i>You may also need</span><h2 id="apAlsoH" style="margin-top:12px">Pair your app with these.</h2></div>
+      <div class="ap-also">
+        <a class="ap-card ap-rv" href="/website" data-go="website"><div class="ap-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div><b>Custom Business Websites <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>A fast website that builds trust and brings enquiries.</span></a>
+        <a class="ap-card ap-rv" style="--i:1" href="/uiux" data-go="uiux"><div class="ap-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10zM14 7l3 3"/></svg></div><b>UI/UX Design <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Clean, easy-to-use screens that turn visitors into customers.</span></a>
+        <a class="ap-card ap-rv" style="--i:2" href="/services" data-go="services"><div class="ap-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div><b>View All Services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>See everything Horex builds for growing businesses.</span></a>
+      </div>
+    </section>
+
+    <section class="ap-final ap-rv" aria-labelledby="apFinH">
+      <h2 id="apFinH">Ready to launch your mobile app?</h2>
+      <div class="ap-ctas"><button type="button"  class="ap-btn ap-btn-em" data-pick="app">Get a quote</button></div>
+      <p class="ap-contact">Or call / WhatsApp <a href="tel:+919414122762">+91 9414122762</a>. Free to ask. We reply within 1 working day.</p>
+    </section>
+  </div>
+</div>
+</div>
 <div id="view-gbp" class="hidden"></div>
 <div id="view-seo" class="hidden"></div>
 <div id="view-meta" class="hidden"></div>

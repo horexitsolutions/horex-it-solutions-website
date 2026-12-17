@@ -2,19 +2,6 @@
 const tick = '<svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const TRUST = 'Free to ask. We reply within 1 working day.';
 const SP = {
- app: { crumb: 'Mobile Apps', pick: 'app',
-  h: 'Mobile app development in Pali: get an Android & iOS app for your business.', sub: 'Mobile app banwana hai? Customer booking apps, order apps and service apps that run smoothly on every phone and bring repeat customers.',
-  local: "As a mobile app development team in Pali, we build apps for businesses across Rajasthan, such as ordering and booking apps for restaurants and cafes in Jaipur and Udaipur, student-enquiry and fee-reminder apps for coaching institutes in Kota and Sikar, and service apps for firms in Jodhpur, Ajmer, Bikaner and Alwar. We work with you online, wherever in Rajasthan you are.", what: 'A mobile app is a program your customers install on their Android phone or iPhone to book, order, pay or contact you. Horex IT Solutions designs, builds and launches business apps, and you keep full ownership of the source code.',
-  aeo: [
-   ['What does a business mobile app do?', 'A business app lets customers do things on their phone without calling you: book an appointment, place an order, track a delivery, pay, or message you. It also sends reminders and offers through notifications, so people come back more often and you answer fewer repeat phone calls.'],
-   ['How long does it take to make a mobile app?', 'A simple app with a few screens, such as booking or ordering, usually takes about 6 to 10 weeks from the first call to the store launch. Bigger apps with payments or an admin panel take longer. We give you a clear timeline in writing before work starts.'],
-   ['What decides the cost of a mobile app?', 'Cost depends on how many screens and features you need, whether you want Android, iPhone or both, if payments or an admin panel are included, and how much custom design is needed. We share a fixed written price after understanding your idea, so there are no surprise charges.'],
-   ['How do I start?', 'Tell us your idea on the quote form or WhatsApp +91 9414122762. We reply within 1 working day, ask a few simple questions, and send a written plan and price. Work begins only after you say yes. You can also ask for a free business checkup first.']],
-  who: ['Shops and brands that want customers to order from their own app.', 'Clinics, salons, coaching classes and service businesses that want customers to book on their phone.', 'Founders with an app idea who want a working version in the app stores.'],
-  get: ['Android and iPhone apps with a clean, easy-to-use design.', 'Customer login, booking or order screens, and push notifications.', 'Help publishing on Google Play and the Apple App Store, with full source code ownership delivered to you.'],
-  steps: ['Share your app idea, features and how customers will use it.', 'We design simple screens for your approval.', 'We build, test and launch the app on the app stores.'],
-  faq: [['Will it work on both Android and iPhone?', 'Yes. Your app works smoothly on both Android and iPhone.'], ['Who owns the app store accounts?', 'You do, 100%. The app store accounts stay registered under your name.'], ['Can customers book or order from the app?', 'Yes. Booking, ordering and payment screens are the most common features we build for small businesses.'], ['Do you build apps for businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar?', 'Yes. We are app developers based in Pali and work online with businesses in all of these cities and across Rajasthan. Meetings happen by video call or WhatsApp, so you do not need to travel.'], ['Can you also design the app screens?', 'Yes. We design clean, easy screens first, so you can see and approve how the app will look before we build it.']],
-  more: [['Custom Business Websites', 'website'], ['UI/UX Design', 'uiux'], ['All Services', 'all']] },
  gbp: { crumb: 'Google Business Profile', pick: 'gbp',
   h: 'Google Maps and Business Profile setup in Pali and across Rajasthan.', sub: 'Show up on Google Maps when customers search near you. Google Business Profile setup that helps shops, clinics and service businesses get more calls, directions and walk-in customers.',
   local: "Many customers in Rajasthan search Google Maps for things like \"dentist near me in Jodhpur\" or \"coaching in Kota\". A complete profile helps your shop, clinic or institute in Pali, Jaipur, Ajmer, Bikaner or Alwar appear when people nearby search.", what: 'Google Business Profile is the free listing that appears on Google Search and Google Maps when people look for a business near them. Horex IT Solutions sets up, verifies and improves your profile so customers can find you, call you and visit you easily.',
@@ -156,7 +143,6 @@ const SP = {
   more: [['Custom Business Websites', 'website'], ['Mobile Apps', 'app'], ['All Services', 'all']] }
 };
 const art = {
- app: '<div class="mx-auto w-44 rounded-[2rem] p-3 deep" style="background:#003366"><div class="rounded-[1.5rem] bg-cream p-3 space-y-3"><div class="h-4 w-20 rounded-full bg-navy/70"></div><div class="rounded-2xl p-4" style="background:linear-gradient(135deg,#00A86B,#003366)"><div class="h-2.5 w-16 rounded-full bg-white/80"></div><div class="mt-3 h-6 w-20 rounded-full bg-white"></div></div><div class="grid grid-cols-2 gap-2"><div class="h-14 rounded-xl bg-mint"></div><div class="h-14 rounded-xl bg-mint"></div></div><div class="h-8 rounded-full bg-em"></div></div></div>',
  gbp: '<div class="card deep p-5 max-w-sm mx-auto"><div class="rounded-2xl h-32 relative overflow-hidden" style="background:linear-gradient(135deg,#E4F6EE,#FAF9F6)"><div class="absolute inset-0 opacity-60" style="background-image:linear-gradient(rgba(0,51,102,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(0,51,102,.08) 1px,transparent 1px);background-size:28px 28px"></div><svg class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" width="48" height="48" viewBox="0 0 24 24" fill="#00A86B"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><div class="mt-4 h-3.5 w-40 rounded-full bg-navy/70"></div><p class="mt-2 text-em2 tracking-widest" aria-hidden="true">★★★★★</p><div class="mt-3 flex gap-2"><span class="h-8 w-20 rounded-full bg-em"></span><span class="h-8 w-20 rounded-full bg-mint"></span></div></div>',
  seo: '<div class="card deep p-5 max-w-sm mx-auto"><div class="flex items-center gap-2 rounded-full bg-cream px-4 py-2.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="h-2.5 w-32 rounded-full bg-navy/25"></span></div><div class="mt-4 rounded-2xl bg-mint p-3 ring-2 ring-em/50"><span class="block h-3 w-36 rounded-full bg-navy/70"></span><span class="block mt-2 h-2 w-full rounded-full bg-navy/20"></span><span class="block mt-1.5 h-2 w-2/3 rounded-full bg-navy/15"></span></div><div class="mt-3 p-3"><span class="block h-3 w-28 rounded-full bg-navy/30"></span><span class="block mt-2 h-2 w-5/6 rounded-full bg-navy/15"></span></div><div class="p-3"><span class="block h-3 w-24 rounded-full bg-navy/20"></span><span class="block mt-2 h-2 w-3/4 rounded-full bg-navy/10"></span></div></div>',
  meta: '<div class="card deep p-4 max-w-sm mx-auto"><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em"></span><span><span class="block h-2.5 w-24 rounded-full bg-navy/70"></span><span class="block mt-1.5 h-2 w-16 rounded-full bg-navy/20"></span></span></div><div class="mt-3 h-32 rounded-2xl" style="background:linear-gradient(135deg,#003366,#00A86B)"></div><div class="mt-3 flex items-center justify-between"><span class="h-8 w-28 rounded-full bg-em"></span><span class="text-em2 text-sm font-extrabold" aria-hidden="true">♥ 1.2k</span></div></div>',
@@ -172,11 +158,6 @@ const art = {
 const grid = (arr, cols) => `<div class="mt-6 grid ${cols} gap-5">${arr.map(t => `<div class="card hov deep p-6 flex gap-3">${tick}<p class="font-semibold leading-relaxed">${t}</p></div>`).join('')}</div>`;
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const LEAD = {
-  app: {
-    who: 'A mobile app suits shops, clinics, institutes and service businesses in Rajasthan that want repeat customers, bookings or orders from a phone icon. If customers mainly find you through Google, a website usually comes first. We work remotely, so a team in Jaipur, Jodhpur, Udaipur or Pali is served the same way.',
-    get: 'You get a working Android app, with iPhone if you need it, built to the scope in your written quote. That covers design, development, testing, store publishing help and handover of your files. Admin panels, payments and notifications are added only if the quote includes them.',
-    how: 'A simple app usually takes about 6 to 10 weeks from approval, and bigger apps take longer. We share the plan, a clickable design and test builds, all by video call, WhatsApp and email, so you never need to travel. Google Play and Apple charge their own store fees.'
-  },
   gbp: {
     who: 'Google Business Profile suits any local business in Rajasthan that wants to appear in Google Maps and "near me" searches, such as shops, clinics, coaching institutes and repair or service providers. It matters most if customers search by area, for example "clinic in Pali" or "tuition in Kota". We set it up remotely for any city.',
     get: 'You get a verified, complete profile with correct name, address, timings, categories, services, photos and a link to your website or WhatsApp. We also show you how to reply to reviews and post updates. The scope and any monthly care are written in your quote.',
@@ -219,4 +200,62 @@ Object.keys(SP).forEach(k => {
 
 // FAQPage / Service / HowTo JSON-LD for these pages is built from the visible content by 21-schema.js (HXSchema.sync).
 // It reads [data-hx-what], [data-hx-qa], .faq and [data-hx-steps] from the active view, so schema always matches the page.
+})();
+
+/* Custom web development page (/website): hero, quick answers, six niche cards, benefits, process and FAQ for #view-app.
+   Markup and CSS live in index.html (#view-app; every rule is scoped under it and every class carries the ap- prefix).
+   Hidden "before" states exist only under html.ap-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="app" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-app');
+  if (!root || !root.querySelector('#apFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'ap-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[
+  ['Will it work on both Android and iPhone?','Yes. Your app works smoothly on both Android and iPhone.'],
+  ['Who owns the app store accounts?','You do, 100%. The app store accounts stay registered under your name.'],
+  ['Can customers book or order from the app?','Yes. Booking, ordering and payment screens are the most common features we build for small businesses.'],
+  ['Can you also design the app screens?','Yes. We design clean, easy screens first, so you can see and approve how the app will look before we build it.']
+  ];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#apFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="apA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="apA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#apFaq .ap-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.ap-q'), o = !q.classList.contains('open');
+      $$('#apFaq .ap-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.ap-rv,.ap-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('ap-js'); } catch (e) { document.documentElement.classList.remove('ap-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'app') arm(); };
+  }
 })();
