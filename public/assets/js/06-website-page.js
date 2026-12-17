@@ -1,34 +1,71 @@
+/* Custom web development page (/website): hero, quick answers, six niche cards, benefits, process and FAQ for #view-website.
+   Markup and CSS live in index.html (#view-website; every rule is scoped under it and every class carries the ws- prefix).
+   Hidden "before" states exist only under html.ws-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick buttons (quote form, demo page) work exactly as before. */
 (function () {
-const $ = s => document.querySelector(s);
-const tick = '<svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-$('#webFor').innerHTML = ['Shops, clinics, salons and service businesses that want to be found and trusted online.', 'Founders launching a new startup or D2C brand.', 'Growing companies whose current website is slow, old or hard to use on a phone.']
-  .map(t => `<div class="card hov deep p-6 flex gap-3">${tick}<p class="font-semibold leading-relaxed">${t}</p></div>`).join('');
-$('#webGet').innerHTML = ['Lightning-fast loading speed on every mobile device.', 'Pages for your services, your story and customer proof, plus landing pages built to get inquiries.', 'Clear buttons for every visitor: call, WhatsApp, enquire or book.', 'Your own domain, set up by our team and registered under your name.']
-  .map(t => `<div class="card hov deep p-6 flex gap-3">${tick}<p class="font-semibold leading-relaxed">${t}</p></div>`).join('');
-$('#webSteps').innerHTML = ['Share your business details and core growth goal.', 'Choose from a curated free design layout or request a custom build.', 'We build the site, you review it, and we launch it live.']
-  .map((t, i) => `<div class="card hov deep p-6"><span class="w-11 h-11 rounded-full bg-em text-white font-extrabold grid place-items-center mb-4 shadow-[0_0_0_6px_rgba(0,168,107,.18)]">${i + 1}</span><p class="font-semibold leading-relaxed" data-step>${t}</p></div>`).join('');
-$('#webFaq').innerHTML = [
-  ['Can I try before I decide?', 'Yes! You can request a free demo website preview before making any commitment.'],
-  ['Will I be able to change things later?', 'Absolutely. We build systems that are easy to update, and we show you how to manage them.'],
-  ['Is the domain mine?', '100% yours. Your domain and hosting accounts stay registered entirely under your name.'],
-  ['Will my website show up on Google?', 'We build every website with Google in mind: fast loading, mobile-friendly pages and proper page titles. For more visibility we also offer a free SEO checkup and Google Maps setup.'],
-  ['Shop website banwana hai: what do I need to start?', 'Your shop name, address, phone number, a few photos and a list of what you sell with prices. Share them on WhatsApp +91 9414122762 or the quote form, and we send a written scope and price within 1 working day. A free demo website can show how your shop will look first.'],
-  ['Can you build a clinic appointment website in Rajasthan?', 'Yes. We build clinic websites with doctor profiles, timings, a map and an online appointment form, with WhatsApp or SMS reminders if you want them. We serve clinics in Pali, Jaipur, Jodhpur, Bikaner and other Rajasthan cities online.'],
-  ['Do you build websites for schools and coaching institutes in Pali?', 'Yes. We build websites for schools and coaching institutes with courses, fees, batch timings, results, an admission enquiry form and WhatsApp contact. We also work with institutes in Kota, Sikar and across Rajasthan.'],
-  ['Can a website developer in Pali work with businesses in Jaipur, Jodhpur or Kota?', 'Yes. We work online by video call, WhatsApp and email, so we build websites for businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar the same way as in Pali.'],
-  ['Can you make just a landing page?', 'Yes. A single landing page for one offer or campaign is a simple way to start, and you can add more pages later.']
-].map((f, i) => `<div class="faq ${i === 0 ? 'open' : ''} card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="${i === 0}"><span>${f[0]}</span><svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg></button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">${f[1]}</p></div></div></div>`).join('');
-document.querySelectorAll('#webFaq button').forEach(b => b.addEventListener('click', () => b.setAttribute('aria-expanded', b.parentElement.classList.toggle('open'))));
+  var root = document.getElementById('view-website');
+  if (!root || !root.querySelector('#wsFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'ws-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
 
-// FAQPage / Service / HowTo JSON-LD for this page is built from the visible content by 21-schema.js (HXSchema.sync).
+  var FAQ=[
+  ['Can I try before I decide?','Yes. You can request a free demo website first. Share a few details about your business and you get a sample made for you, so you can see how your site could look before you commit to anything.'],
+  ['Will I be able to change things later?','Yes. You can ask us to update text, photos, prices and pages whenever your business changes, and we will tell you clearly how updates work before the site goes live.'],
+  ['Is the domain mine?','Yes. Your domain and hosting are registered in your own name, so the website always belongs to you.'],
+  ['Will my website show up on Google?','We build every site with clean structure, fast mobile loading and proper page titles so Google can understand it. Rankings depend on competition and time, so no honest developer can promise a position, but we set your site up the right way from day one.'],
+  ['Shop website banwana hai: what do I need to start?','Just your shop name, city, what you sell, a few photos and your phone or WhatsApp number. Share these on the Build my website form or message us on WhatsApp +91 9414122762, and we will guide you through the rest.'],
+  ['Can you make just a landing page?','Yes. A single, focused landing page for one offer or campaign is a good starting point. It can grow into a full website later.']
+  ];
 
-// Buttons that pick a service in the quote form, then go there
-document.addEventListener('click', e => {
-  const b = e.target.closest('[data-pick]'); if (!b) return;
-  e.preventDefault();
-  if (b.dataset.pick === 'demo') return window.route('demo');
-  if (window.quotePick) window.quotePick(b.dataset.pick);
-  window.route('quote');
-});
-document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-go][role="link"]')) e.target.click(); });
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#wsFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="wsA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="wsA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#wsFaq .ws-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.ws-q'), o = !q.classList.contains('open');
+      $$('#wsFaq .ws-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.ws-rv,.ws-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('ws-js'); } catch (e) { document.documentElement.classList.remove('ws-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'website') arm(); };
+  }
+})();
+
+/* Buttons that pick a service in the quote form, then go there */
+(function () {
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-pick]'); if (!b) return;
+    e.preventDefault();
+    if (b.dataset.pick === 'demo') return window.route('demo');
+    if (window.quotePick) window.quotePick(b.dataset.pick);
+    window.route('quote');
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-go][role="link"]')) e.target.click(); });
 })();

@@ -1444,79 +1444,359 @@ html.au-js #view-audit .au-rv, html.au-js #view-audit .au-mk .au-w>span{opacity:
   </div>
 </main>
 </div>
-<div id="view-website" class="hidden">
-<main class="relative overflow-hidden">
-  <div class="glow -top-24 -right-24 w-[28rem] h-[28rem]" style="background:radial-gradient(circle,rgba(0,168,107,.35),transparent 70%)"></div>
-  <div class="glow top-[46rem] -left-28 w-96 h-96" style="background:radial-gradient(circle,rgba(0,51,102,.2),transparent 70%)"></div>
-  <div class="relative max-w-6xl mx-auto px-5 pb-16">
-    <nav class="pt-8 text-sm font-semibold text-slate2 flex flex-wrap items-center gap-2" aria-label="Breadcrumb"><a href="/" data-go="home" class="hover:text-em2 transition">Home</a><span>/</span><a href="/services" data-go="services" class="hover:text-em2 transition">Services</a><span>/</span><span class="text-navy">Custom Web Development</span></nav>
+<div id="view-website" class="hidden"><style>
+#view-website{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
+#view-website *,#view-website *::before,#view-website *::after{box-sizing:border-box}
+#view-website [hidden]{display:none!important}
+#view-website a{color:inherit;text-decoration:none}
+#view-website button{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit}
+#view-website h1,#view-website h2,#view-website h3{font-family:var(--font)}
+#view-website p{margin:0}
+#view-website svg{vertical-align:middle}
+#view-website .ws-btn{border:2px solid transparent}
+#view-website .ws-btn-line{border-color:var(--navy)}
+#view-website .ws-btn-em{border-color:transparent}
+#view-website .ws-final .ws-btn-line{border-color:rgba(255,255,255,.7)}
+#view-website{
+  --navy:#001F5B; --navy2:#0A3A86; --royal:#2150C8; --em:#009A49; --em2:#007D3B; --teal:#0E8FA8;
+  --bg:#F7F9FC; --cream:#FBF9F3; --bg2:#F4F7F5; --card:#FFFFFF; --line:#DCE4EE; --mint:#E4F5EC; --sky:#EAF0FA; --aqua:#E3F4F7;
+  --ink:#001F5B; --body:#44546A; --mute:#667790;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(0,31,91,.05),0 10px 28px rgba(0,31,91,.07);
+  --shadow2:0 2px 4px rgba(0,31,91,.06),0 18px 40px rgba(0,31,91,.13);
+  color-scheme:light}
+#view-website *{box-sizing:border-box}
+#view-website p{margin:0}
+#view-website :focus-visible{outline:3px solid var(--em);outline-offset:3px;border-radius:10px}
+#view-website .ws-page{position:relative;overflow:clip;background:linear-gradient(180deg,var(--bg) 0,var(--cream) 26%,var(--bg2) 52%,var(--bg) 78%,var(--cream) 100%)}
+#view-website .ws-hex{position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17z M28 64v33M2 79l26-15 26 15' fill='none' stroke='%23001F5B' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%);mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%)}
+#view-website .ws-glow{position:absolute;border-radius:50%;pointer-events:none}
+#view-website .ws-wrap{position:relative;max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#view-website .ws-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view-website .ws-toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;z-index:60;transition:transform .4s var(--ease),opacity .3s;max-width:calc(100vw - 32px)}
+#view-website .ws-toast.on{opacity:1;transform:translate(-50%,0)}
+#view-website h1, #view-website h2, #view-website h3{color:var(--ink);margin:0;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+#view-website h1{font-size:clamp(2rem,4.6vw,3.35rem);font-weight:800}
+#view-website h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:800}
+#view-website h3{font-size:1.1rem;font-weight:800;line-height:1.28}
+#view-website .ws-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--em2)}
+#view-website .ws-eyebrow i{width:10px;height:11px;background:var(--em);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-website .ws-lead{font-size:1.1rem;line-height:1.7}
+#view-website .ws-sec{padding:56px 0}
+#view-website .ws-sec-h{max-width:720px;margin:0 auto 30px;text-align:center}
+#view-website .ws-sec-h p{margin-top:12px}
+#view-website .ws-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:999px;font-weight:800;padding:13px 26px;background:none;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+#view-website .ws-btn:hover{transform:translateY(-2px)}
+#view-website .ws-btn:active{transform:translateY(0) scale(.97)}
+#view-website .ws-btn svg{transition:transform .35s var(--ease)}
+#view-website .ws-btn:hover svg{transform:translateX(3px)}
+#view-website .ws-btn-em{background:var(--em);color:#fff;box-shadow:0 0 0 5px rgba(0,154,73,.2)}
+#view-website .ws-btn-em:hover{background:var(--em2);box-shadow:0 0 0 7px rgba(0,154,73,.22),0 10px 22px rgba(0,31,91,.14)}
+#view-website .ws-btn-navy{background:var(--navy);color:#fff}
+#view-website .ws-btn-navy:hover{background:var(--navy2);box-shadow:0 10px 22px rgba(0,31,91,.18)}
+#view-website .ws-btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+#view-website .ws-btn-line:hover{background:var(--navy);color:#fff}
+#view-website .ws-crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:20px 0 0;font-size:14px;color:var(--mute)}
+#view-website .ws-crumb a{font-weight:600;color:var(--royal)}
+#view-website .ws-crumb a:hover{text-decoration:underline}
+#view-website .ws-crumb span:last-child{color:var(--navy);font-weight:700}
+#view-website .ws-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:34px 0 56px}
+#view-website .ws-hero h1{margin:16px 0 18px}
+#view-website .ws-hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--em),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+#view-website .ws-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#view-website .ws-micro{margin-top:14px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
+#view-website .ws-micro i{width:8px;height:8px;border-radius:50%;background:var(--em);box-shadow:0 0 0 4px rgba(0,154,73,.18)}
+#view-website .ws-trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#view-website .ws-trust span{font-size:13px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;transition:transform .3s var(--ease),border-color .3s}
+#view-website .ws-trust span:hover{transform:translateY(-2px);border-color:var(--em)}
+#view-website .ws-vis{position:relative;min-height:400px}
+#view-website .ws-bf{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow2);overflow:hidden;transform:rotate(-1.2deg);animation:wsk-floatA 7s var(--ease) infinite alternate}
+#view-website .ws-bf .ws-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--sky);border-bottom:1px solid var(--line)}
+#view-website .ws-bf .ws-bar i{width:9px;height:9px;border-radius:50%;background:#B9C6DC}
+#view-website .ws-bf .ws-bar b{margin-left:8px;flex:1;background:#fff;border-radius:999px;padding:3px 12px;font-size:12px;font-weight:600;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#view-website .ws-bf .ws-scr{padding:20px;background:linear-gradient(160deg,#fff,var(--mint) 140%)}
+#view-website .ws-bf .ws-sn{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;color:var(--navy)}
+#view-website .ws-bf .ws-sn span{display:flex;gap:10px;font-weight:600;color:var(--mute)}
+#view-website .ws-bf h4{margin:18px 0 6px;font-size:1.35rem;line-height:1.15;color:var(--navy);font-weight:800}
+#view-website .ws-bf .ws-sp{font-size:12.5px;color:var(--body)}
+#view-website .ws-bf .ws-sb{display:flex;gap:8px;margin-top:12px}
+#view-website .ws-bf .ws-sb u{text-decoration:none;font-size:12px;font-weight:800;padding:7px 13px;border-radius:999px;background:var(--em);color:#fff}
+#view-website .ws-bf .ws-sb u+u{background:#fff;color:var(--navy);border:1px solid var(--line)}
+#view-website .ws-bf .ws-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+#view-website .ws-bf .ws-tiles s{display:block;text-decoration:none;height:62px;border-radius:12px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line)}
+#view-website .ws-bf .ws-tiles s:nth-child(2){background:linear-gradient(140deg,var(--mint),#fff)}
+#view-website .ws-bf .ws-tiles s:nth-child(3){background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-website .ws-ph{position:absolute;right:-6px;bottom:-26px;width:150px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:10px;box-shadow:var(--shadow2);animation:wsk-floatB 6s var(--ease) infinite alternate}
+#view-website .ws-ph .ws-nt{width:44px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 10px}
+#view-website .ws-ph .ws-ln{height:8px;border-radius:9px;background:var(--sky);margin-top:7px}
+#view-website .ws-ph .ws-ln.ws-s{width:64%}
+#view-website .ws-ph .ws-wa{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:6px;background:var(--em);color:#fff;border-radius:12px;padding:8px;font-size:12px;font-weight:800}
+#view-website .ws-chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 13px;box-shadow:var(--shadow);font-size:12.5px;font-weight:800;color:var(--navy)}
+#view-website .ws-chip i{display:grid;place-items:center;width:26px;height:26px;border-radius:9px;background:var(--mint);color:var(--em2);font-style:normal}
+#view-website .ws-chip.ws-c1{left:-14px;top:60px;animation:wsk-floatB 5.5s var(--ease) infinite alternate}
+#view-website .ws-chip.ws-c2{left:26px;bottom:-14px;animation:wsk-floatA 6.5s var(--ease) infinite alternate}
+#view-website .ws-chip.ws-c2 i{background:var(--aqua);color:var(--teal)}
+@keyframes wsk-floatA{from{transform:rotate(-1.2deg) translateY(0)}to{transform:rotate(-.4deg) translateY(-8px)}}
+@keyframes wsk-floatB{from{transform:translateY(0)}to{transform:translateY(-9px)}}
+#view-website .ws-what{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+#view-website .ws-what.ws-one{grid-template-columns:1fr;max-width:780px;margin:0 auto;text-align:center}
+#view-website .ws-panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+#view-website .ws-panel h3{margin-bottom:14px}
+#view-website .ws-cities{display:flex;flex-wrap:wrap;gap:9px}
+#view-website .ws-cities li{list-style:none;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:12px;padding:9px 14px;transition:transform .3s var(--ease),background .3s}
+#view-website .ws-cities li:hover{transform:translateY(-3px);background:var(--mint)}
+#view-website .ws-cities li small{font-weight:600;color:var(--mute);font-size:12.5px}
+#view-website .ws-cities{margin:0;padding:0}
+#view-website .ws-what p+p{margin-top:12px}
+#view-website .ws-qa{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-website .ws-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+#view-website .ws-card:hover{transform:translateY(-6px);box-shadow:var(--shadow2);border-color:#BFD0E6}
+#view-website .ws-card .ws-n{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--mint);color:var(--em2);font-weight:800;margin-bottom:14px;transition:transform .4s var(--ease)}
+#view-website .ws-card:hover .ws-n{transform:rotate(-8deg) scale(1.08)}
+#view-website .ws-qa .ws-card:nth-child(2) .ws-n{background:var(--sky);color:var(--royal)}
+#view-website .ws-qa .ws-card:nth-child(3) .ws-n{background:var(--aqua);color:var(--teal)}
+#view-website .ws-qa .ws-card:nth-child(4) .ws-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-website .ws-card h3{font-size:1rem;margin-bottom:8px}
+#view-website .ws-card p{font-size:14.5px;line-height:1.6}
+#view-website .ws-card a.in{color:var(--royal);font-weight:700;border-bottom:1px solid rgba(33,80,200,.3)}
+#view-website .ws-types{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#view-website .ws-type{display:flex;flex-direction:column}
+#view-website .ws-type .ws-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;margin-bottom:16px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line);color:var(--royal);transition:transform .4s var(--ease)}
+#view-website .ws-type:hover .ws-ic{transform:translateY(-3px) scale(1.06)}
+#view-website .ws-type:nth-child(2) .ws-ic, #view-website .ws-type:nth-child(5) .ws-ic{color:var(--em2);background:linear-gradient(140deg,var(--mint),#fff)}
+#view-website .ws-type:nth-child(3) .ws-ic, #view-website .ws-type:nth-child(6) .ws-ic{color:var(--teal);background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-website .ws-type .ws-ts{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--em2);margin:6px 0 10px;text-transform:uppercase}
+#view-website .ws-type p:not(.ws-ts){font-size:14.5px;line-height:1.65;margin-bottom:18px}
+#view-website .ws-type .ws-more{margin-top:auto;align-self:flex-start;font-weight:800;font-size:14px;color:var(--royal);display:inline-flex;gap:7px;align-items:center;border:2px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff;transition:transform .35s var(--ease),background .25s,color .25s,border-color .25s}
+#view-website .ws-type .ws-more:hover{transform:translateY(-2px);background:var(--royal);color:#fff;border-color:var(--royal)}
+#view-website .ws-type .ws-more svg{transition:transform .35s var(--ease)}
+#view-website .ws-type .ws-more:hover svg{transform:translateX(4px)}
+#view-website .ws-get{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+#view-website .ws-who{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#E6EEFB;border-radius:24px;padding:30px;position:relative;overflow:hidden}
+#view-website .ws-who::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(14,143,168,.45),transparent 70%)}
+#view-website .ws-who h3{color:#fff;margin-bottom:14px;position:relative}
+#view-website .ws-who ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;position:relative}
+#view-website .ws-who li{display:flex;gap:10px;font-weight:600}
+#view-website .ws-who li::before{content:"";flex:none;margin-top:8px;width:8px;height:8px;background:#5FD39A;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-website .ws-ben{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+#view-website .ws-ben .ws-card{grid-column:span 2;text-align:center}
+#view-website .ws-ben .ws-card .ws-n{margin-left:auto;margin-right:auto}
+#view-website .ws-ben .ws-card:nth-child(n+4){grid-column:span 3}
+#view-website .ws-ben .ws-card:nth-child(2) .ws-n{background:var(--sky);color:var(--royal)}
+#view-website .ws-ben .ws-card:nth-child(3) .ws-n{background:var(--aqua);color:var(--teal)}
+#view-website .ws-ben .ws-card:nth-child(4) .ws-n{background:var(--sky);color:var(--royal)}
+#view-website .ws-ben .ws-card:nth-child(5) .ws-n{background:var(--aqua);color:var(--teal)}
+#view-website .ws-ben .ws-card{padding:20px}
+#view-website .ws-ben .ws-card h3{font-size:.98rem}
+#view-website .ws-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+#view-website .ws-steps::before{content:"";position:absolute;left:12%;right:12%;top:34px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--em),var(--teal),var(--royal));transform-origin:left;transform:scaleX(1);opacity:.35}
+html.ws-js #view-website .ws-steps::before{transform:scaleX(0);transition:transform 1.4s var(--ease) .2s}
+html.ws-js #view-website .ws-steps.in::before{transform:scaleX(1)}
+#view-website .ws-step{position:relative;text-align:center;padding:22px 20px 24px}
+#view-website .ws-step .ws-num{position:relative;display:grid;place-items:center;width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:#fff;border:3px solid var(--em);color:var(--navy);font-size:1.5rem;font-weight:800;box-shadow:0 0 0 6px rgba(0,154,73,.12);transition:transform .45s var(--ease)}
+#view-website .ws-step:hover .ws-num{transform:scale(1.08) rotate(-6deg)}
+#view-website .ws-step:nth-child(2) .ws-num{border-color:var(--teal);box-shadow:0 0 0 6px rgba(14,143,168,.12)}
+#view-website .ws-step:nth-child(3) .ws-num{border-color:var(--royal);box-shadow:0 0 0 6px rgba(33,80,200,.12)}
+#view-website .ws-step p{font-size:14.5px;margin-top:8px}
+#view-website .ws-faq{display:grid;gap:12px;max-width:860px;margin:0 auto}
+#view-website .ws-q{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:clip;transition:border-color .3s,box-shadow .35s var(--ease)}
+#view-website .ws-q:hover{border-color:#BFD0E6}
+#view-website .ws-q.open{border-color:var(--em);box-shadow:var(--shadow)}
+#view-website .ws-q button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:0;padding:17px 20px;font-weight:800;color:var(--navy);font-size:1rem}
+#view-website .ws-q .ws-pm{flex:none;position:relative;width:28px;height:28px;border-radius:50%;background:var(--sky);transition:background .3s,transform .45s var(--ease)}
+#view-website .ws-q .ws-pm::before, #view-website .ws-q .ws-pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;border-radius:2px;background:var(--navy);transition:transform .45s var(--ease)}
+#view-website .ws-q .ws-pm::after{transform:rotate(90deg)}
+#view-website .ws-q.open .ws-pm{background:var(--mint);transform:rotate(180deg)}
+#view-website .ws-q.open .ws-pm::after{transform:rotate(0)}
+#view-website .ws-q .ws-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+#view-website .ws-q.open .ws-body{grid-template-rows:1fr}
+#view-website .ws-q .ws-body>div{overflow:hidden;min-height:0}
+#view-website .ws-q .ws-body p{padding:0 20px 18px;opacity:0;transform:translateY(-6px);transition:opacity .35s var(--ease),transform .5s var(--ease)}
+#view-website .ws-q.open .ws-body p{opacity:1;transform:none;transition-delay:.08s}
+#view-website .ws-also{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#view-website .ws-also a.ws-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+#view-website .ws-also .ws-ic2{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--sky);color:var(--royal);margin-bottom:4px;transition:transform .4s var(--ease)}
+#view-website .ws-also a.ws-card:hover .ws-ic2{transform:translateY(-3px) scale(1.06)}
+#view-website .ws-also a.ws-card:nth-child(2) .ws-ic2{background:var(--mint);color:var(--em2)}
+#view-website .ws-also a.ws-card:nth-child(3) .ws-ic2{background:var(--aqua);color:var(--teal)}
+#view-website .ws-also a.ws-card b{color:var(--navy);font-size:1.05rem;font-weight:800;display:block;text-wrap:balance}
+#view-website .ws-also a.ws-card b svg{display:inline-block;margin-left:6px;vertical-align:-3px}
+#view-website .ws-also a.ws-card svg{flex:none;transition:transform .35s var(--ease);color:var(--em2)}
+#view-website .ws-also a.ws-card:hover svg{transform:translateX(5px)}
+#view-website .ws-also a.ws-card span{font-size:14.5px}
+#view-website .ws-final{margin:12px 0 64px;border-radius:28px;padding:44px 32px;background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#0B5E7E);color:#DCE8FA;display:flex;flex-direction:column;gap:22px;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+#view-website .ws-final::after{content:"";position:absolute;left:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(0,154,73,.4),transparent 70%)}
+#view-website .ws-final h2{color:#fff;max-width:620px;position:relative}
+#view-website .ws-final .ws-ctas{margin:0;position:relative;justify-content:center}
+#view-website .ws-final .ws-btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+#view-website .ws-final .ws-btn-line:hover{background:#fff;color:var(--navy)}
+#view-website .ws-final .ws-contact{width:100%;font-size:14px;position:relative}
+#view-website .ws-final .ws-contact a{font-weight:800;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+html.ws-js #view-website .ws-rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
+html.ws-js #view-website .ws-rv.in{opacity:1;transform:none}
+html.ws-js #view-website .ws-card.ws-rv.in{transition:opacity .8s var(--ease),transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+@media (max-width:980px){#view-website .ws-types{grid-template-columns:1fr 1fr}
+#view-website .ws-qa{grid-template-columns:1fr 1fr}
+#view-website .ws-hero, #view-website .ws-what, #view-website .ws-get{grid-template-columns:1fr}
+#view-website .ws-vis{max-width:520px;margin:0 auto;width:100%}
+#view-website .ws-also{grid-template-columns:1fr}
+#view-website .ws-steps{grid-template-columns:1fr}
+#view-website .ws-steps::before{display:none}}
+@media (max-width:980px){#view-website .ws-ben{grid-template-columns:1fr 1fr}
+#view-website .ws-ben .ws-card, #view-website .ws-ben .ws-card:nth-child(n+4){grid-column:auto}
+#view-website .ws-ben .ws-card:last-child{grid-column:1/-1}}
+@media (max-width:620px){#view-website .ws-types{grid-template-columns:1fr}}
+@media (max-width:560px){#view-website .ws-qa, #view-website .ws-ben{grid-template-columns:1fr}
+#view-website .ws-sec{padding:42px 0}
+#view-website .ws-final{padding:28px 22px}
+#view-website .ws-ph{right:0;width:128px}
+#view-website .ws-chip.ws-c1{left:0}
+#view-website .ws-ctas .ws-btn{width:100%}}
+@media (prefers-reduced-motion:reduce){#view-website *, #view-website *::before, #view-website *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+html.ws-js #view-website .ws-rv{opacity:1;transform:none}
+html.ws-js #view-website .ws-steps::before{transform:none}}
+@media print{
+  #view-website .ws-hex,#view-website .ws-glow,#view-website .ws-vis{display:none!important}
+  html.ws-js #view-website .ws-rv{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  #view-website .ws-card,#view-website .ws-q,#view-website .ws-step{break-inside:avoid;box-shadow:none!important}
+  #view-website .ws-q .ws-body{grid-template-rows:1fr!important}
+}
+</style>
+<div class="ws-page"><div class="ws-hex" aria-hidden="true"></div><div class="ws-glow" aria-hidden="true" style="width:440px;height:440px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(0,154,73,.18),transparent 70%)"></div><div class="ws-glow" aria-hidden="true" style="width:380px;height:380px;left:-150px;top:900px;background:radial-gradient(circle,rgba(14,143,168,.14),transparent 70%)"></div>
+<div class="ws-wrap">
+    <nav class="ws-crumb" aria-label="Breadcrumb"><a href="/" data-go="home">Home</a><span aria-hidden="true">/</span><a href="/services" data-go="services">Services</a><span aria-hidden="true">/</span><span>Custom Web Development</span></nav>
 
-    <section class="pt-10 pb-14 grid lg:grid-cols-5 gap-10 items-center">
-      <div class="lg:col-span-3">
-        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Business website in Pali, Rajasthan that builds trust and brings inquiries.</h1>
-        <p class="mt-5 text-lg text-slate2 leading-relaxed">Shop website banwana hai? Business and shop websites that are fast on any phone and clear in seconds, with landing pages built to turn visitors into calls and enquiries.</p>
-        <div class="mt-8 flex flex-wrap gap-4">
-          <button type="button" data-pick="website" class="btn bg-em hover:bg-em2 text-white font-extrabold px-8 py-3.5 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.22)]">Get a quote</button>
-          <button type="button" data-pick="demo" class="btn bg-white text-navy border-2 border-navy hover:bg-navy hover:text-white font-extrabold px-8 py-3.5 rounded-full">Get a free demo website</button><a href="/buildsite" data-go="buildsite" class="btn bg-white text-navy border-2 border-em hover:bg-em hover:text-white font-extrabold px-8 py-3.5 rounded-full">Build my website</a>
+    <section class="ws-hero" aria-labelledby="wsH1">
+      <div>
+        <span class="ws-eyebrow"><i></i>Custom web development · Pali, Rajasthan</span>
+        <h1 id="wsH1">Business website in Pali, Rajasthan that <em>builds trust</em> and brings inquiries.</h1>
+        <p class="ws-lead">Shop website banwana hai? Fast, mobile-friendly business and shop websites that explain your offer in seconds, with landing pages built to turn visitors into calls and WhatsApp enquiries.</p>
+        <div class="ws-ctas">
+          <button type="button"  class="ws-btn ws-btn-em" data-pick="website">Get a quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <button type="button"  class="ws-btn ws-btn-navy" data-pick="demo">Get a free demo website</button>
+          <a href="/buildsite" class="ws-btn ws-btn-line" data-go="buildsite">Build my website</a>
         </div>
-        <p class="mt-4 text-sm text-slate2 font-semibold">Free to ask. We reply within 1 working day.</p>
+        <p class="ws-micro"><i></i>Free to ask. We reply within 1 working day.</p>
+        <div class="ws-trust" aria-label="Highlights"><span>Mobile-first</span><span>Domain in your name</span><span>Call + WhatsApp buttons</span><span>Written price first</span></div>
       </div>
-      <div class="lg:col-span-2 float3" aria-hidden="true">
-        <div class="card deep p-4 max-w-sm mx-auto">
-          <div class="flex gap-1.5 px-1 pb-3"><span class="w-2.5 h-2.5 rounded-full bg-em"></span><span class="w-2.5 h-2.5 rounded-full bg-navy/30"></span><span class="w-2.5 h-2.5 rounded-full bg-navy/15"></span></div>
-          <div class="rounded-2xl p-5 text-white" style="background:linear-gradient(135deg,#003366,#00A86B)"><div class="h-3 w-24 rounded-full bg-white/80"></div><div class="mt-3 h-2.5 w-40 rounded-full bg-white/50"></div><div class="mt-5 h-8 w-28 rounded-full bg-white"></div></div>
-          <div class="mt-4 grid grid-cols-3 gap-3"><div class="h-16 rounded-2xl bg-mint"></div><div class="h-16 rounded-2xl bg-mint"></div><div class="h-16 rounded-2xl bg-mint"></div></div>
-          <div class="mt-4 h-2.5 w-3/4 rounded-full bg-navy/15"></div><div class="mt-2 h-2.5 w-1/2 rounded-full bg-navy/10"></div>
+      <div class="ws-vis" aria-hidden="true" data-notr>
+        <div class="ws-bf">
+          <div class="ws-bar"><i></i><i></i><i></i><b>yourshop.in</b></div>
+          <div class="ws-scr">
+            <div class="ws-sn">YOUR SHOP<span><i style="font-style:normal">Products</i><i style="font-style:normal">About</i><i style="font-style:normal">Contact</i></span></div>
+            <h4>Trusted local store in Pali.</h4>
+            <p class="ws-sp">Visit the shop or ask for a price on WhatsApp.</p>
+            <div class="ws-sb"><u>Call now</u><u>WhatsApp us</u></div>
+            <div class="ws-tiles"><s></s><s></s><s></s></div>
+          </div>
+        </div>
+        <div class="ws-ph"><div class="ws-nt"></div><div class="ws-ln"></div><div class="ws-ln ws-s"></div><div class="ws-ln"></div><div class="ws-wa">Open map</div></div>
+        <div class="ws-chip ws-c1"><i>&#9742;</i>New call enquiry</div>
+        <div class="ws-chip ws-c2"><i>&#10003;</i>Loads fast on mobile</div>
+      </div>
+    </section>
+
+    <section class="ws-sec" aria-labelledby="wsWhatH" style="padding-top:20px">
+      <div class="ws-what ws-one">
+        <div class="ws-rv">
+          <span class="ws-eyebrow"><i></i>What it is</span>
+          <h2 id="wsWhatH" style="margin:12px 0 14px">A website that does the explaining for you.</h2>
+          <p data-hx-what>A custom, mobile-friendly Horex website is your online shopfront. It tells people what you offer, shows proof that you can be trusted, and gives them one easy step to call, WhatsApp, enquire or book.</p>
+          <p>It works for shops, clinics, institutes, hotels and startups alike, because every one of them wins when a visitor trusts them in seconds and reaches out in one tap. We are based in Pali and work with businesses across Rajasthan and India.</p>
         </div>
       </div>
     </section>
 
-    <section class="card deep p-6 sm:p-8" style="background:#E4F6EE"><h2 class="text-2xl sm:text-3xl font-extrabold">What it is</h2><p data-hx-what class="mt-3 text-lg text-slate2 leading-relaxed">A custom business website is a fast, mobile-friendly website made for your shop, clinic, firm or startup, with your own pages, photos and contact buttons. Horex IT Solutions designs, builds and launches it, and also makes landing pages that turn visitors into calls, WhatsApp chats and inquiries.</p><p data-hx-local class="mt-4 text-slate2 leading-relaxed"><strong class="text-navy">For businesses in Rajasthan:</strong> From a cloth or marble trader in Pali to a jewellery shop in Jaipur, a hotel in Udaipur or an institute in Kota or Sikar, we build websites that load fast on phones and show up when customers in your city search for what you sell.</p></section>
-    <section class="mt-14"><h2 class="text-3xl font-extrabold">Quick answers</h2><div data-hx-qa class="mt-6 grid md:grid-cols-2 gap-5"><div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>What does a business website do for me?</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>It gives customers a place to check what you offer, see your photos and prices, and contact you at any time. A good website builds trust, shows up on Google, and has clear call, WhatsApp and enquiry buttons, so more visitors become customers instead of leaving.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>How long does it take to build a business website?</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>A simple business or shop website is usually ready in about one to two weeks after you share your logo, photos and text. Bigger websites with many pages, online ordering or special features take longer. You get the exact timeline in writing before work starts.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>What affects the cost of a website?</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>Cost depends on the number of pages, the amount of custom design, features such as booking, payments or product lists, content writing, and whether we also set up your domain and hosting. We give a clear written price first, and work starts only after you say yes.</p></div><div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>How do I get a website made?</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>Fill the short form on Build my website, send a quote request, or call or WhatsApp +91 9414122762. We reply within 1 working day. You can also ask for a free demo website, to see a sample for your own business before you decide.</p></div></div></section>
-
-    <section class="mt-14">
-      <h2 class="text-3xl font-extrabold">Websites we build for Rajasthan businesses</h2>
-      <p class="mt-3 text-lg text-slate2 leading-relaxed max-w-3xl">Most owners ask for one of three things. Each is built for phones first and for customers who search on Google in their own city.</p>
-      <div class="mt-6 grid md:grid-cols-3 gap-5">
-        <div class="card hov deep p-6"><h3 class="font-extrabold text-lg">Shop and business websites in Pali</h3><p class="mt-2 text-slate2 leading-relaxed">Products, prices, address map, photos and a WhatsApp button, so a customer in Pali or nearby can find you and message you in one tap.</p></div>
-        <div class="card hov deep p-6"><h3 class="font-extrabold text-lg">Clinic appointment websites</h3><p class="mt-2 text-slate2 leading-relaxed">Doctor profiles, timings, location and an appointment request form, with optional WhatsApp or SMS reminders. <a href="/booking" data-go="booking" class="font-bold text-em2 hover:text-em transition">See online booking</a>.</p></div>
-        <div class="card hov deep p-6"><h3 class="font-extrabold text-lg">School and coaching institute websites</h3><p class="mt-2 text-slate2 leading-relaxed">Courses, fees, batch timings, results and an admission enquiry form, built for parents and students in Pali, Kota, Sikar and across Rajasthan.</p></div>
+    <section class="ws-sec" aria-labelledby="wsQaH">
+      <div class="ws-sec-h ws-rv"><span class="ws-eyebrow"><i></i>Quick answers</span><h2 id="wsQaH" style="margin-top:12px">The four things people ask first.</h2></div>
+      <div class="ws-qa" data-hx-qa>
+        <div class="ws-card ws-rv"><div class="ws-n">1</div><h3 data-q>What does a business website do for me?</h3><p data-a>It explains your offer in seconds, builds trust with proof and photos, and turns visitors into calls, WhatsApp messages and enquiries, even when your shop is closed.</p></div>
+        <div class="ws-card ws-rv" style="--i:1"><div class="ws-n">2</div><h3 data-q>How long does it take to build a business website?</h3><p data-a>Simple sites usually take 1 to 2 weeks. You get a written timeline before we start, so you always know the launch date.</p></div>
+        <div class="ws-card ws-rv" style="--i:2"><div class="ws-n">3</div><h3 data-q>What affects the cost of a website?</h3><p data-a>Number of pages, custom design, extras like booking, payments or a catalog, content writing, and domain and hosting. You get a clear written price first.</p></div>
+        <div class="ws-card ws-rv" style="--i:3"><div class="ws-n">4</div><h3 data-q>How do I get a website made?</h3><p data-a>Fill the form on <a class="in" href="/buildsite" data-go="buildsite">Build my website</a>, ask for a quote, or call or WhatsApp <a class="in" href="tel:+919414122762">+91 9414122762</a>. You can also request a free demo website first.</p></div>
       </div>
     </section>
 
-    <section class="mt-14">
-      <h2 class="text-3xl font-extrabold">Who it is for</h2>
-      <p data-hx-lead class="mt-3 text-lg text-slate2 leading-relaxed max-w-3xl">A custom website suits shops, clinics, institutes, restaurants and service providers in Rajasthan who want customers to find them on Google and trust them before calling. If you only need a quick link or catalogue, a simpler page may be enough. We build remotely, so your city does not matter.</p>
-      <div id="webFor" class="mt-6 grid md:grid-cols-3 gap-5"></div>
-    </section>
-
-    <section class="mt-14">
-      <h2 class="text-3xl font-extrabold">What you get</h2>
-      <p data-hx-lead class="mt-3 text-lg text-slate2 leading-relaxed max-w-3xl">You get a mobile-friendly website with your own design, pages, contact and WhatsApp buttons and basic SEO, set up to the scope in your written quote. Domain and hosting stay in your name. Extras such as a blog, booking or online payments are added only if the quote includes them.</p>
-      <div id="webGet" class="mt-6 grid sm:grid-cols-2 gap-5"></div>
-    </section>
-
-    <section class="mt-14">
-      <h2 class="text-3xl font-extrabold">How the process works</h2>
-      <p data-hx-lead class="mt-3 text-lg text-slate2 leading-relaxed max-w-3xl">A simple business website is usually ready in about one to two weeks after you share your logo, photos and text, and larger sites take longer. We work by phone, WhatsApp and email, so you can work with us from anywhere in Rajasthan without travelling. You review the site before it goes live.</p>
-      <div id="webSteps" data-hx-steps class="mt-6 grid md:grid-cols-3 gap-5"></div>
-    </section>
-
-    <section class="mt-14 max-w-3xl mx-auto">
-      <h2 class="text-3xl font-extrabold text-center">Frequently Asked Questions</h2>
-      <div id="webFaq" class="mt-8 space-y-4"></div>
-    </section>
-
-    <section class="mt-14">
-      <h2 class="text-3xl font-extrabold">You may also need</h2>
-      <div class="mt-6 grid md:grid-cols-3 gap-5">
-        <a href="/app" data-go="app" class="card hov deep p-6 text-left font-extrabold text-lg flex items-center justify-between gap-3">Mobile Apps (Android &amp; iOS)<span class="text-em2" aria-hidden="true">→</span></a>
-        <a href="/gbp" data-go="gbp" class="card hov deep p-6 text-left font-extrabold text-lg flex items-center justify-between gap-3">Google Maps &amp; Business Profile Setup<span class="text-em2" aria-hidden="true">→</span></a>
-        <a href="/services" data-go="services" class="card hov deep p-6 text-left font-extrabold text-lg flex items-center justify-between gap-3">View All Services<span class="text-em2" aria-hidden="true">→</span></a>
+    <section class="ws-sec" aria-labelledby="wsTypesH">
+      <div class="ws-sec-h ws-rv"><span class="ws-eyebrow"><i></i>Websites we build</span><h2 id="wsTypesH" style="margin-top:12px">Websites we build for every business and niche.</h2><p>Whether you run a business in Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar or anywhere in India, we tailor the website to how your customers search and enquire.</p></div>
+      <div class="ws-types">
+        <article class="ws-card ws-type ws-rv"><div class="ws-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M9 20v-6h6v6"/></svg></div>
+          <h3>Shops, Showrooms &amp; Traders</h3>
+          <p class="ws-ts">Cloth, marble, jewellery, electronics, retail and wholesale.</p>
+          <p>Customers check your product range, photos and credibility on Google before they visit or place a bulk order. A clean catalog with one-tap call, WhatsApp and map buttons turns local searches into walk-ins and enquiries.</p>
+          <button type="button" class="ws-more" data-pick="website">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ws-card ws-type ws-rv" style="--i:1"><div class="ws-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></div>
+          <h3>Clinics, Doctors &amp; Healthcare Practices</h3>
+          <p class="ws-ts">Doctor profiles, treatments and online appointments.</p>
+          <p>Patients look for doctor profiles, timings, treatments and directions without waiting on hold. Online appointment requests reduce missed reception calls and keep your day organised.</p>
+          <a class="ws-more" href="/booking" data-go="booking">See online booking <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
+        <article class="ws-card ws-type ws-rv" style="--i:2"><div class="ws-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+          <h3>Schools, Colleges &amp; Coaching Institutes</h3>
+          <p class="ws-ts">Courses, batches, fees, results and admissions.</p>
+          <p>Parents and students compare courses, batch timings, fees and past results online before they visit. Verified details plus an admission enquiry form save staff time and bring higher-intent admissions.</p>
+          <button type="button" class="ws-more" data-pick="website">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ws-card ws-type ws-rv"><div class="ws-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6M8 11h.01M12 11h.01M16 11h.01"/></svg></div>
+          <h3>Hotels, Resorts &amp; Hospitality</h3>
+          <p class="ws-ts">Rooms, amenities, events and direct enquiries.</p>
+          <p>Travellers check room photos, amenities, location highlights and direct contact options before booking. Your own website helps you capture direct room and event enquiries without losing margin to third-party portals.</p>
+          <button type="button" class="ws-more" data-pick="website">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ws-card ws-type ws-rv" style="--i:1"><div class="ws-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v18M18 3v18M3 8h4M17 8h4M3 16h4M17 16h4M9 12h6"/></svg></div>
+          <h3>Salons, Gyms &amp; Local Service Providers</h3>
+          <p class="ws-ts">Service lists, packages, proof and quick booking.</p>
+          <p>Service buyers decide fast, based on transparent service lists, packages, before-after proof and easy booking links. That turns nearby Google Maps searches into confirmed bookings.</p>
+          <a class="ws-more" href="/booking" data-go="booking">See online booking <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
+        <article class="ws-card ws-type ws-rv" style="--i:2"><div class="ws-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9l5 4 4-8 3 6 4-3v11zM3 21h18"/></svg></div>
+          <h3>Startups, Agencies &amp; B2B Firms</h3>
+          <p class="ws-ts">Clear offer, speed, proof and lead capture.</p>
+          <p>Corporate buyers and early customers judge reliability by how clearly your website explains what you solve. Fast loading, proof and direct lead capture help you close deals faster.</p>
+          <button type="button" class="ws-more" data-pick="demo">Get a free demo website <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
       </div>
+    </section>
+
+    <section class="ws-sec" aria-labelledby="wsGetH">
+      <div class="ws-sec-h ws-rv"><span class="ws-eyebrow"><i></i>What you get</span><h2 id="wsGetH" style="margin-top:12px">What you get</h2><p>Everything included to launch cleanly and start getting enquiries.</p></div>
+      <div class="ws-ben">
+        <div class="ws-card ws-rv"><div class="ws-n">1</div><h3>Lightning-fast on mobile</h3><p>Built for phones first, so pages open fast and read easily.</p></div>
+        <div class="ws-card ws-rv" style="--i:1"><div class="ws-n">2</div><h3>Service, story, proof and landing pages</h3><p>Clear pages for what you offer, who you are, why people trust you and each campaign.</p></div>
+        <div class="ws-card ws-rv" style="--i:2"><div class="ws-n">3</div><h3>Call, WhatsApp, enquire, book buttons</h3><p>One obvious next step on every screen, matched to your business.</p></div>
+        <div class="ws-card ws-rv" style="--i:3"><div class="ws-n">4</div><h3>Basic SEO foundation</h3><p>Clean structure, proper titles and fast loading, so Google can understand your site.</p></div>
+        <div class="ws-card ws-rv" style="--i:4"><div class="ws-n">5</div><h3>Domain and hosting in your name</h3><p>Registered under your own name, so the website is always yours.</p></div>
+      </div>
+    </section>
+
+    <section class="ws-sec" aria-labelledby="wsProcH">
+      <div class="ws-sec-h ws-rv"><span class="ws-eyebrow"><i></i>How it works</span><h2 id="wsProcH" style="margin-top:12px">Three simple steps from idea to live website.</h2></div>
+      <div class="ws-steps" id="wsSteps" data-hx-steps>
+        <div class="ws-step ws-rv"><div class="ws-num">1</div><h3 data-step>Share your details and goal</h3><p>Tell us about your business and the one thing you want the website to grow: calls, WhatsApp enquiries or bookings.</p></div>
+        <div class="ws-step ws-rv" style="--i:1"><div class="ws-num">2</div><h3 data-step>Pick a design or go custom</h3><p>Choose from a curated free design layout, or ask for a fully custom build.</p></div>
+        <div class="ws-step ws-rv" style="--i:2"><div class="ws-num">3</div><h3 data-step>We build, you review, we launch</h3><p>We build the site, you review it and ask for changes, and then we take it live. The whole workflow runs remotely, across Rajasthan and India.</p></div>
+      </div>
+    </section>
+
+    <section class="ws-sec" aria-labelledby="wsFaqH">
+      <div class="ws-sec-h ws-rv"><span class="ws-eyebrow"><i></i>FAQ</span><h2 id="wsFaqH" style="margin-top:12px">Frequently asked questions.</h2></div>
+      <div class="ws-faq" id="wsFaq" data-ws-faq></div>
+    </section>
+
+    <section class="ws-sec" aria-labelledby="wsAlsoH" style="padding-bottom:20px">
+      <div class="ws-sec-h ws-rv"><span class="ws-eyebrow"><i></i>You may also need</span><h2 id="wsAlsoH" style="margin-top:12px">Pair your website with these.</h2></div>
+      <div class="ws-also">
+        <a class="ws-card ws-rv" href="/app" data-go="app"><div class="ws-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><b>Mobile Apps <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Android and iPhone apps for customers who come back often.</span></a>
+        <a class="ws-card ws-rv" style="--i:1" href="/gbp" data-go="gbp"><div class="ws-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><b>Google Maps &amp; Business Profile Setup <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Get found on Google Maps by people searching near you.</span></a>
+        <a class="ws-card ws-rv" style="--i:2" href="/services" data-go="services"><div class="ws-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div><b>View All Services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>See everything Horex builds for growing businesses.</span></a>
+      </div>
+    </section>
+
+    <section class="ws-final ws-rv" aria-labelledby="wsFinH">
+      <h2 id="wsFinH">Ready for a website that brings you enquiries?</h2>
+      <div class="ws-ctas"><button type="button"  class="ws-btn ws-btn-em" data-pick="website">Get a quote</button><button type="button"  class="ws-btn ws-btn-line" data-pick="demo">Get a free demo website</button></div>
+      <p class="ws-contact">Or call / WhatsApp <a href="tel:+919414122762">+91 9414122762</a>. Free to ask. We reply within 1 working day.</p>
     </section>
   </div>
-</main>
+</div>
 </div>
 <div id="view-app"><main class="relative overflow-hidden"><div class="glow -top-24 -right-24 w-[28rem] h-[28rem]" style="background:radial-gradient(circle,rgba(0,168,107,.35),transparent 70%)"></div><div class="glow top-[46rem] -left-28 w-96 h-96" style="background:radial-gradient(circle,rgba(0,51,102,.2),transparent 70%)"></div>
   <div class="relative max-w-6xl mx-auto px-5 pb-16">
