@@ -2892,7 +2892,410 @@ html.se-js #view-seo .se-steps::before{transform:none}}
   </div>
 </div>
 </div>
-<div id="view-meta" class="hidden"></div>
+<div id="view-meta" class="hidden"><style>
+#view-meta{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
+#view-meta *,#view-meta *::before,#view-meta *::after{box-sizing:border-box}
+#view-meta [hidden]{display:none!important}
+#view-meta a{color:inherit;text-decoration:none}
+#view-meta button{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit}
+#view-meta h1,#view-meta h2,#view-meta h3{font-family:var(--font)}
+#view-meta p{margin:0}
+#view-meta svg{vertical-align:middle}
+#view-meta .mt-btn{border:2px solid transparent}
+#view-meta .mt-btn-line{border-color:var(--navy)}
+#view-meta .mt-btn-em{border-color:transparent}
+#view-meta .mt-final .mt-btn-line{border-color:rgba(255,255,255,.7)}
+#view-meta{
+  --navy:#001F5B; --navy2:#0A3A86; --royal:#2150C8; --em:#009A49; --em2:#007D3B; --teal:#0E8FA8;
+  --bg:#F7F9FC; --cream:#FBF9F3; --bg2:#F4F7F5; --card:#FFFFFF; --line:#DCE4EE; --mint:#E4F5EC; --sky:#EAF0FA; --aqua:#E3F4F7;
+  --ink:#001F5B; --body:#44546A; --mute:#667790;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(0,31,91,.05),0 10px 28px rgba(0,31,91,.07);
+  --shadow2:0 2px 4px rgba(0,31,91,.06),0 18px 40px rgba(0,31,91,.13);
+  color-scheme:light}
+#view-meta *{box-sizing:border-box}
+#view-meta p{margin:0}
+#view-meta :focus-visible{outline:3px solid var(--em);outline-offset:3px;border-radius:10px}
+#view-meta .mt-page{position:relative;overflow:clip;background:linear-gradient(180deg,var(--bg) 0,var(--cream) 26%,var(--bg2) 52%,var(--bg) 78%,var(--cream) 100%)}
+#view-meta .mt-hex{position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17z M28 64v33M2 79l26-15 26 15' fill='none' stroke='%23001F5B' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%);mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%)}
+#view-meta .mt-glow{position:absolute;border-radius:50%;pointer-events:none}
+#view-meta .mt-wrap{position:relative;max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#view-meta .mt-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view-meta .mt-toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;z-index:60;transition:transform .4s var(--ease),opacity .3s;max-width:calc(100vw - 32px)}
+#view-meta .mt-toast.on{opacity:1;transform:translate(-50%,0)}
+#view-meta h1, #view-meta h2, #view-meta h3{color:var(--ink);margin:0;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+#view-meta h1{font-size:clamp(2rem,4.6vw,3.35rem);font-weight:800}
+#view-meta h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:800}
+#view-meta h3{font-size:1.1rem;font-weight:800;line-height:1.28}
+#view-meta .mt-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--em2)}
+#view-meta .mt-eyebrow i{width:10px;height:11px;background:var(--em);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-meta .mt-lead{font-size:1.1rem;line-height:1.7}
+#view-meta .mt-sec{padding:56px 0}
+#view-meta .mt-sec-h{max-width:720px;margin:0 auto 30px;text-align:center}
+#view-meta .mt-sec-h p{margin-top:12px}
+#view-meta .mt-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:999px;font-weight:800;padding:13px 26px;background:none;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+#view-meta .mt-btn:hover{transform:translateY(-2px)}
+#view-meta .mt-btn:active{transform:translateY(0) scale(.97)}
+#view-meta .mt-btn svg{transition:transform .35s var(--ease)}
+#view-meta .mt-btn:hover svg{transform:translateX(3px)}
+#view-meta .mt-btn-em{background:var(--em);color:#fff;box-shadow:0 0 0 5px rgba(0,154,73,.2)}
+#view-meta .mt-btn-em:hover{background:var(--em2);box-shadow:0 0 0 7px rgba(0,154,73,.22),0 10px 22px rgba(0,31,91,.14)}
+#view-meta .mt-btn-navy{background:var(--navy);color:#fff}
+#view-meta .mt-btn-navy:hover{background:var(--navy2);box-shadow:0 10px 22px rgba(0,31,91,.18)}
+#view-meta .mt-btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+#view-meta .mt-btn-line:hover{background:var(--navy);color:#fff}
+#view-meta .mt-crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:20px 0 0;font-size:14px;color:var(--mute)}
+#view-meta .mt-crumb a{font-weight:600;color:var(--royal)}
+#view-meta .mt-crumb a:hover{text-decoration:underline}
+#view-meta .mt-crumb span:last-child{color:var(--navy);font-weight:700}
+#view-meta .mt-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:34px 0 56px}
+#view-meta .mt-hero h1{margin:16px 0 18px}
+#view-meta .mt-hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--em),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+#view-meta .mt-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#view-meta .mt-micro{margin-top:14px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
+#view-meta .mt-micro i{width:8px;height:8px;border-radius:50%;background:var(--em);box-shadow:0 0 0 4px rgba(0,154,73,.18)}
+#view-meta .mt-trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#view-meta .mt-trust span{font-size:13px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;transition:transform .3s var(--ease),border-color .3s}
+#view-meta .mt-trust span:hover{transform:translateY(-2px);border-color:var(--em)}
+#view-meta .mt-vis{position:relative;min-height:440px;display:grid;place-items:center}
+#view-meta .mt-dsk{position:relative;width:min(430px,92%);margin-right:60px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow2);overflow:hidden;animation:mtk-floatA 7s var(--ease) infinite alternate}
+#view-meta .mt-dsk .mt-bar{display:flex;gap:6px;padding:10px 14px;background:var(--sky);border-bottom:1px solid var(--line)}
+#view-meta .mt-dsk .mt-bar i{width:9px;height:9px;border-radius:50%;background:#B9C6DC}
+#view-meta .mt-dsk .mt-pg{padding:18px 18px 20px;background:linear-gradient(160deg,#fff,var(--mint) 160%)}
+#view-meta .mt-dsk .mt-nv{display:flex;justify-content:space-between;align-items:center}
+#view-meta .mt-dsk .mt-nv b{width:54px;height:9px;border-radius:9px;background:var(--navy)}
+#view-meta .mt-dsk .mt-nv span{display:flex;gap:8px}
+#view-meta .mt-dsk .mt-nv span i{width:26px;height:6px;border-radius:6px;background:#C5D2E6}
+#view-meta .mt-dsk .mt-tag{display:inline-block;margin-top:16px;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--em2);background:var(--mint);border-radius:6px;padding:2px 7px}
+#view-meta .mt-dsk h4{margin:8px 0 6px;font-size:1.25rem;line-height:1.15;color:var(--navy);font-weight:800}
+#view-meta .mt-dsk .mt-ln{height:7px;border-radius:7px;background:#D6E0EE;margin-top:7px}
+#view-meta .mt-dsk .mt-ln.mt-s{width:62%}
+#view-meta .mt-dsk .mt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+#view-meta .mt-dsk .mt-grid s{display:block;height:54px;border-radius:12px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line)}
+#view-meta .mt-dsk .mt-grid s:nth-child(2){background:linear-gradient(140deg,var(--mint),#fff)}
+#view-meta .mt-dsk .mt-grid s:nth-child(3){background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-meta .mt-phn{position:absolute;right:0;bottom:6px;width:150px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:9px;box-shadow:var(--shadow2);animation:mtk-floatB 6s var(--ease) infinite alternate}
+#view-meta .mt-phn .mt-nt{width:40px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 9px}
+#view-meta .mt-phn .mt-sc{border-radius:18px;background:linear-gradient(170deg,#fff,var(--sky) 160%);padding:12px 10px}
+#view-meta .mt-phn h5{margin:0;font-size:.82rem;color:var(--navy);font-weight:800;line-height:1.2}
+#view-meta .mt-phn .mt-ln{height:6px;border-radius:6px;background:#D6E0EE;margin-top:6px}
+#view-meta .mt-phn .mt-ln.mt-s{width:60%}
+#view-meta .mt-phn .mt-ac{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+#view-meta .mt-phn .mt-ac span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9px;font-weight:800;color:var(--navy)}
+#view-meta .mt-phn .mt-ac span b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sky);color:var(--royal)}
+#view-meta .mt-phn .mt-ac span:nth-child(1) b{background:var(--em);color:#fff}
+#view-meta .mt-phn .mt-ac span:nth-child(2) b{background:var(--mint);color:var(--em2)}
+#view-meta .mt-chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 13px;box-shadow:var(--shadow);font-size:12.5px;font-weight:800;color:var(--navy)}
+#view-meta .mt-chip i{display:grid;place-items:center;width:26px;height:26px;border-radius:9px;background:var(--mint);color:var(--em2);font-style:normal}
+#view-meta .mt-chip.mt-c1{left:0;top:0;animation:mtk-floatB 5.5s var(--ease) infinite alternate}
+#view-meta .mt-chip.mt-c2{right:8%;top:6px;animation:mtk-floatA 6.5s var(--ease) infinite alternate}
+#view-meta .mt-chip.mt-c2 i{background:var(--aqua);color:var(--teal)}
+@keyframes mtk-floatA{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+@keyframes mtk-floatB{from{transform:translateY(0)}to{transform:translateY(-9px)}}
+#view-meta .mt-what{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+#view-meta .mt-what.mt-one{grid-template-columns:1fr;max-width:780px;margin:0 auto;text-align:center}
+#view-meta .mt-panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+#view-meta .mt-panel h3{margin-bottom:14px}
+#view-meta .mt-cities{display:flex;flex-wrap:wrap;gap:9px}
+#view-meta .mt-cities li{list-style:none;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:12px;padding:9px 14px;transition:transform .3s var(--ease),background .3s}
+#view-meta .mt-cities li:hover{transform:translateY(-3px);background:var(--mint)}
+#view-meta .mt-cities li small{font-weight:600;color:var(--mute);font-size:12.5px}
+#view-meta .mt-cities{margin:0;padding:0}
+#view-meta .mt-what p+p{margin-top:12px}
+#view-meta .mt-qa{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-meta .mt-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+#view-meta .mt-card:hover{transform:translateY(-6px);box-shadow:var(--shadow2);border-color:#BFD0E6}
+#view-meta .mt-card .mt-n{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--mint);color:var(--em2);font-weight:800;margin-bottom:14px;transition:transform .4s var(--ease)}
+#view-meta .mt-card:hover .mt-n{transform:rotate(-8deg) scale(1.08)}
+#view-meta .mt-qa .mt-card:nth-child(2) .mt-n{background:var(--sky);color:var(--royal)}
+#view-meta .mt-qa .mt-card:nth-child(3) .mt-n{background:var(--aqua);color:var(--teal)}
+#view-meta .mt-qa .mt-card:nth-child(4) .mt-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-meta .mt-card h3{font-size:1rem;margin-bottom:8px}
+#view-meta .mt-card p{font-size:14.5px;line-height:1.6}
+#view-meta .mt-card a.in{color:var(--royal);font-weight:700;border-bottom:1px solid rgba(33,80,200,.3)}
+#view-meta .mt-types{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#view-meta .mt-type{display:flex;flex-direction:column}
+#view-meta .mt-type .mt-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;margin-bottom:16px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line);color:var(--royal);transition:transform .4s var(--ease)}
+#view-meta .mt-type:hover .mt-ic{transform:translateY(-3px) scale(1.06)}
+#view-meta .mt-type:nth-child(2) .mt-ic, #view-meta .mt-type:nth-child(5) .mt-ic{color:var(--em2);background:linear-gradient(140deg,var(--mint),#fff)}
+#view-meta .mt-type:nth-child(3) .mt-ic, #view-meta .mt-type:nth-child(6) .mt-ic{color:var(--teal);background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-meta .mt-type .mt-ts{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--em2);margin:6px 0 10px;text-transform:uppercase}
+#view-meta .mt-type p:not(.mt-ts){font-size:14.5px;line-height:1.65;margin-bottom:18px}
+#view-meta .mt-type .mt-more{margin-top:auto;align-self:flex-start;font-weight:800;font-size:14px;color:var(--royal);display:inline-flex;gap:7px;align-items:center;border:2px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff;transition:transform .35s var(--ease),background .25s,color .25s,border-color .25s}
+#view-meta .mt-type .mt-more:hover{transform:translateY(-2px);background:var(--royal);color:#fff;border-color:var(--royal)}
+#view-meta .mt-type .mt-more svg{transition:transform .35s var(--ease)}
+#view-meta .mt-type .mt-more:hover svg{transform:translateX(4px)}
+#view-meta .mt-get{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+#view-meta .mt-who{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#E6EEFB;border-radius:24px;padding:30px;position:relative;overflow:hidden}
+#view-meta .mt-who::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(14,143,168,.45),transparent 70%)}
+#view-meta .mt-who h3{color:#fff;margin-bottom:14px;position:relative}
+#view-meta .mt-who ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;position:relative}
+#view-meta .mt-who li{display:flex;gap:10px;font-weight:600}
+#view-meta .mt-who li::before{content:"";flex:none;margin-top:8px;width:8px;height:8px;background:#5FD39A;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-meta .mt-ben{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-meta .mt-ben .mt-card{text-align:center}
+#view-meta .mt-ben .mt-card .mt-n{margin-left:auto;margin-right:auto}
+#view-meta .mt-ben .mt-card:nth-child(2) .mt-n{background:var(--sky);color:var(--royal)}
+#view-meta .mt-ben .mt-card:nth-child(3) .mt-n{background:var(--aqua);color:var(--teal)}
+#view-meta .mt-ben .mt-card:nth-child(4) .mt-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-meta .mt-ben .mt-note{grid-column:1/-1;text-align:center;font-size:13.5px;color:var(--mute);max-width:720px;margin:6px auto 0}
+#view-meta .mt-ben .mt-card{padding:20px}
+#view-meta .mt-ben .mt-card h3{font-size:.98rem}
+#view-meta .mt-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+#view-meta .mt-steps::before{content:"";position:absolute;left:12%;right:12%;top:34px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--em),var(--teal),var(--royal));transform-origin:left;transform:scaleX(1);opacity:.35}
+html.mt-js #view-meta .mt-steps::before{transform:scaleX(0);transition:transform 1.4s var(--ease) .2s}
+html.mt-js #view-meta .mt-steps.in::before{transform:scaleX(1)}
+#view-meta .mt-step{position:relative;text-align:center;padding:22px 20px 24px}
+#view-meta .mt-step .mt-num{position:relative;display:grid;place-items:center;width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:#fff;border:3px solid var(--em);color:var(--navy);font-size:1.5rem;font-weight:800;box-shadow:0 0 0 6px rgba(0,154,73,.12);transition:transform .45s var(--ease)}
+#view-meta .mt-step:hover .mt-num{transform:scale(1.08) rotate(-6deg)}
+#view-meta .mt-step:nth-child(2) .mt-num{border-color:var(--teal);box-shadow:0 0 0 6px rgba(14,143,168,.12)}
+#view-meta .mt-step:nth-child(3) .mt-num{border-color:var(--royal);box-shadow:0 0 0 6px rgba(33,80,200,.12)}
+#view-meta .mt-step p{font-size:14.5px;margin-top:8px}
+#view-meta .mt-faq{display:grid;gap:12px;max-width:860px;margin:0 auto}
+#view-meta .mt-q{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:clip;transition:border-color .3s,box-shadow .35s var(--ease)}
+#view-meta .mt-q:hover{border-color:#BFD0E6}
+#view-meta .mt-q.open{border-color:var(--em);box-shadow:var(--shadow)}
+#view-meta .mt-q button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:0;padding:17px 20px;font-weight:800;color:var(--navy);font-size:1rem}
+#view-meta .mt-q .mt-pm{flex:none;position:relative;width:28px;height:28px;border-radius:50%;background:var(--sky);transition:background .3s,transform .45s var(--ease)}
+#view-meta .mt-q .mt-pm::before, #view-meta .mt-q .mt-pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;border-radius:2px;background:var(--navy);transition:transform .45s var(--ease)}
+#view-meta .mt-q .mt-pm::after{transform:rotate(90deg)}
+#view-meta .mt-q.open .mt-pm{background:var(--mint);transform:rotate(180deg)}
+#view-meta .mt-q.open .mt-pm::after{transform:rotate(0)}
+#view-meta .mt-q .mt-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+#view-meta .mt-q.open .mt-body{grid-template-rows:1fr}
+#view-meta .mt-q .mt-body>div{overflow:hidden;min-height:0}
+#view-meta .mt-q .mt-body p{padding:0 20px 18px;opacity:0;transform:translateY(-6px);transition:opacity .35s var(--ease),transform .5s var(--ease)}
+#view-meta .mt-q.open .mt-body p{opacity:1;transform:none;transition-delay:.08s}
+#view-meta .mt-also{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#view-meta .mt-also a.mt-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+#view-meta .mt-also .mt-ic2{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--sky);color:var(--royal);margin-bottom:4px;transition:transform .4s var(--ease)}
+#view-meta .mt-also a.mt-card:hover .mt-ic2{transform:translateY(-3px) scale(1.06)}
+#view-meta .mt-also a.mt-card:nth-child(2) .mt-ic2{background:var(--mint);color:var(--em2)}
+#view-meta .mt-also a.mt-card:nth-child(3) .mt-ic2{background:var(--aqua);color:var(--teal)}
+#view-meta .mt-also a.mt-card b{color:var(--navy);font-size:1.05rem;font-weight:800;display:block;text-wrap:balance}
+#view-meta .mt-also a.mt-card b svg{display:inline-block;margin-left:6px;vertical-align:-3px}
+#view-meta .mt-also a.mt-card svg{flex:none;transition:transform .35s var(--ease);color:var(--em2)}
+#view-meta .mt-also a.mt-card:hover svg{transform:translateX(5px)}
+#view-meta .mt-also a.mt-card span{font-size:14.5px}
+#view-meta .mt-final{margin:12px 0 64px;border-radius:28px;padding:44px 32px;background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#0B5E7E);color:#DCE8FA;display:flex;flex-direction:column;gap:22px;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+#view-meta .mt-final::after{content:"";position:absolute;left:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(0,154,73,.4),transparent 70%)}
+#view-meta .mt-final h2{color:#fff;max-width:620px;position:relative}
+#view-meta .mt-final .mt-ctas{margin:0;position:relative;justify-content:center}
+#view-meta .mt-final .mt-btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+#view-meta .mt-final .mt-btn-line:hover{background:#fff;color:var(--navy)}
+#view-meta .mt-final .mt-contact{width:100%;font-size:14px;position:relative}
+#view-meta .mt-final .mt-contact a{font-weight:800;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+#view-meta .mt-vis{min-height:540px}
+#view-meta .mt-vis .mt-dash{margin:40px 0}
+#view-meta .mt-vis .mt-chip.mt-c1{top:0;left:0}
+#view-meta .mt-vis .mt-chip.mt-c2{top:auto;bottom:0;right:6%}
+#view-meta .mt-dash{position:relative;width:min(440px,100%);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow2);overflow:hidden;animation:mtk-floatA 7s var(--ease) infinite alternate}
+#view-meta .mt-dash .mt-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--sky);border-bottom:1px solid var(--line)}
+#view-meta .mt-dash .mt-bar i{width:9px;height:9px;border-radius:50%;background:#B9C6DC}
+#view-meta .mt-dash .mt-bar span{margin-left:8px;font-size:11px;font-weight:800;color:var(--navy);letter-spacing:.04em}
+#view-meta .mt-dash .mt-in2{padding:16px 18px 18px;background:linear-gradient(160deg,#fff,var(--mint) 170%)}
+#view-meta .mt-dash .mt-top2{display:flex;align-items:center;gap:16px}
+#view-meta .mt-ring{position:relative;width:86px;height:86px;flex:none}
+#view-meta .mt-ring svg{width:86px;height:86px;transform:rotate(-90deg)}
+#view-meta .mt-ring circle{fill:none;stroke-width:9;stroke-linecap:round}
+#view-meta .mt-ring .mt-tr{stroke:#DCE7F3}
+#view-meta .mt-ring .mt-pr{stroke:var(--em);stroke-dasharray:213.6;stroke-dashoffset:38.4}
+#view-meta .mt-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:1.55rem;font-weight:800;color:var(--navy);line-height:1}
+#view-meta .mt-ring b small{display:block;font-size:9px;font-weight:700;color:var(--mute);text-align:center;margin-top:-18px}
+#view-meta .mt-dash .mt-ttl{font-size:13px;font-weight:800;color:var(--navy)}
+#view-meta .mt-dash .mt-sub{font-size:11.5px;color:var(--mute);margin-top:2px}
+#view-meta .mt-dash .mt-up{display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-size:11px;font-weight:800;color:var(--em2);background:var(--mint);border-radius:999px;padding:3px 9px}
+#view-meta .mt-dash .mt-rows{display:grid;gap:9px;margin-top:16px}
+#view-meta .mt-dash .mt-row{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:12px;font-weight:700;color:var(--navy)}
+#view-meta .mt-dash .mt-row em{font-style:normal;margin-left:auto;font-size:11px;font-weight:800;color:var(--em2);display:flex;align-items:center;gap:5px}
+#view-meta .mt-dash .mt-row .mt-ok{display:grid;place-items:center;width:20px;height:20px;border-radius:7px;background:var(--mint);color:var(--em2);font-size:11px;flex:none}
+#view-meta .mt-dash .mt-meter{margin-left:auto;width:92px;height:7px;border-radius:7px;background:#DCE7F3;overflow:hidden}
+#view-meta .mt-dash .mt-meter i{display:block;height:100%;width:86%;border-radius:7px;background:linear-gradient(90deg,var(--teal),var(--em))}
+#view-meta .mt-dash .mt-row .mt-n2{font-size:11px;font-weight:800;color:var(--em2);margin-left:8px;min-width:22px;text-align:right}
+#view-meta .mt-dash .mt-spark{margin-top:14px;border-radius:12px;background:var(--sky);padding:10px 12px 6px}
+#view-meta .mt-dash .mt-spark p{margin:0;font-size:10.5px;font-weight:800;color:var(--navy);letter-spacing:.04em;display:flex;justify-content:space-between}
+#view-meta .mt-dash .mt-spark svg{display:block;width:100%;height:46px;margin-top:4px}
+#view-meta .mt-ben.mt-b5{grid-template-columns:repeat(6,1fr);gap:16px}
+#view-meta .mt-ben.mt-b5>.mt-card{grid-column:span 2}
+#view-meta .mt-ben.mt-b5>.mt-card:nth-child(4){grid-column:2/span 2}
+#view-meta .mt-ben.mt-b5>.mt-card:nth-child(5){grid-column:4/span 2}
+@media (max-width:980px){#view-meta .mt-ben.mt-b5{grid-template-columns:1fr 1fr}
+#view-meta .mt-ben.mt-b5>.mt-card, #view-meta .mt-ben.mt-b5>.mt-card:nth-child(4), #view-meta .mt-ben.mt-b5>.mt-card:nth-child(5){grid-column:auto}
+#view-meta .mt-ben.mt-b5>.mt-card:nth-child(5){grid-column:1/-1}}
+@media (max-width:560px){#view-meta .mt-ben.mt-b5{grid-template-columns:1fr}
+#view-meta .mt-ben.mt-b5>.mt-card:nth-child(5){grid-column:auto}
+#view-meta .mt-dash .mt-in2{padding:14px}
+#view-meta .mt-dash .mt-meter{width:70px}}
+#view-meta .mt-vis .mt-adc{position:relative;width:min(380px,100%);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow2);overflow:hidden;animation:mtk-floatA 7s var(--ease) infinite alternate}
+#view-meta .mt-adc .mt-hd{display:flex;align-items:center;gap:10px;padding:12px 14px}
+#view-meta .mt-adc .mt-av{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:14px}
+#view-meta .mt-adc .mt-nm{font-size:13px;font-weight:800;color:var(--navy);line-height:1.2}
+#view-meta .mt-adc .mt-sp{font-size:11px;color:var(--mute)}
+#view-meta .mt-adc .mt-cr{position:relative;height:178px;margin:0 14px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,var(--navy) 0%,var(--royal) 55%,var(--teal) 130%);padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
+#view-meta .mt-adc .mt-cr::before{content:"";position:absolute;right:-38px;top:-38px;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.13)}
+#view-meta .mt-adc .mt-cr::after{content:"";position:absolute;right:30px;top:46px;width:64px;height:64px;border-radius:18px;background:rgba(0,154,73,.85);transform:rotate(14deg)}
+#view-meta .mt-adc .mt-cr small{position:relative;z-index:1;font-size:10px;font-weight:800;letter-spacing:.12em;color:#BFE9D3}
+#view-meta .mt-adc .mt-cr b{position:relative;z-index:1;display:block;margin-top:4px;font-size:1.22rem;line-height:1.15;color:#fff;font-weight:800;max-width:230px}
+#view-meta .mt-adc .mt-cta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--sky)}
+#view-meta .mt-adc .mt-cta span{font-size:12px;font-weight:700;color:var(--navy)}
+#view-meta .mt-adc .mt-cta i{font-style:normal;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:#fff;background:var(--em);border-radius:999px;padding:6px 13px}
+#view-meta .mt-adc .mt-met{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 14px 14px}
+#view-meta .mt-adc .mt-met div{border:1px solid var(--line);border-radius:12px;padding:8px 6px;text-align:center;background:linear-gradient(160deg,#fff,var(--mint) 220%)}
+#view-meta .mt-adc .mt-met b{display:block;font-size:1.05rem;color:var(--navy);font-weight:800;line-height:1.1}
+#view-meta .mt-adc .mt-met span{display:block;margin-top:3px;font-size:10px;font-weight:700;color:var(--mute);letter-spacing:.03em}
+#view-meta .mt-adc .mt-met em{font-style:normal;color:var(--em2);font-size:10px;font-weight:800}
+#view-meta .mt-qa.mt-q3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:980px){#view-meta .mt-qa.mt-q3{grid-template-columns:1fr}}
+html.mt-js #view-meta .mt-rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
+html.mt-js #view-meta .mt-rv.in{opacity:1;transform:none}
+html.mt-js #view-meta .mt-card.mt-rv.in{transition:opacity .8s var(--ease),transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+@media (max-width:980px){#view-meta .mt-types{grid-template-columns:1fr 1fr}
+#view-meta .mt-qa{grid-template-columns:1fr 1fr}
+#view-meta .mt-hero, #view-meta .mt-what, #view-meta .mt-get{grid-template-columns:1fr}
+#view-meta .mt-vis{max-width:520px;margin:0 auto;width:100%}
+#view-meta .mt-also{grid-template-columns:1fr}
+#view-meta .mt-steps{grid-template-columns:1fr}
+#view-meta .mt-steps::before{display:none}}
+@media (max-width:980px){#view-meta .mt-ben{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){#view-meta .mt-types{grid-template-columns:1fr}}
+@media (max-width:560px){#view-meta .mt-qa, #view-meta .mt-ben{grid-template-columns:1fr}
+#view-meta .mt-chip.mt-c2{display:none}
+#view-meta .mt-dsk{margin-right:34px}
+#view-meta .mt-phn{width:128px}
+#view-meta .mt-sec{padding:42px 0}
+#view-meta .mt-final{padding:28px 22px}
+#view-meta .mt-chip.mt-c1{left:0}
+#view-meta .mt-ctas .mt-btn{width:100%}}
+@media (prefers-reduced-motion:reduce){#view-meta *, #view-meta *::before, #view-meta *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+html.mt-js #view-meta .mt-rv{opacity:1;transform:none}
+html.mt-js #view-meta .mt-steps::before{transform:none}}
+@media print{
+  #view-meta .mt-hex,#view-meta .mt-glow,#view-meta .mt-vis{display:none!important}
+  html.mt-js #view-meta .mt-rv{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  #view-meta .mt-card,#view-meta .mt-q,#view-meta .mt-step{break-inside:avoid;box-shadow:none!important}
+  #view-meta .mt-q .mt-body{grid-template-rows:1fr!important}
+}
+</style>
+<div class="mt-page"><div class="mt-hex" aria-hidden="true"></div><div class="mt-glow" aria-hidden="true" style="width:440px;height:440px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(0,154,73,.18),transparent 70%)"></div><div class="mt-glow" aria-hidden="true" style="width:380px;height:380px;left:-150px;top:900px;background:radial-gradient(circle,rgba(14,143,168,.14),transparent 70%)"></div>
+<div class="mt-wrap">
+    <nav class="mt-crumb" aria-label="Breadcrumb"><a href="/" data-go="home">Home</a><span aria-hidden="true">/</span><a href="/services" data-go="services">Services</a><span aria-hidden="true">/</span><span>Meta Ads</span></nav>
+
+    <section class="mt-hero" aria-labelledby="mtH1">
+      <div>
+        <span class="mt-eyebrow"><i></i>Meta ads · Pali, Rajasthan</span>
+        <h1 id="mtH1">Facebook &amp; Instagram ads that bring <em>real enquiries and phone calls.</em></h1>
+        <p class="mt-lead">Ads for your city and your kind of customer, built to bring leads and sales from people who are ready to buy.</p>
+        <div class="mt-ctas">
+          <button type="button"  class="mt-btn mt-btn-em" data-pick="meta">Get a quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <p class="mt-micro"><i></i>Free to ask. We reply within 1 working day.</p>
+      </div>
+      <div class="mt-vis" aria-hidden="true" data-notr>
+        <div class="mt-adc">
+          <div class="mt-hd"><span class="mt-av">Y</span><div><div class="mt-nm">Your Local Store</div><div class="mt-sp">Sponsored · Near you</div></div></div>
+          <div class="mt-cr"><small>FESTIVE OFFER</small><b>Wedding season collection is here</b></div>
+          <div class="mt-cta"><span>Message us on WhatsApp</span><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>Send</i></div>
+          <div class="mt-met"><div><b>48</b><span>ENQUIRIES</span></div><div><b>126</b><span>CALLS</span></div><div><b>12.4K</b><span>PEOPLE REACHED</span></div></div>
+        </div>
+        <div class="mt-chip mt-c1"><i>&#10003;</i>Your city only</div>
+        <div class="mt-chip mt-c2"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-6 4 4 6-8M15 7h5v5"/></svg></i>Leads rising</div>
+      </div>
+    </section>
+
+    <section class="mt-sec" aria-labelledby="mtWhatH" style="padding-top:20px">
+      <div class="mt-what mt-one">
+        <div class="mt-rv">
+          <span class="mt-eyebrow"><i></i>What it is</span>
+          <h2 id="mtWhatH" style="margin:12px 0 14px">Paid ads shown to local people who may buy.</h2>
+          <p data-hx-what>Meta ads are paid ads shown to local people on Facebook and Instagram. Horex IT Solutions plans the audience, designs the ad, sets up tracking and runs the campaign, so interested customers contact you by call, WhatsApp or enquiry form.</p>
+          <p>Campaigns can target specific cities, such as Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar and anywhere in India, and match seasonal demand like wedding season, Diwali, Teej or tourist peaks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-sec" aria-labelledby="mtQaH">
+      <div class="mt-sec-h mt-rv"><span class="mt-eyebrow"><i></i>Quick answers</span><h2 id="mtQaH" style="margin-top:12px">The three things people ask first.</h2></div>
+      <div class="mt-qa mt-q3" data-hx-qa>
+        <div class="mt-card mt-rv"><div class="mt-n">1</div><h3 data-q>What do Facebook and Instagram ads do for a small business?</h3><p data-a>They show your offer to nearby buyers and send them straight to a call, a WhatsApp chat or an enquiry form. City, age, interests and daily budget stay under your control.</p></div>
+        <div class="mt-card mt-rv" style="--i:1"><div class="mt-n">2</div><h3 data-q>How long does it take and what affects the cost?</h3><p data-a>Ads are usually ready in about a week. Ad spend goes directly to Meta. Our fee depends on the number of creatives, your city and audience scope, and monthly management, and you get it in writing first.</p></div>
+        <div class="mt-card mt-rv" style="--i:2"><div class="mt-n">3</div><h3 data-q>How do I start running ads?</h3><p data-a>Share your business, city and offer on the quote form or WhatsApp <a class="in" href="tel:+919414122762">+91 9414122762</a>. We reply within 1 working day with a simple plan and a written price. Ads go live only after your approval.</p></div>
+      </div>
+    </section>
+
+    <section class="mt-sec" aria-labelledby="mtTypesH">
+      <div class="mt-sec-h mt-rv"><span class="mt-eyebrow"><i></i>Meta ads for every niche</span><h2 id="mtTypesH" style="margin-top:12px">Meta ads for every business and niche.</h2><p>Whether you run a business in Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar or anywhere in India, we build ads around the customers you want and the way they scroll and decide.</p></div>
+      <div class="mt-types">
+        <article class="mt-card mt-type mt-rv"><div class="mt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M9 20v-6h6v6"/></svg></div>
+          <h3>Shops, Jewellery &amp; Retail Brands</h3>
+          <p>Visual showcases and festive or wedding offers reach local shoppers on Reels and Feed, driving store visits, catalogue views and WhatsApp orders.</p>
+          <button type="button" class="mt-more" data-pick="meta">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="mt-card mt-type mt-rv" style="--i:1"><div class="mt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></div>
+          <h3>Clinics, Doctors &amp; Healthcare</h3>
+          <p>Targeted local awareness and appointment prompts help nearby patients book consultations quickly, without waiting on slow organic discovery.</p>
+          <button type="button" class="mt-more" data-pick="meta">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="mt-card mt-type mt-rv" style="--i:2"><div class="mt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+          <h3>Schools, Colleges &amp; Coaching Institutes</h3>
+          <p>Timely admission and demo-class campaigns reach parents and students in your target radius right when decisions are made.</p>
+          <button type="button" class="mt-more" data-pick="meta">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="mt-card mt-type mt-rv"><div class="mt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6"/></svg></div>
+          <h3>Hotels, Cafes &amp; Hospitality</h3>
+          <p>Eye-catching creatives and seasonal packages attract locals and travellers straight to bookings, tables or direct enquiries.</p>
+          <button type="button" class="mt-more" data-pick="meta">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="mt-card mt-type mt-rv" style="--i:1"><div class="mt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+          <h3>Salons, Gyms &amp; Service Providers</h3>
+          <p>Direct call and WhatsApp lead ads keep your calendar filled with nearby clients looking for immediate packages or trials.</p>
+          <button type="button" class="mt-more" data-pick="meta">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="mt-card mt-type mt-rv" style="--i:2"><div class="mt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+          <h3>Product Launches &amp; Growth Teams</h3>
+          <p>Fast testing of creatives and audiences helps validate demand, capture enquiries and scale your return on ad spend.</p>
+          <button type="button" class="mt-more" data-pick="meta">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+      </div>
+    </section>
+
+    <section class="mt-sec" aria-labelledby="mtGetH">
+      <div class="mt-sec-h mt-rv"><span class="mt-eyebrow"><i></i>What you get</span><h2 id="mtGetH" style="margin-top:12px">What you get</h2><p>Clear deliverables in your written plan, with full transparency on Meta ad spend versus our management scope.</p></div>
+      <div class="mt-ben">
+        <div class="mt-card mt-rv"><div class="mt-n">1</div><h3>Audience research</h3><p>Your ideal customers and a check of competitor ads.</p></div>
+        <div class="mt-card mt-rv" style="--i:1"><div class="mt-n">2</div><h3>Ad creatives</h3><p>Banners, carousels and video scripts for your offer.</p></div>
+        <div class="mt-card mt-rv" style="--i:2"><div class="mt-n">3</div><h3>Tracking setup</h3><p>Pixel and tracking so you can see leads and calls.</p></div>
+        <div class="mt-card mt-rv" style="--i:3"><div class="mt-n">4</div><h3>Ongoing monitoring</h3><p>Budget pacing and lead optimisation while ads run.</p></div>
+      </div>
+    </section>
+
+    <section class="mt-sec" aria-labelledby="mtProcH">
+      <div class="mt-sec-h mt-rv"><span class="mt-eyebrow"><i></i>How it works</span><h2 id="mtProcH" style="margin-top:12px">Three simple steps from plan to enquiries.</h2></div>
+      <div class="mt-steps" id="mtSteps" data-hx-steps>
+        <div class="mt-step mt-rv"><div class="mt-num">1</div><h3 data-step>Define your customer</h3><p>We define your ideal customer, target city and monthly budget together.</p></div>
+        <div class="mt-step mt-rv" style="--i:1"><div class="mt-num">2</div><h3 data-step>We craft and set up</h3><p>We craft the ad visuals and set up tracking, with your approval before launch.</p></div>
+        <div class="mt-step mt-rv" style="--i:2"><div class="mt-num">3</div><h3 data-step>Launch and improve</h3><p>We launch campaigns, test variations and deliver enquiries straight to your call, WhatsApp or form.</p></div>
+      </div>
+    </section>
+
+    <section class="mt-sec" aria-labelledby="mtFaqH">
+      <div class="mt-sec-h mt-rv"><span class="mt-eyebrow"><i></i>FAQ</span><h2 id="mtFaqH" style="margin-top:12px">Frequently asked questions.</h2></div>
+      <div class="mt-faq" id="mtFaq" data-mt-faq></div>
+    </section>
+
+    <section class="mt-sec" aria-labelledby="mtAlsoH" style="padding-bottom:20px">
+      <div class="mt-sec-h mt-rv"><span class="mt-eyebrow"><i></i>You may also need</span><h2 id="mtAlsoH" style="margin-top:12px">Pair your ads with these.</h2></div>
+      <div class="mt-also">
+        <a class="mt-card mt-rv" href="/seo" data-go="seo"><div class="mt-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><b>Website SEO &amp; Free Audit <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Get found on Google by people ready to buy.</span></a>
+        <a class="mt-card mt-rv" style="--i:1" href="/social" data-go="social"><div class="mt-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><b>Social Media Management <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Regular posts that keep your pages active and trusted.</span></a>
+        <a class="mt-card mt-rv" style="--i:2" href="/services" data-go="services"><div class="mt-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div><b>View All Services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>See everything Horex builds for growing businesses.</span></a>
+      </div>
+    </section>
+
+    <section class="mt-final mt-rv" aria-labelledby="mtFinH">
+      <h2 id="mtFinH">Ready to turn local scrolls into enquiries?</h2>
+      <div class="mt-ctas"><button type="button"  class="mt-btn mt-btn-em" data-pick="meta">Get a quote</button></div>
+      <p class="mt-contact">Or call / WhatsApp <a href="tel:+919414122762">+91 9414122762</a>. Free to ask. We reply within 1 working day.</p>
+    </section>
+  </div>
+</div>
+</div>
 <div id="view-social" class="hidden"></div>
 <div id="view-chatbot" class="hidden"></div>
 <div id="view-whatsapp" class="hidden"></div>
