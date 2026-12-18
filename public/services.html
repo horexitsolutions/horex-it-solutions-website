@@ -2494,7 +2494,404 @@ html.gb-js #view-gbp .gb-steps::before{transform:none}}
   </div>
 </div>
 </div>
-<div id="view-seo" class="hidden"></div>
+<div id="view-seo" class="hidden"><style>
+#view-seo{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
+#view-seo *,#view-seo *::before,#view-seo *::after{box-sizing:border-box}
+#view-seo [hidden]{display:none!important}
+#view-seo a{color:inherit;text-decoration:none}
+#view-seo button{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit}
+#view-seo h1,#view-seo h2,#view-seo h3{font-family:var(--font)}
+#view-seo p{margin:0}
+#view-seo svg{vertical-align:middle}
+#view-seo .se-btn{border:2px solid transparent}
+#view-seo .se-btn-line{border-color:var(--navy)}
+#view-seo .se-btn-em{border-color:transparent}
+#view-seo .se-final .se-btn-line{border-color:rgba(255,255,255,.7)}
+#view-seo{
+  --navy:#001F5B; --navy2:#0A3A86; --royal:#2150C8; --em:#009A49; --em2:#007D3B; --teal:#0E8FA8;
+  --bg:#F7F9FC; --cream:#FBF9F3; --bg2:#F4F7F5; --card:#FFFFFF; --line:#DCE4EE; --mint:#E4F5EC; --sky:#EAF0FA; --aqua:#E3F4F7;
+  --ink:#001F5B; --body:#44546A; --mute:#667790;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(0,31,91,.05),0 10px 28px rgba(0,31,91,.07);
+  --shadow2:0 2px 4px rgba(0,31,91,.06),0 18px 40px rgba(0,31,91,.13);
+  color-scheme:light}
+#view-seo *{box-sizing:border-box}
+#view-seo p{margin:0}
+#view-seo :focus-visible{outline:3px solid var(--em);outline-offset:3px;border-radius:10px}
+#view-seo .se-page{position:relative;overflow:clip;background:linear-gradient(180deg,var(--bg) 0,var(--cream) 26%,var(--bg2) 52%,var(--bg) 78%,var(--cream) 100%)}
+#view-seo .se-hex{position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17z M28 64v33M2 79l26-15 26 15' fill='none' stroke='%23001F5B' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%);mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%)}
+#view-seo .se-glow{position:absolute;border-radius:50%;pointer-events:none}
+#view-seo .se-wrap{position:relative;max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#view-seo .se-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view-seo .se-toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;z-index:60;transition:transform .4s var(--ease),opacity .3s;max-width:calc(100vw - 32px)}
+#view-seo .se-toast.on{opacity:1;transform:translate(-50%,0)}
+#view-seo h1, #view-seo h2, #view-seo h3{color:var(--ink);margin:0;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+#view-seo h1{font-size:clamp(2rem,4.6vw,3.35rem);font-weight:800}
+#view-seo h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:800}
+#view-seo h3{font-size:1.1rem;font-weight:800;line-height:1.28}
+#view-seo .se-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--em2)}
+#view-seo .se-eyebrow i{width:10px;height:11px;background:var(--em);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-seo .se-lead{font-size:1.1rem;line-height:1.7}
+#view-seo .se-sec{padding:56px 0}
+#view-seo .se-sec-h{max-width:720px;margin:0 auto 30px;text-align:center}
+#view-seo .se-sec-h p{margin-top:12px}
+#view-seo .se-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:999px;font-weight:800;padding:13px 26px;background:none;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+#view-seo .se-btn:hover{transform:translateY(-2px)}
+#view-seo .se-btn:active{transform:translateY(0) scale(.97)}
+#view-seo .se-btn svg{transition:transform .35s var(--ease)}
+#view-seo .se-btn:hover svg{transform:translateX(3px)}
+#view-seo .se-btn-em{background:var(--em);color:#fff;box-shadow:0 0 0 5px rgba(0,154,73,.2)}
+#view-seo .se-btn-em:hover{background:var(--em2);box-shadow:0 0 0 7px rgba(0,154,73,.22),0 10px 22px rgba(0,31,91,.14)}
+#view-seo .se-btn-navy{background:var(--navy);color:#fff}
+#view-seo .se-btn-navy:hover{background:var(--navy2);box-shadow:0 10px 22px rgba(0,31,91,.18)}
+#view-seo .se-btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+#view-seo .se-btn-line:hover{background:var(--navy);color:#fff}
+#view-seo .se-crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:20px 0 0;font-size:14px;color:var(--mute)}
+#view-seo .se-crumb a{font-weight:600;color:var(--royal)}
+#view-seo .se-crumb a:hover{text-decoration:underline}
+#view-seo .se-crumb span:last-child{color:var(--navy);font-weight:700}
+#view-seo .se-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:34px 0 56px}
+#view-seo .se-hero h1{margin:16px 0 18px}
+#view-seo .se-hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--em),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+#view-seo .se-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#view-seo .se-micro{margin-top:14px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
+#view-seo .se-micro i{width:8px;height:8px;border-radius:50%;background:var(--em);box-shadow:0 0 0 4px rgba(0,154,73,.18)}
+#view-seo .se-trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#view-seo .se-trust span{font-size:13px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;transition:transform .3s var(--ease),border-color .3s}
+#view-seo .se-trust span:hover{transform:translateY(-2px);border-color:var(--em)}
+#view-seo .se-vis{position:relative;min-height:440px;display:grid;place-items:center}
+#view-seo .se-dsk{position:relative;width:min(430px,92%);margin-right:60px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow2);overflow:hidden;animation:sek-floatA 7s var(--ease) infinite alternate}
+#view-seo .se-dsk .se-bar{display:flex;gap:6px;padding:10px 14px;background:var(--sky);border-bottom:1px solid var(--line)}
+#view-seo .se-dsk .se-bar i{width:9px;height:9px;border-radius:50%;background:#B9C6DC}
+#view-seo .se-dsk .se-pg{padding:18px 18px 20px;background:linear-gradient(160deg,#fff,var(--mint) 160%)}
+#view-seo .se-dsk .se-nv{display:flex;justify-content:space-between;align-items:center}
+#view-seo .se-dsk .se-nv b{width:54px;height:9px;border-radius:9px;background:var(--navy)}
+#view-seo .se-dsk .se-nv span{display:flex;gap:8px}
+#view-seo .se-dsk .se-nv span i{width:26px;height:6px;border-radius:6px;background:#C5D2E6}
+#view-seo .se-dsk .se-tag{display:inline-block;margin-top:16px;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--em2);background:var(--mint);border-radius:6px;padding:2px 7px}
+#view-seo .se-dsk h4{margin:8px 0 6px;font-size:1.25rem;line-height:1.15;color:var(--navy);font-weight:800}
+#view-seo .se-dsk .se-ln{height:7px;border-radius:7px;background:#D6E0EE;margin-top:7px}
+#view-seo .se-dsk .se-ln.se-s{width:62%}
+#view-seo .se-dsk .se-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+#view-seo .se-dsk .se-grid s{display:block;height:54px;border-radius:12px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line)}
+#view-seo .se-dsk .se-grid s:nth-child(2){background:linear-gradient(140deg,var(--mint),#fff)}
+#view-seo .se-dsk .se-grid s:nth-child(3){background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-seo .se-phn{position:absolute;right:0;bottom:6px;width:150px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:9px;box-shadow:var(--shadow2);animation:sek-floatB 6s var(--ease) infinite alternate}
+#view-seo .se-phn .se-nt{width:40px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 9px}
+#view-seo .se-phn .se-sc{border-radius:18px;background:linear-gradient(170deg,#fff,var(--sky) 160%);padding:12px 10px}
+#view-seo .se-phn h5{margin:0;font-size:.82rem;color:var(--navy);font-weight:800;line-height:1.2}
+#view-seo .se-phn .se-ln{height:6px;border-radius:6px;background:#D6E0EE;margin-top:6px}
+#view-seo .se-phn .se-ln.se-s{width:60%}
+#view-seo .se-phn .se-ac{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+#view-seo .se-phn .se-ac span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9px;font-weight:800;color:var(--navy)}
+#view-seo .se-phn .se-ac span b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sky);color:var(--royal)}
+#view-seo .se-phn .se-ac span:nth-child(1) b{background:var(--em);color:#fff}
+#view-seo .se-phn .se-ac span:nth-child(2) b{background:var(--mint);color:var(--em2)}
+#view-seo .se-chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 13px;box-shadow:var(--shadow);font-size:12.5px;font-weight:800;color:var(--navy)}
+#view-seo .se-chip i{display:grid;place-items:center;width:26px;height:26px;border-radius:9px;background:var(--mint);color:var(--em2);font-style:normal}
+#view-seo .se-chip.se-c1{left:0;top:0;animation:sek-floatB 5.5s var(--ease) infinite alternate}
+#view-seo .se-chip.se-c2{right:8%;top:6px;animation:sek-floatA 6.5s var(--ease) infinite alternate}
+#view-seo .se-chip.se-c2 i{background:var(--aqua);color:var(--teal)}
+@keyframes sek-floatA{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+@keyframes sek-floatB{from{transform:translateY(0)}to{transform:translateY(-9px)}}
+#view-seo .se-what{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+#view-seo .se-what.se-one{grid-template-columns:1fr;max-width:780px;margin:0 auto;text-align:center}
+#view-seo .se-panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+#view-seo .se-panel h3{margin-bottom:14px}
+#view-seo .se-cities{display:flex;flex-wrap:wrap;gap:9px}
+#view-seo .se-cities li{list-style:none;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:12px;padding:9px 14px;transition:transform .3s var(--ease),background .3s}
+#view-seo .se-cities li:hover{transform:translateY(-3px);background:var(--mint)}
+#view-seo .se-cities li small{font-weight:600;color:var(--mute);font-size:12.5px}
+#view-seo .se-cities{margin:0;padding:0}
+#view-seo .se-what p+p{margin-top:12px}
+#view-seo .se-qa{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-seo .se-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+#view-seo .se-card:hover{transform:translateY(-6px);box-shadow:var(--shadow2);border-color:#BFD0E6}
+#view-seo .se-card .se-n{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--mint);color:var(--em2);font-weight:800;margin-bottom:14px;transition:transform .4s var(--ease)}
+#view-seo .se-card:hover .se-n{transform:rotate(-8deg) scale(1.08)}
+#view-seo .se-qa .se-card:nth-child(2) .se-n{background:var(--sky);color:var(--royal)}
+#view-seo .se-qa .se-card:nth-child(3) .se-n{background:var(--aqua);color:var(--teal)}
+#view-seo .se-qa .se-card:nth-child(4) .se-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-seo .se-card h3{font-size:1rem;margin-bottom:8px}
+#view-seo .se-card p{font-size:14.5px;line-height:1.6}
+#view-seo .se-card a.in{color:var(--royal);font-weight:700;border-bottom:1px solid rgba(33,80,200,.3)}
+#view-seo .se-types{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#view-seo .se-type{display:flex;flex-direction:column}
+#view-seo .se-type .se-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;margin-bottom:16px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line);color:var(--royal);transition:transform .4s var(--ease)}
+#view-seo .se-type:hover .se-ic{transform:translateY(-3px) scale(1.06)}
+#view-seo .se-type:nth-child(2) .se-ic, #view-seo .se-type:nth-child(5) .se-ic{color:var(--em2);background:linear-gradient(140deg,var(--mint),#fff)}
+#view-seo .se-type:nth-child(3) .se-ic, #view-seo .se-type:nth-child(6) .se-ic{color:var(--teal);background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-seo .se-type .se-ts{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--em2);margin:6px 0 10px;text-transform:uppercase}
+#view-seo .se-type p:not(.se-ts){font-size:14.5px;line-height:1.65;margin-bottom:18px}
+#view-seo .se-type .se-more{margin-top:auto;align-self:flex-start;font-weight:800;font-size:14px;color:var(--royal);display:inline-flex;gap:7px;align-items:center;border:2px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff;transition:transform .35s var(--ease),background .25s,color .25s,border-color .25s}
+#view-seo .se-type .se-more:hover{transform:translateY(-2px);background:var(--royal);color:#fff;border-color:var(--royal)}
+#view-seo .se-type .se-more svg{transition:transform .35s var(--ease)}
+#view-seo .se-type .se-more:hover svg{transform:translateX(4px)}
+#view-seo .se-get{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+#view-seo .se-who{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#E6EEFB;border-radius:24px;padding:30px;position:relative;overflow:hidden}
+#view-seo .se-who::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(14,143,168,.45),transparent 70%)}
+#view-seo .se-who h3{color:#fff;margin-bottom:14px;position:relative}
+#view-seo .se-who ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;position:relative}
+#view-seo .se-who li{display:flex;gap:10px;font-weight:600}
+#view-seo .se-who li::before{content:"";flex:none;margin-top:8px;width:8px;height:8px;background:#5FD39A;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-seo .se-ben{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-seo .se-ben .se-card{text-align:center}
+#view-seo .se-ben .se-card .se-n{margin-left:auto;margin-right:auto}
+#view-seo .se-ben .se-card:nth-child(2) .se-n{background:var(--sky);color:var(--royal)}
+#view-seo .se-ben .se-card:nth-child(3) .se-n{background:var(--aqua);color:var(--teal)}
+#view-seo .se-ben .se-card:nth-child(4) .se-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-seo .se-ben .se-note{grid-column:1/-1;text-align:center;font-size:13.5px;color:var(--mute);max-width:720px;margin:6px auto 0}
+#view-seo .se-ben .se-card{padding:20px}
+#view-seo .se-ben .se-card h3{font-size:.98rem}
+#view-seo .se-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+#view-seo .se-steps::before{content:"";position:absolute;left:12%;right:12%;top:34px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--em),var(--teal),var(--royal));transform-origin:left;transform:scaleX(1);opacity:.35}
+html.se-js #view-seo .se-steps::before{transform:scaleX(0);transition:transform 1.4s var(--ease) .2s}
+html.se-js #view-seo .se-steps.in::before{transform:scaleX(1)}
+#view-seo .se-step{position:relative;text-align:center;padding:22px 20px 24px}
+#view-seo .se-step .se-num{position:relative;display:grid;place-items:center;width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:#fff;border:3px solid var(--em);color:var(--navy);font-size:1.5rem;font-weight:800;box-shadow:0 0 0 6px rgba(0,154,73,.12);transition:transform .45s var(--ease)}
+#view-seo .se-step:hover .se-num{transform:scale(1.08) rotate(-6deg)}
+#view-seo .se-step:nth-child(2) .se-num{border-color:var(--teal);box-shadow:0 0 0 6px rgba(14,143,168,.12)}
+#view-seo .se-step:nth-child(3) .se-num{border-color:var(--royal);box-shadow:0 0 0 6px rgba(33,80,200,.12)}
+#view-seo .se-step p{font-size:14.5px;margin-top:8px}
+#view-seo .se-faq{display:grid;gap:12px;max-width:860px;margin:0 auto}
+#view-seo .se-q{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:clip;transition:border-color .3s,box-shadow .35s var(--ease)}
+#view-seo .se-q:hover{border-color:#BFD0E6}
+#view-seo .se-q.open{border-color:var(--em);box-shadow:var(--shadow)}
+#view-seo .se-q button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:0;padding:17px 20px;font-weight:800;color:var(--navy);font-size:1rem}
+#view-seo .se-q .se-pm{flex:none;position:relative;width:28px;height:28px;border-radius:50%;background:var(--sky);transition:background .3s,transform .45s var(--ease)}
+#view-seo .se-q .se-pm::before, #view-seo .se-q .se-pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;border-radius:2px;background:var(--navy);transition:transform .45s var(--ease)}
+#view-seo .se-q .se-pm::after{transform:rotate(90deg)}
+#view-seo .se-q.open .se-pm{background:var(--mint);transform:rotate(180deg)}
+#view-seo .se-q.open .se-pm::after{transform:rotate(0)}
+#view-seo .se-q .se-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+#view-seo .se-q.open .se-body{grid-template-rows:1fr}
+#view-seo .se-q .se-body>div{overflow:hidden;min-height:0}
+#view-seo .se-q .se-body p{padding:0 20px 18px;opacity:0;transform:translateY(-6px);transition:opacity .35s var(--ease),transform .5s var(--ease)}
+#view-seo .se-q.open .se-body p{opacity:1;transform:none;transition-delay:.08s}
+#view-seo .se-also{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#view-seo .se-also a.se-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+#view-seo .se-also .se-ic2{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--sky);color:var(--royal);margin-bottom:4px;transition:transform .4s var(--ease)}
+#view-seo .se-also a.se-card:hover .se-ic2{transform:translateY(-3px) scale(1.06)}
+#view-seo .se-also a.se-card:nth-child(2) .se-ic2{background:var(--mint);color:var(--em2)}
+#view-seo .se-also a.se-card:nth-child(3) .se-ic2{background:var(--aqua);color:var(--teal)}
+#view-seo .se-also a.se-card b{color:var(--navy);font-size:1.05rem;font-weight:800;display:block;text-wrap:balance}
+#view-seo .se-also a.se-card b svg{display:inline-block;margin-left:6px;vertical-align:-3px}
+#view-seo .se-also a.se-card svg{flex:none;transition:transform .35s var(--ease);color:var(--em2)}
+#view-seo .se-also a.se-card:hover svg{transform:translateX(5px)}
+#view-seo .se-also a.se-card span{font-size:14.5px}
+#view-seo .se-final{margin:12px 0 64px;border-radius:28px;padding:44px 32px;background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#0B5E7E);color:#DCE8FA;display:flex;flex-direction:column;gap:22px;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+#view-seo .se-final::after{content:"";position:absolute;left:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(0,154,73,.4),transparent 70%)}
+#view-seo .se-final h2{color:#fff;max-width:620px;position:relative}
+#view-seo .se-final .se-ctas{margin:0;position:relative;justify-content:center}
+#view-seo .se-final .se-btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+#view-seo .se-final .se-btn-line:hover{background:#fff;color:var(--navy)}
+#view-seo .se-final .se-contact{width:100%;font-size:14px;position:relative}
+#view-seo .se-final .se-contact a{font-weight:800;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+#view-seo .se-vis{min-height:540px}
+#view-seo .se-vis .se-dash{margin:40px 0}
+#view-seo .se-vis .se-chip.se-c1{top:0;left:0}
+#view-seo .se-vis .se-chip.se-c2{top:auto;bottom:0;right:6%}
+#view-seo .se-dash{position:relative;width:min(440px,100%);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow2);overflow:hidden;animation:sek-floatA 7s var(--ease) infinite alternate}
+#view-seo .se-dash .se-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--sky);border-bottom:1px solid var(--line)}
+#view-seo .se-dash .se-bar i{width:9px;height:9px;border-radius:50%;background:#B9C6DC}
+#view-seo .se-dash .se-bar span{margin-left:8px;font-size:11px;font-weight:800;color:var(--navy);letter-spacing:.04em}
+#view-seo .se-dash .se-in2{padding:16px 18px 18px;background:linear-gradient(160deg,#fff,var(--mint) 170%)}
+#view-seo .se-dash .se-top2{display:flex;align-items:center;gap:16px}
+#view-seo .se-ring{position:relative;width:86px;height:86px;flex:none}
+#view-seo .se-ring svg{width:86px;height:86px;transform:rotate(-90deg)}
+#view-seo .se-ring circle{fill:none;stroke-width:9;stroke-linecap:round}
+#view-seo .se-ring .se-tr{stroke:#DCE7F3}
+#view-seo .se-ring .se-pr{stroke:var(--em);stroke-dasharray:213.6;stroke-dashoffset:38.4}
+#view-seo .se-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:1.55rem;font-weight:800;color:var(--navy);line-height:1}
+#view-seo .se-ring b small{display:block;font-size:9px;font-weight:700;color:var(--mute);text-align:center;margin-top:-18px}
+#view-seo .se-dash .se-ttl{font-size:13px;font-weight:800;color:var(--navy)}
+#view-seo .se-dash .se-sub{font-size:11.5px;color:var(--mute);margin-top:2px}
+#view-seo .se-dash .se-up{display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-size:11px;font-weight:800;color:var(--em2);background:var(--mint);border-radius:999px;padding:3px 9px}
+#view-seo .se-dash .se-rows{display:grid;gap:9px;margin-top:16px}
+#view-seo .se-dash .se-row{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:12px;font-weight:700;color:var(--navy)}
+#view-seo .se-dash .se-row em{font-style:normal;margin-left:auto;font-size:11px;font-weight:800;color:var(--em2);display:flex;align-items:center;gap:5px}
+#view-seo .se-dash .se-row .se-ok{display:grid;place-items:center;width:20px;height:20px;border-radius:7px;background:var(--mint);color:var(--em2);font-size:11px;flex:none}
+#view-seo .se-dash .se-meter{margin-left:auto;width:92px;height:7px;border-radius:7px;background:#DCE7F3;overflow:hidden}
+#view-seo .se-dash .se-meter i{display:block;height:100%;width:86%;border-radius:7px;background:linear-gradient(90deg,var(--teal),var(--em))}
+#view-seo .se-dash .se-row .se-n2{font-size:11px;font-weight:800;color:var(--em2);margin-left:8px;min-width:22px;text-align:right}
+#view-seo .se-dash .se-spark{margin-top:14px;border-radius:12px;background:var(--sky);padding:10px 12px 6px}
+#view-seo .se-dash .se-spark p{margin:0;font-size:10.5px;font-weight:800;color:var(--navy);letter-spacing:.04em;display:flex;justify-content:space-between}
+#view-seo .se-dash .se-spark svg{display:block;width:100%;height:46px;margin-top:4px}
+#view-seo .se-ben.se-b5{grid-template-columns:repeat(6,1fr);gap:16px}
+#view-seo .se-ben.se-b5>.se-card{grid-column:span 2}
+#view-seo .se-ben.se-b5>.se-card:nth-child(4){grid-column:2/span 2}
+#view-seo .se-ben.se-b5>.se-card:nth-child(5){grid-column:4/span 2}
+@media (max-width:980px){#view-seo .se-ben.se-b5{grid-template-columns:1fr 1fr}
+#view-seo .se-ben.se-b5>.se-card, #view-seo .se-ben.se-b5>.se-card:nth-child(4), #view-seo .se-ben.se-b5>.se-card:nth-child(5){grid-column:auto}
+#view-seo .se-ben.se-b5>.se-card:nth-child(5){grid-column:1/-1}}
+@media (max-width:560px){#view-seo .se-ben.se-b5{grid-template-columns:1fr}
+#view-seo .se-ben.se-b5>.se-card:nth-child(5){grid-column:auto}
+#view-seo .se-dash .se-in2{padding:14px}
+#view-seo .se-dash .se-meter{width:70px}}
+html.se-js #view-seo .se-rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
+html.se-js #view-seo .se-rv.in{opacity:1;transform:none}
+html.se-js #view-seo .se-card.se-rv.in{transition:opacity .8s var(--ease),transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+@media (max-width:980px){#view-seo .se-types{grid-template-columns:1fr 1fr}
+#view-seo .se-qa{grid-template-columns:1fr 1fr}
+#view-seo .se-hero, #view-seo .se-what, #view-seo .se-get{grid-template-columns:1fr}
+#view-seo .se-vis{max-width:520px;margin:0 auto;width:100%}
+#view-seo .se-also{grid-template-columns:1fr}
+#view-seo .se-steps{grid-template-columns:1fr}
+#view-seo .se-steps::before{display:none}}
+@media (max-width:980px){#view-seo .se-ben{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){#view-seo .se-types{grid-template-columns:1fr}}
+@media (max-width:560px){#view-seo .se-qa, #view-seo .se-ben{grid-template-columns:1fr}
+#view-seo .se-chip.se-c2{display:none}
+#view-seo .se-dsk{margin-right:34px}
+#view-seo .se-phn{width:128px}
+#view-seo .se-sec{padding:42px 0}
+#view-seo .se-final{padding:28px 22px}
+#view-seo .se-chip.se-c1{left:0}
+#view-seo .se-ctas .se-btn{width:100%}}
+@media (prefers-reduced-motion:reduce){#view-seo *, #view-seo *::before, #view-seo *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+html.se-js #view-seo .se-rv{opacity:1;transform:none}
+html.se-js #view-seo .se-steps::before{transform:none}}
+@media print{
+  #view-seo .se-hex,#view-seo .se-glow,#view-seo .se-vis{display:none!important}
+  html.se-js #view-seo .se-rv{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  #view-seo .se-card,#view-seo .se-q,#view-seo .se-step{break-inside:avoid;box-shadow:none!important}
+  #view-seo .se-q .se-body{grid-template-rows:1fr!important}
+}
+</style>
+<div class="se-page"><div class="se-hex" aria-hidden="true"></div><div class="se-glow" aria-hidden="true" style="width:440px;height:440px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(0,154,73,.18),transparent 70%)"></div><div class="se-glow" aria-hidden="true" style="width:380px;height:380px;left:-150px;top:900px;background:radial-gradient(circle,rgba(14,143,168,.14),transparent 70%)"></div>
+<div class="se-wrap">
+    <nav class="se-crumb" aria-label="Breadcrumb"><a href="/" data-go="home">Home</a><span aria-hidden="true">/</span><a href="/services" data-go="services">Services</a><span aria-hidden="true">/</span><span>Technical SEO &amp; Audits</span></nav>
+
+    <section class="se-hero" aria-labelledby="seH1">
+      <div>
+        <span class="se-eyebrow"><i></i>Technical SEO &amp; audits · Pali, Rajasthan</span>
+        <h1 id="seH1">Free website SEO audit for Rajasthan businesses: <em>get found on Google.</em></h1>
+        <p class="se-lead">We check your website speed, mobile view and Google settings, fix the problems, and help more local customers find you on Google Search and Google Maps.</p>
+        <div class="se-ctas">
+          <button type="button"  class="se-btn se-btn-em" data-pick="seo">Get a quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <a href="/audit" class="se-btn se-btn-line" data-go="audit">Get my free audit</a>
+        </div>
+        <p class="se-micro"><i></i>Free to ask. We reply within 1 working day.</p>
+      </div>
+      <div class="se-vis" aria-hidden="true" data-notr>
+        <div class="se-dash">
+          <div class="se-bar"><i></i><i></i><i></i><span>SEO AUDIT</span></div>
+          <div class="se-in2">
+            <div class="se-top2">
+              <div class="se-ring"><svg viewBox="0 0 80 80"><circle class="se-tr" cx="40" cy="40" r="34"/><circle class="se-pr" cx="40" cy="40" r="34"/></svg><b>82</b></div>
+              <div><div class="se-ttl">Overall SEO score</div><div class="se-sub">Your site, checked in 2 minutes</div><span class="se-up"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-6 4 4 6-8M15 7h5v5"/></svg>+14 this month</span></div>
+            </div>
+            <div class="se-rows">
+              <div class="se-row"><span class="se-ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Page speed<span class="se-meter"><i></i></span><span class="se-n2">86</span></div>
+              <div class="se-row"><span class="se-ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Mobile-friendly<em>Passed</em></div>
+              <div class="se-row"><span class="se-ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Titles &amp; descriptions<em>Passed</em></div>
+              <div class="se-row"><span class="se-ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Google Maps listing<em>Active</em></div>
+            </div>
+            <div class="se-spark"><p><span>SEARCH VISITS</span><span style="color:var(--em2)">Rising</span></p>
+              <svg viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#009A49" stop-opacity=".28"/><stop offset="1" stop-color="#009A49" stop-opacity="0"/></linearGradient></defs><path d="M0 40 L30 36 L60 38 L90 28 L120 24 L150 14 L200 5 L200 46 L0 46Z" fill="url(#sg)"/><path d="M0 40 L30 36 L60 38 L90 28 L120 24 L150 14 L200 5" fill="none" stroke="#009A49" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+        </div>
+        <div class="se-chip se-c1"><i>&#10003;</i>Mobile-friendly</div>
+        <div class="se-chip se-c2"><i>&#9679;</i>On Google Maps</div>
+      </div>
+    </section>
+
+    <section class="se-sec" aria-labelledby="seWhatH" style="padding-top:20px">
+      <div class="se-what se-one">
+        <div class="se-rv">
+          <span class="se-eyebrow"><i></i>What it is</span>
+          <h2 id="seWhatH" style="margin:12px 0 14px">Fix what stops you showing up on Google.</h2>
+          <p data-hx-what>Technical SEO means fixing the behind-the-scenes issues that stop a website from showing up well on Google, such as slow loading, broken pages, missing titles and poor mobile view. Horex IT Solutions runs a free audit, explains the issues in simple words, and fixes them.</p>
+          <p>Competition on Google differs by city. Businesses in Jaipur or Jodhpur compete with many similar firms, while smaller hubs like Pali or Sikar benefit heavily from careful, clean basics. The audit shows where you stand for your city and nearby searches across Rajasthan and India.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="se-sec" aria-labelledby="seQaH">
+      <div class="se-sec-h se-rv"><span class="se-eyebrow"><i></i>Quick answers</span><h2 id="seQaH" style="margin-top:12px">The four things people ask first.</h2></div>
+      <div class="se-qa" data-hx-qa>
+        <div class="se-card se-rv"><div class="se-n">1</div><h3 data-q>What is a website SEO and speed checkup?</h3><p data-a>It checks phone loading speed, broken links, page titles, descriptions, mobile view, tracking and your Google listing, then gives you a simple report on what to fix first.</p></div>
+        <div class="se-card se-rv" style="--i:1"><div class="se-n">2</div><h3 data-q>How long does SEO take to work?</h3><p data-a>The free audit report is ready in about 2 minutes online. Fixes usually take 1 to 3 weeks, and most businesses see steady improvement over 3 to 6 months, with monthly progress reports.</p></div>
+        <div class="se-card se-rv" style="--i:2"><div class="se-n">3</div><h3 data-q>What affects the cost of SEO?</h3><p data-a>The audit is free. Paid work depends on your site size, the issues found, competition in your city and niche, and whether you need one-time fixes or monthly SEO. You get the price in writing before any work starts.</p></div>
+        <div class="se-card se-rv" style="--i:3"><div class="se-n">4</div><h3 data-q>How do I get my free audit?</h3><p data-a>Open the <a class="in" href="/audit" data-go="audit">free audit</a>, answer a few questions about your business and website, and read your report. For fixes, send a quote request or WhatsApp <a class="in" href="tel:+919414122762">+91 9414122762</a>. We reply within 1 working day.</p></div>
+      </div>
+    </section>
+
+    <section class="se-sec" aria-labelledby="seTypesH">
+      <div class="se-sec-h se-rv"><span class="se-eyebrow"><i></i>SEO for every niche</span><h2 id="seTypesH" style="margin-top:12px">Technical SEO &amp; audits for every business and niche.</h2><p>Whether you run a business in Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar or anywhere in India, we focus on how your customers search and what helps them find you.</p></div>
+      <div class="se-types">
+        <article class="se-card se-type se-rv"><div class="se-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M9 20v-6h6v6"/></svg></div>
+          <h3>Shops, Showrooms &amp; Retail</h3>
+          <p>Local buyers search Google before they visit. Faster pages and accurate local keywords turn nearby searches into calls and walk-ins.</p>
+          <button type="button" class="se-more" data-pick="seo">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="se-card se-type se-rv" style="--i:1"><div class="se-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></div>
+          <h3>Clinics, Doctors &amp; Healthcare</h3>
+          <p>Patients look for nearby clinics, timings and treatments. Clean mobile pages and local SEO help bring steady enquiry calls.</p>
+          <button type="button" class="se-more" data-pick="seo">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="se-card se-type se-rv" style="--i:2"><div class="se-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+          <h3>Schools, Colleges &amp; Coaching Institutes</h3>
+          <p>Parents and students compare courses and batches online. Proper headings, titles and speed keep you visible during admission seasons.</p>
+          <button type="button" class="se-more" data-pick="seo">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="se-card se-type se-rv"><div class="se-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6"/></svg></div>
+          <h3>Hotels, Cafes &amp; Hospitality</h3>
+          <p>Travellers search for stays, food and directions on mobile. Strong organic visibility helps drive direct enquiries without commission portals.</p>
+          <button type="button" class="se-more" data-pick="seo">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="se-card se-type se-rv" style="--i:1"><div class="se-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+          <h3>Salons, Gyms &amp; Local Services</h3>
+          <p>Service seekers compare nearby providers fast. Solid local SEO and Google Maps alignment help you stand out in city searches.</p>
+          <button type="button" class="se-more" data-pick="seo">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="se-card se-type se-rv" style="--i:2"><div class="se-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+          <h3>Startups, Consultants &amp; E-commerce</h3>
+          <p>Build long-term organic traffic and buyer trust for high-value enquiries, without relying purely on paid ads.</p>
+          <button type="button" class="se-more" data-pick="seo">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+      </div>
+    </section>
+
+    <section class="se-sec" aria-labelledby="seGetH">
+      <div class="se-sec-h se-rv"><span class="se-eyebrow"><i></i>What you get</span><h2 id="seGetH" style="margin-top:12px">What you get</h2><p>Everything clearly listed in your written quote. We never promise &ldquo;first place on Google.&rdquo;</p></div>
+      <div class="se-ben se-b5">
+        <div class="se-card se-rv"><div class="se-n">1</div><h3>Free audit report</h3><p>Simple words, with your top priorities listed first.</p></div>
+        <div class="se-card se-rv" style="--i:1"><div class="se-n">2</div><h3>Technical fixes</h3><p>Speed, mobile view, titles, descriptions and Google settings.</p></div>
+        <div class="se-card se-rv" style="--i:2"><div class="se-n">3</div><h3>Google Maps checks</h3><p>Google Business Profile checks to match your website.</p></div>
+        <div class="se-card se-rv"><div class="se-n">4</div><h3>Local keywords</h3><p>Your city and &ldquo;near me&rdquo; searches covered.</p></div>
+        <div class="se-card se-rv" style="--i:1"><div class="se-n">5</div><h3>Monthly tracking</h3><p>Performance reports so you see what is improving.</p></div>
+      </div>
+    </section>
+
+    <section class="se-sec" aria-labelledby="seProcH">
+      <div class="se-sec-h se-rv"><span class="se-eyebrow"><i></i>How it works</span><h2 id="seProcH" style="margin-top:12px">Three simple steps from audit to steady growth.</h2></div>
+      <div class="se-steps" id="seSteps" data-hx-steps>
+        <div class="se-step se-rv"><div class="se-num">1</div><h3 data-step>We audit your website</h3><p>We audit your current website (about 2 minutes online) and find the opportunities you are missing.</p></div>
+        <div class="se-step se-rv" style="--i:1"><div class="se-num">2</div><h3 data-step>We fix the errors</h3><p>We fix technical errors, usually in 1 to 3 weeks, and optimise your pages for Google.</p></div>
+        <div class="se-step se-rv" style="--i:2"><div class="se-num">3</div><h3 data-step>Rankings climb steadily</h3><p>We build authority so rankings climb over time, commonly in 3 to 6 months. Done remotely, with plain-language updates.</p></div>
+      </div>
+    </section>
+
+    <section class="se-sec" aria-labelledby="seFaqH">
+      <div class="se-sec-h se-rv"><span class="se-eyebrow"><i></i>FAQ</span><h2 id="seFaqH" style="margin-top:12px">Frequently asked questions.</h2></div>
+      <div class="se-faq" id="seFaq" data-se-faq></div>
+    </section>
+
+    <section class="se-sec" aria-labelledby="seAlsoH" style="padding-bottom:20px">
+      <div class="se-sec-h se-rv"><span class="se-eyebrow"><i></i>You may also need</span><h2 id="seAlsoH" style="margin-top:12px">Pair your SEO with these.</h2></div>
+      <div class="se-also">
+        <a class="se-card se-rv" href="/gbp" data-go="gbp"><div class="se-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><b>Google Business Profile <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Show up on Google Maps with correct details and reviews.</span></a>
+        <a class="se-card se-rv" style="--i:1" href="/website" data-go="website"><div class="se-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div><b>Custom Business Websites <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>A fast website that builds trust and brings enquiries.</span></a>
+        <a class="se-card se-rv" style="--i:2" href="/services" data-go="services"><div class="se-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div><b>View All Services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>See everything Horex builds for growing businesses.</span></a>
+      </div>
+    </section>
+
+    <section class="se-final se-rv" aria-labelledby="seFinH">
+      <h2 id="seFinH">Ready to get found on Google?</h2>
+      <div class="se-ctas"><button type="button"  class="se-btn se-btn-em" data-pick="seo">Get a quote</button><a href="/audit" class="se-btn se-btn-line" data-go="audit">Get my free audit</a></div>
+      <p class="se-contact">Or call / WhatsApp <a href="tel:+919414122762">+91 9414122762</a>. Free to ask. We reply within 1 working day.</p>
+    </section>
+  </div>
+</div>
+</div>
 <div id="view-meta" class="hidden"></div>
 <div id="view-social" class="hidden"></div>
 <div id="view-chatbot" class="hidden"></div>

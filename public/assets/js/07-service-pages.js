@@ -2,19 +2,6 @@
 const tick = '<svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const TRUST = 'Free to ask. We reply within 1 working day.';
 const SP = {
- seo: { crumb: 'Technical SEO & Audits', pick: 'seo', cta2: ['Get my free audit', 'audit'],
-  h: 'Free website SEO audit for Rajasthan businesses: get found on Google.', sub: 'We check your website speed, mobile view and Google settings, fix the problems, and help more local customers find you on Google Search and Google Maps.',
-  local: "Competition on Google differs from place to place. Shops in Jaipur or Jodhpur compete with many similar businesses, while in smaller towns like Pali or Sikar the field is less crowded and careful basics matter. The audit shows where you stand for your own city and nearby searches.", what: 'Technical SEO means fixing the behind-the-scenes problems that stop a website from showing up well on Google, such as slow loading, broken pages, missing titles and poor mobile view. Horex IT Solutions runs a free audit, explains the issues in simple words, and fixes them.',
-  aeo: [
-   ['What is a website SEO and speed checkup?', 'It is a check of how your website looks to Google and to visitors: loading speed on phones, broken links, page titles, descriptions, mobile view, tracking and Google listing. You get a simple report that says what is wrong, what to fix first and how it affects your enquiries.'],
-   ['How long does SEO take to work?', 'The free audit report is ready in about two minutes online. Fixing the issues usually takes one to three weeks, depending on your website. SEO results build slowly: most businesses see steady improvement over three to six months, and we share a progress report every month.'],
-   ['What affects the cost of SEO?', 'The audit is free. Paid work depends on the size of your website, how many problems the audit finds, how competitive your business type and city are, and whether you want one-time fixes or monthly SEO. We explain the price in writing before any paid work starts.'],
-   ['How do I get my free audit?', 'Open the free audit, answer a few questions about your business and website, and read your report. If you want help fixing things, send a quote request or WhatsApp +91 9414122762. We reply within 1 working day with a clear plan and price before any work begins.']],
-  who: ['Businesses relying on Google searches for high-value client enquiries.', 'Companies wanting long-term, free organic traffic without depending purely on paid ads.', 'Local service providers, consultants, and e-commerce brands.'],
-  get: ['Free audit report in simple words, with what to fix first.', 'Fixes for speed, mobile view, page titles, descriptions and Google settings, plus Google Maps and Google Business Profile checks.', 'Monthly performance tracking and ranking growth reports.'],
-  steps: ['We audit your current website and find missed opportunities.', 'We fix technical errors and optimize your site pages for Google.', 'We build authority so your rankings climb steadily over time.'],
-  faq: [['Is the free website SEO audit available for Rajasthan businesses?', 'Yes. The free audit is made for businesses in Rajasthan and works for any city, including Pali, Jaipur, Jodhpur, Udaipur and Kota. It takes about two minutes online, needs no login, and shows what to fix first.'], ['How long does SEO take to show results?', 'Typically 3 to 6 months for stable, long-term organic growth.'], ['Do you promise the first position on Google?', 'No honest SEO company can promise that, because Google decides the ranking. We fix everything in your control and track real results such as visits, calls and enquiries.'], ['Will SEO help me on Google Maps too?', 'Yes. We also check your Google Business Profile, because it decides how you show up on Google Maps and in "near me" searches.'], ['Is the audit really free?', 'Yes. The free audit costs nothing and needs no payment. You decide afterwards whether you want our help to fix the issues.']],
-  more: [['Google Business Profile', 'gbp'], ['Custom Business Websites', 'website'], ['All Services', 'all']] },
  meta: { crumb: 'Meta Ads', pick: 'meta',
   h: 'Facebook & Instagram ads that bring real enquiries and phone calls.', sub: 'Ads for your city and your kind of customer, built to bring leads and sales from people who are ready to buy.',
   local: "You can show ads only to people in the cities you serve, such as Jaipur, Jodhpur or Udaipur, and time them for wedding season, festivals like Diwali and Teej, or the tourist season, when local customers are most likely to buy.", what: 'Meta ads are paid ads shown to local people on Facebook and Instagram. Horex IT Solutions plans the audience, designs the ad, sets up tracking and runs the campaign, so interested customers contact you by call, WhatsApp or enquiry form.',
@@ -117,7 +104,6 @@ const SP = {
   more: [["Automatic Lead Follow-up", "followup"], ["Booking & Reminders", "booking"], ["All Services", "all"]] },
 };
 const art = {
- seo: '<div class="card deep p-5 max-w-sm mx-auto"><div class="flex items-center gap-2 rounded-full bg-cream px-4 py-2.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="h-2.5 w-32 rounded-full bg-navy/25"></span></div><div class="mt-4 rounded-2xl bg-mint p-3 ring-2 ring-em/50"><span class="block h-3 w-36 rounded-full bg-navy/70"></span><span class="block mt-2 h-2 w-full rounded-full bg-navy/20"></span><span class="block mt-1.5 h-2 w-2/3 rounded-full bg-navy/15"></span></div><div class="mt-3 p-3"><span class="block h-3 w-28 rounded-full bg-navy/30"></span><span class="block mt-2 h-2 w-5/6 rounded-full bg-navy/15"></span></div><div class="p-3"><span class="block h-3 w-24 rounded-full bg-navy/20"></span><span class="block mt-2 h-2 w-3/4 rounded-full bg-navy/10"></span></div></div>',
  meta: '<div class="card deep p-4 max-w-sm mx-auto"><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em"></span><span><span class="block h-2.5 w-24 rounded-full bg-navy/70"></span><span class="block mt-1.5 h-2 w-16 rounded-full bg-navy/20"></span></span></div><div class="mt-3 h-32 rounded-2xl" style="background:linear-gradient(135deg,#003366,#00A86B)"></div><div class="mt-3 flex items-center justify-between"><span class="h-8 w-28 rounded-full bg-em"></span><span class="text-em2 text-sm font-extrabold" aria-hidden="true">♥ 1.2k</span></div></div>',
  social: '<div class="card deep p-4 max-w-sm mx-auto"><div class="grid grid-cols-3 gap-2"><div class="aspect-square rounded-2xl bg-em"></div><div class="aspect-square rounded-2xl bg-navy"></div><div class="aspect-square rounded-2xl bg-mint"></div><div class="aspect-square rounded-2xl bg-navy"></div><div class="aspect-square rounded-2xl bg-mint"></div><div class="aspect-square rounded-2xl bg-em"></div></div><div class="mt-3 flex gap-1.5"><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-em"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-em"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span></div></div>',
  chatbot: '<div class="card deep p-4 max-w-sm mx-auto"><div class="flex items-center gap-2 pb-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center text-white font-extrabold">H</span><span class="h-2.5 w-24 rounded-full bg-navy/60"></span></div><div class="rounded-2xl bg-cream p-3 space-y-2.5"><div class="flex justify-end"><span class="block h-9 w-40 rounded-2xl rounded-br-md bg-navy"></span></div><div class="flex"><span class="block h-9 w-48 rounded-2xl rounded-bl-md bg-white soft"></span></div><div class="flex"><span class="flex gap-1.5 rounded-2xl bg-white soft px-4 py-3.5"><span class="dot"></span><span class="dot"></span><span class="dot"></span></span></div></div><div class="mt-3 flex gap-2"><span class="flex-1 h-10 rounded-full bg-cream"></span><span class="w-10 h-10 rounded-full bg-em"></span></div></div>',
@@ -130,11 +116,6 @@ const art = {
 const grid = (arr, cols) => `<div class="mt-6 grid ${cols} gap-5">${arr.map(t => `<div class="card hov deep p-6 flex gap-3">${tick}<p class="font-semibold leading-relaxed">${t}</p></div>`).join('')}</div>`;
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const LEAD = {
-  seo: {
-    who: 'SEO suits Rajasthan businesses that already have a website and want more local customers from Google, such as clinics, institutes, stores and service providers. It is a slow, steady channel, so it fits owners who can wait a few months for results. Without a website, start with a website or Google Business Profile.',
-    get: 'You get a checked and fixed website: page titles, descriptions, headings, speed, mobile view, local keywords and a simple monthly report. We choose terms your customers really search, including city and "near me" searches. The exact work is listed in your written quote.',
-    how: 'Our free audit takes about 2 minutes, fixes usually take one to three weeks, and visible results commonly take three to six months. We work remotely for any city in Rajasthan, and you get plain-language updates. Nobody can honestly promise first place on Google, and we do not.'
-  },
   whatsapp: {
     who: 'WhatsApp automation suits Rajasthan businesses that get many repeat questions, bookings or enquiries on WhatsApp, such as shops, clinics, coaching institutes and local service providers. It is useful when you cannot reply to every message instantly. Very low message volume may not need it yet.',
     get: 'You get automatic greetings, quick replies, menus, lead capture and follow-up messages on the official WhatsApp Business API, set up to your written scope. Your team can still take over any chat. Meta charges for some message types, and those charges are paid to Meta.',
@@ -339,5 +320,64 @@ Object.keys(SP).forEach(k => {
     if (visible()) arm();
     var prevOnView = window.onView;
     window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'uiux') arm(); };
+  }
+})();
+
+/* Technical SEO & Audits page (/seo): hero with SEO audit dashboard preview, quick answers, six niche cards, benefits, process and FAQ for #view-seo.
+   Markup and CSS live in index.html (#view-seo; every rule is scoped under it and every class carries the se- prefix).
+   Hidden "before" states exist only under html.se-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="seo" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-seo');
+  if (!root || !root.querySelector('#seFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'se-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[
+['Is the free website SEO audit available for Rajasthan businesses?','Yes. The free audit is open to businesses in Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar and across Rajasthan and India. It takes about 2 minutes online.'],
+['How long does SEO take to show results?','Technical fixes usually take 1 to 3 weeks. Steady improvement in Google usually shows over 3 to 6 months, depending on competition in your city and niche. You get monthly progress reports.'],
+['Do you promise the first position on Google?','No. Nobody can honestly guarantee first place. We fix what is in our control, improve your pages and show your progress clearly each month.'],
+['Will SEO help me on Google Maps too?','Yes. We check your Google Business Profile and make sure your name, category and details match your website, which helps nearby customers find you on Google Maps.'],
+['Is the audit really free?','Yes. The audit is free, with no card needed. Paid work starts only after you approve a written price.']
+];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#seFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="seA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="seA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#seFaq .se-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.se-q'), o = !q.classList.contains('open');
+      $$('#seFaq .se-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.se-rv,.se-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('se-js'); } catch (e) { document.documentElement.classList.remove('se-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'seo') arm(); };
   }
 })();
