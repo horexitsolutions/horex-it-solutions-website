@@ -115,19 +115,6 @@ const SP = {
   steps: ["Identify the key numbers and metrics you track daily.", "We design and connect your central dashboard.", "Open your screen anytime to see how your business is doing."],
   faq: [["Can I view the dashboard on my mobile phone?", "Yes, fully responsive across all devices."], ["Is a dashboard different from a spreadsheet?", "A spreadsheet holds the raw numbers. A dashboard reads them and shows the important ones as simple totals and charts, so you can understand your day in a minute."], ["Can it send me a daily summary?", "If you want, we can send a short summary of the day on WhatsApp or email, so you see the key numbers even without opening the dashboard."], ["Do I need to be good with computers?", "No. The dashboard is made to be read at a glance, and we show you how to use it when we hand it over."]],
   more: [["Automatic Lead Follow-up", "followup"], ["Booking & Reminders", "booking"], ["All Services", "all"]] },
- uiux: { crumb: 'UI/UX Design', pick: 'uiux',
-  h: 'Clean, easy-to-use website and app design that turns visitors into customers.', sub: 'Good design helps people understand what you offer in seconds and tap the right button: call, book, order or enquire.',
-  local: "Most customers in Rajasthan visit on a phone. We design for the phone screen first, with large buttons, Hindi and English options if you want them, and call and WhatsApp buttons visitors can tap, whether they are in a big city or a smaller town.", what: 'UI/UX design is planning how a website or app looks and how easy it is to use. Horex IT Solutions designs clear layouts, simple menus and strong buttons so visitors understand your offer quickly and take action, on both phone and computer.',
-  aeo: [
-   ['What does UI/UX design mean?', 'UI is how your website or app looks: colours, fonts and layout. UX is how easy it feels to use: finding information, tapping buttons, filling forms. Together they decide whether a visitor understands your business in a few seconds and calls, books or buys instead of leaving.'],
-   ['How long does UI/UX design take?', 'A design for a small business website with the main pages usually takes one to two weeks after you share your content and logo. App designs with many screens take longer. You see the design and give feedback before any building starts, so changes are quick and easy.'],
-   ['What affects the cost of UI/UX design?', 'Cost depends on how many pages or screens need design, whether you already have a logo and brand colours, how many rounds of changes you want, and if you also want the design built into a working website or app. We quote a clear price in writing first.'],
-   ['How do I start?', 'Send your business details, any logo or photos, and a few websites or apps you like, using the quote form or WhatsApp +91 9414122762. We reply within 1 working day, ask simple questions, and share a plan and price. A free demo website can show our style first.']],
-  who: ['Businesses whose website looks old or confusing on mobile.', 'Startups planning a new website or app that want a clear design first.', 'Shops, clinics and service firms that want more calls, bookings and enquiries from visitors.'],
-  get: ['Clean page layouts that explain your offer in seconds.', 'Mobile-first screens with easy menus and clear call, WhatsApp and enquiry buttons.', 'Colours, fonts and logo placement matched to your brand.'],
-  steps: ['Share your business, your customers, and websites or apps you like.', 'We design the key pages or screens for your review.', 'We refine the design with your feedback and hand over a design ready to build.'],
-  faq: [['Do I need UI/UX design if I already have a website?', 'If visitors leave without calling or enquiring, a design refresh can help. The free audit is a good first step to see what puts people off.'], ['Can you also build the design?', 'Yes. We can build it as a working website or app, or hand the design to your own developer.'], ['Will it look good on mobile?', 'Yes. Most customers visit on phones, so we design for the phone screen first and then for larger screens.']],
-  more: [['Custom Business Websites', 'website'], ['Mobile Apps', 'app'], ['All Services', 'all']] }
 };
 const art = {
  seo: '<div class="card deep p-5 max-w-sm mx-auto"><div class="flex items-center gap-2 rounded-full bg-cream px-4 py-2.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="h-2.5 w-32 rounded-full bg-navy/25"></span></div><div class="mt-4 rounded-2xl bg-mint p-3 ring-2 ring-em/50"><span class="block h-3 w-36 rounded-full bg-navy/70"></span><span class="block mt-2 h-2 w-full rounded-full bg-navy/20"></span><span class="block mt-1.5 h-2 w-2/3 rounded-full bg-navy/15"></span></div><div class="mt-3 p-3"><span class="block h-3 w-28 rounded-full bg-navy/30"></span><span class="block mt-2 h-2 w-5/6 rounded-full bg-navy/15"></span></div><div class="p-3"><span class="block h-3 w-24 rounded-full bg-navy/20"></span><span class="block mt-2 h-2 w-3/4 rounded-full bg-navy/10"></span></div></div>',
@@ -138,7 +125,6 @@ const art = {
  voice: '<div class="card deep p-6 max-w-sm mx-auto text-center"><div class="mx-auto w-20 h-20 rounded-full bg-em grid place-items-center shadow-[0_0_0_10px_rgba(0,168,107,.18)]"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div class="mt-5 flex items-end justify-center gap-1.5 h-12"><span class="w-1.5 h-4 rounded-full bg-em"></span><span class="w-1.5 h-8 rounded-full bg-em"></span><span class="w-1.5 h-12 rounded-full bg-navy"></span><span class="w-1.5 h-7 rounded-full bg-em"></span><span class="w-1.5 h-10 rounded-full bg-navy"></span><span class="w-1.5 h-5 rounded-full bg-em"></span><span class="w-1.5 h-9 rounded-full bg-em"></span><span class="w-1.5 h-3 rounded-full bg-navy"></span></div><span class="mt-4 inline-block h-2.5 w-28 rounded-full bg-navy/25"></span></div>',
  followup: '<div class="card deep p-5 max-w-sm mx-auto space-y-3"><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div><div class="flex items-center gap-3 pl-4"><span class="w-1 h-6 rounded-full bg-em/40"></span><span class="flex-1 h-9 rounded-2xl bg-cream"></span></div><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-navy grid place-items-center text-white text-xs font-extrabold">2</span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div><div class="flex items-center gap-3 pl-4"><span class="w-1 h-6 rounded-full bg-em/40"></span><span class="flex-1 h-9 rounded-2xl bg-cream"></span></div><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center text-white text-xs font-extrabold">3</span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div></div>',
  booking: '<div class="card deep p-5 max-w-sm mx-auto"><div class="flex items-center justify-between"><span class="h-3 w-24 rounded-full bg-navy/70"></span><span class="w-8 h-8 rounded-full bg-mint grid place-items-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span></div><div class="mt-4 grid grid-cols-7 gap-1.5"><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-em"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-cream"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-navy"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-cream"></span></div><div class="mt-4 flex gap-2"><span class="flex-1 h-10 rounded-full bg-em"></span><span class="flex-1 h-10 rounded-full bg-cream"></span></div></div>',
- uiux: '<div class="card deep p-5 max-w-sm mx-auto"><div class="grid grid-cols-5 gap-3"><div class="col-span-2 space-y-2"><span class="block h-3 w-full rounded-full bg-navy/70"></span><span class="block h-2.5 w-4/5 rounded-full bg-navy/20"></span><span class="block h-2.5 w-3/5 rounded-full bg-navy/20"></span><span class="mt-3 block h-8 w-full rounded-full bg-em"></span></div><div class="col-span-3 rounded-2xl p-3" style="background:linear-gradient(135deg,#E4F6EE,#FAF9F6)"><span class="block h-16 rounded-xl bg-navy"></span><div class="mt-2 grid grid-cols-3 gap-2"><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-em"></span><span class="h-8 rounded-lg bg-mint"></span></div></div></div><div class="mt-4 flex items-center gap-2"><span class="w-6 h-6 rounded-full bg-em"></span><span class="w-6 h-6 rounded-full bg-navy"></span><span class="w-6 h-6 rounded-full bg-mint"></span><span class="ml-auto h-2.5 w-24 rounded-full bg-navy/20"></span></div></div>',
  dash: '<div class="card deep p-5 max-w-sm mx-auto"><div class="grid grid-cols-3 gap-2"><span class="h-14 rounded-2xl bg-mint"></span><span class="h-14 rounded-2xl bg-em"></span><span class="h-14 rounded-2xl bg-mint"></span></div><div class="mt-4 flex items-end gap-2 h-28"><span class="flex-1 rounded-t-xl bg-mint h-1/3"></span><span class="flex-1 rounded-t-xl bg-em h-1/2"></span><span class="flex-1 rounded-t-xl bg-mint h-2/5"></span><span class="flex-1 rounded-t-xl bg-em h-3/4"></span><span class="flex-1 rounded-t-xl bg-navy h-full"></span><span class="flex-1 rounded-t-xl bg-em h-2/3"></span></div><div class="mt-3 h-2.5 w-2/3 rounded-full bg-navy/20"></div></div>'
 };
 const grid = (arr, cols) => `<div class="mt-6 grid ${cols} gap-5">${arr.map(t => `<div class="card hov deep p-6 flex gap-3">${tick}<p class="font-semibold leading-relaxed">${t}</p></div>`).join('')}</div>`;
@@ -183,7 +169,7 @@ Object.keys(SP).forEach(k => {
 // It reads [data-hx-what], [data-hx-qa], .faq and [data-hx-steps] from the active view, so schema always matches the page.
 })();
 
-/* Custom web development page (/website): hero, quick answers, six niche cards, benefits, process and FAQ for #view-app.
+/* Mobile apps page (/app): hero with a phone mockup, quick answers, six niche cards, benefits, process and FAQ for #view-app.
    Markup and CSS live in index.html (#view-app; every rule is scoped under it and every class carries the ap- prefix).
    Hidden "before" states exist only under html.ap-js, which this script adds after everything is set up, so if anything here
    fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
@@ -241,7 +227,7 @@ Object.keys(SP).forEach(k => {
   }
 })();
 
-/* Custom web development page (/website): hero, quick answers, six niche cards, benefits, process and FAQ for #view-gbp.
+/* Google Business Profile page (/gbp): hero with a Maps profile card, quick answers, six niche cards, benefits, process and FAQ for #view-gbp.
    Markup and CSS live in index.html (#view-gbp; every rule is scoped under it and every class carries the gb- prefix).
    Hidden "before" states exist only under html.gb-js, which this script adds after everything is set up, so if anything here
    fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
@@ -296,5 +282,62 @@ Object.keys(SP).forEach(k => {
     if (visible()) arm();
     var prevOnView = window.onView;
     window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'gbp') arm(); };
+  }
+})();
+
+/* UI/UX design page (/uiux): hero with desktop and phone previews, quick answers, six niche cards, benefits, process and FAQ for #view-uiux.
+   Markup and CSS live in index.html (#view-uiux; every rule is scoped under it and every class carries the ux- prefix).
+   Hidden "before" states exist only under html.ux-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="uiux" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-uiux');
+  if (!root || !root.querySelector('#uxFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'ux-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[
+  ['Do I need UI/UX design if I already have a website?','If visitors leave without calling or enquiring, a design refresh can help. The free audit is a good first step to see what puts people off.'],
+  ['Can you also build the design?','Yes. We can build it as a working website or app, or hand the design to your own developer.'],
+  ['Will it look good on mobile?','Yes. Most customers visit on phones, so we design for the phone screen first and then for larger screens.']
+  ];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#uxFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="uxA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="uxA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#uxFaq .ux-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.ux-q'), o = !q.classList.contains('open');
+      $$('#uxFaq .ux-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.ux-rv,.ux-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('ux-js'); } catch (e) { document.documentElement.classList.remove('ux-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'uiux') arm(); };
   }
 })();

@@ -89,6 +89,10 @@
       var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.au-body p'));
       if (q && a) pairs.push([q, a]);
     });
+    root.querySelectorAll('[data-ux-faq] .ux-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.ux-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
     root.querySelectorAll('[data-gb-faq] .gb-q').forEach(function (f) {
       var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.gb-body p'));
       if (q && a) pairs.push([q, a]);

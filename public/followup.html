@@ -2519,7 +2519,368 @@ html.gb-js #view-gbp .gb-steps::before{transform:none}}
   </div>
 <div id="view-booking" class="hidden"></div>
 <div id="view-dash" class="hidden"></div>
-<div id="view-uiux" class="hidden"></div>
+<div id="view-uiux" class="hidden"><style>
+#view-uiux{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
+#view-uiux *,#view-uiux *::before,#view-uiux *::after{box-sizing:border-box}
+#view-uiux [hidden]{display:none!important}
+#view-uiux a{color:inherit;text-decoration:none}
+#view-uiux button{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit}
+#view-uiux h1,#view-uiux h2,#view-uiux h3{font-family:var(--font)}
+#view-uiux p{margin:0}
+#view-uiux svg{vertical-align:middle}
+#view-uiux .ux-btn{border:2px solid transparent}
+#view-uiux .ux-btn-line{border-color:var(--navy)}
+#view-uiux .ux-btn-em{border-color:transparent}
+#view-uiux .ux-final .ux-btn-line{border-color:rgba(255,255,255,.7)}
+#view-uiux{
+  --navy:#001F5B; --navy2:#0A3A86; --royal:#2150C8; --em:#009A49; --em2:#007D3B; --teal:#0E8FA8;
+  --bg:#F7F9FC; --cream:#FBF9F3; --bg2:#F4F7F5; --card:#FFFFFF; --line:#DCE4EE; --mint:#E4F5EC; --sky:#EAF0FA; --aqua:#E3F4F7;
+  --ink:#001F5B; --body:#44546A; --mute:#667790;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(0,31,91,.05),0 10px 28px rgba(0,31,91,.07);
+  --shadow2:0 2px 4px rgba(0,31,91,.06),0 18px 40px rgba(0,31,91,.13);
+  color-scheme:light}
+#view-uiux *{box-sizing:border-box}
+#view-uiux p{margin:0}
+#view-uiux :focus-visible{outline:3px solid var(--em);outline-offset:3px;border-radius:10px}
+#view-uiux .ux-page{position:relative;overflow:clip;background:linear-gradient(180deg,var(--bg) 0,var(--cream) 26%,var(--bg2) 52%,var(--bg) 78%,var(--cream) 100%)}
+#view-uiux .ux-hex{position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17z M28 64v33M2 79l26-15 26 15' fill='none' stroke='%23001F5B' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%);mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%)}
+#view-uiux .ux-glow{position:absolute;border-radius:50%;pointer-events:none}
+#view-uiux .ux-wrap{position:relative;max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#view-uiux .ux-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view-uiux .ux-toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;z-index:60;transition:transform .4s var(--ease),opacity .3s;max-width:calc(100vw - 32px)}
+#view-uiux .ux-toast.on{opacity:1;transform:translate(-50%,0)}
+#view-uiux h1, #view-uiux h2, #view-uiux h3{color:var(--ink);margin:0;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+#view-uiux h1{font-size:clamp(2rem,4.6vw,3.35rem);font-weight:800}
+#view-uiux h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:800}
+#view-uiux h3{font-size:1.1rem;font-weight:800;line-height:1.28}
+#view-uiux .ux-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--em2)}
+#view-uiux .ux-eyebrow i{width:10px;height:11px;background:var(--em);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-uiux .ux-lead{font-size:1.1rem;line-height:1.7}
+#view-uiux .ux-sec{padding:56px 0}
+#view-uiux .ux-sec-h{max-width:720px;margin:0 auto 30px;text-align:center}
+#view-uiux .ux-sec-h p{margin-top:12px}
+#view-uiux .ux-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:999px;font-weight:800;padding:13px 26px;background:none;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+#view-uiux .ux-btn:hover{transform:translateY(-2px)}
+#view-uiux .ux-btn:active{transform:translateY(0) scale(.97)}
+#view-uiux .ux-btn svg{transition:transform .35s var(--ease)}
+#view-uiux .ux-btn:hover svg{transform:translateX(3px)}
+#view-uiux .ux-btn-em{background:var(--em);color:#fff;box-shadow:0 0 0 5px rgba(0,154,73,.2)}
+#view-uiux .ux-btn-em:hover{background:var(--em2);box-shadow:0 0 0 7px rgba(0,154,73,.22),0 10px 22px rgba(0,31,91,.14)}
+#view-uiux .ux-btn-navy{background:var(--navy);color:#fff}
+#view-uiux .ux-btn-navy:hover{background:var(--navy2);box-shadow:0 10px 22px rgba(0,31,91,.18)}
+#view-uiux .ux-btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+#view-uiux .ux-btn-line:hover{background:var(--navy);color:#fff}
+#view-uiux .ux-crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:20px 0 0;font-size:14px;color:var(--mute)}
+#view-uiux .ux-crumb a{font-weight:600;color:var(--royal)}
+#view-uiux .ux-crumb a:hover{text-decoration:underline}
+#view-uiux .ux-crumb span:last-child{color:var(--navy);font-weight:700}
+#view-uiux .ux-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:34px 0 56px}
+#view-uiux .ux-hero h1{margin:16px 0 18px}
+#view-uiux .ux-hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--em),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+#view-uiux .ux-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#view-uiux .ux-micro{margin-top:14px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
+#view-uiux .ux-micro i{width:8px;height:8px;border-radius:50%;background:var(--em);box-shadow:0 0 0 4px rgba(0,154,73,.18)}
+#view-uiux .ux-trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#view-uiux .ux-trust span{font-size:13px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;transition:transform .3s var(--ease),border-color .3s}
+#view-uiux .ux-trust span:hover{transform:translateY(-2px);border-color:var(--em)}
+#view-uiux .ux-vis{position:relative;min-height:440px;display:grid;place-items:center}
+#view-uiux .ux-dsk{position:relative;width:min(430px,92%);margin-right:60px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow2);overflow:hidden;animation:uxk-floatA 7s var(--ease) infinite alternate}
+#view-uiux .ux-dsk .ux-bar{display:flex;gap:6px;padding:10px 14px;background:var(--sky);border-bottom:1px solid var(--line)}
+#view-uiux .ux-dsk .ux-bar i{width:9px;height:9px;border-radius:50%;background:#B9C6DC}
+#view-uiux .ux-dsk .ux-pg{padding:18px 18px 20px;background:linear-gradient(160deg,#fff,var(--mint) 160%)}
+#view-uiux .ux-dsk .ux-nv{display:flex;justify-content:space-between;align-items:center}
+#view-uiux .ux-dsk .ux-nv b{width:54px;height:9px;border-radius:9px;background:var(--navy)}
+#view-uiux .ux-dsk .ux-nv span{display:flex;gap:8px}
+#view-uiux .ux-dsk .ux-nv span i{width:26px;height:6px;border-radius:6px;background:#C5D2E6}
+#view-uiux .ux-dsk .ux-tag{display:inline-block;margin-top:16px;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--em2);background:var(--mint);border-radius:6px;padding:2px 7px}
+#view-uiux .ux-dsk h4{margin:8px 0 6px;font-size:1.25rem;line-height:1.15;color:var(--navy);font-weight:800}
+#view-uiux .ux-dsk .ux-ln{height:7px;border-radius:7px;background:#D6E0EE;margin-top:7px}
+#view-uiux .ux-dsk .ux-ln.ux-s{width:62%}
+#view-uiux .ux-dsk .ux-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+#view-uiux .ux-dsk .ux-grid s{display:block;height:54px;border-radius:12px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line)}
+#view-uiux .ux-dsk .ux-grid s:nth-child(2){background:linear-gradient(140deg,var(--mint),#fff)}
+#view-uiux .ux-dsk .ux-grid s:nth-child(3){background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-uiux .ux-phn{position:absolute;right:0;bottom:6px;width:150px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:9px;box-shadow:var(--shadow2);animation:uxk-floatB 6s var(--ease) infinite alternate}
+#view-uiux .ux-phn .ux-nt{width:40px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 9px}
+#view-uiux .ux-phn .ux-sc{border-radius:18px;background:linear-gradient(170deg,#fff,var(--sky) 160%);padding:12px 10px}
+#view-uiux .ux-phn h5{margin:0;font-size:.82rem;color:var(--navy);font-weight:800;line-height:1.2}
+#view-uiux .ux-phn .ux-ln{height:6px;border-radius:6px;background:#D6E0EE;margin-top:6px}
+#view-uiux .ux-phn .ux-ln.ux-s{width:60%}
+#view-uiux .ux-phn .ux-ac{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+#view-uiux .ux-phn .ux-ac span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9px;font-weight:800;color:var(--navy)}
+#view-uiux .ux-phn .ux-ac span b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sky);color:var(--royal)}
+#view-uiux .ux-phn .ux-ac span:nth-child(1) b{background:var(--em);color:#fff}
+#view-uiux .ux-phn .ux-ac span:nth-child(2) b{background:var(--mint);color:var(--em2)}
+#view-uiux .ux-chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 13px;box-shadow:var(--shadow);font-size:12.5px;font-weight:800;color:var(--navy)}
+#view-uiux .ux-chip i{display:grid;place-items:center;width:26px;height:26px;border-radius:9px;background:var(--mint);color:var(--em2);font-style:normal}
+#view-uiux .ux-chip.ux-c1{left:0;top:0;animation:uxk-floatB 5.5s var(--ease) infinite alternate}
+#view-uiux .ux-chip.ux-c2{right:8%;top:6px;animation:uxk-floatA 6.5s var(--ease) infinite alternate}
+#view-uiux .ux-chip.ux-c2 i{background:var(--aqua);color:var(--teal)}
+@keyframes uxk-floatA{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+@keyframes uxk-floatB{from{transform:translateY(0)}to{transform:translateY(-9px)}}
+#view-uiux .ux-what{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+#view-uiux .ux-what.ux-one{grid-template-columns:1fr;max-width:780px;margin:0 auto;text-align:center}
+#view-uiux .ux-panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+#view-uiux .ux-panel h3{margin-bottom:14px}
+#view-uiux .ux-cities{display:flex;flex-wrap:wrap;gap:9px}
+#view-uiux .ux-cities li{list-style:none;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:12px;padding:9px 14px;transition:transform .3s var(--ease),background .3s}
+#view-uiux .ux-cities li:hover{transform:translateY(-3px);background:var(--mint)}
+#view-uiux .ux-cities li small{font-weight:600;color:var(--mute);font-size:12.5px}
+#view-uiux .ux-cities{margin:0;padding:0}
+#view-uiux .ux-what p+p{margin-top:12px}
+#view-uiux .ux-qa{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-uiux .ux-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+#view-uiux .ux-card:hover{transform:translateY(-6px);box-shadow:var(--shadow2);border-color:#BFD0E6}
+#view-uiux .ux-card .ux-n{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--mint);color:var(--em2);font-weight:800;margin-bottom:14px;transition:transform .4s var(--ease)}
+#view-uiux .ux-card:hover .ux-n{transform:rotate(-8deg) scale(1.08)}
+#view-uiux .ux-qa .ux-card:nth-child(2) .ux-n{background:var(--sky);color:var(--royal)}
+#view-uiux .ux-qa .ux-card:nth-child(3) .ux-n{background:var(--aqua);color:var(--teal)}
+#view-uiux .ux-qa .ux-card:nth-child(4) .ux-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-uiux .ux-card h3{font-size:1rem;margin-bottom:8px}
+#view-uiux .ux-card p{font-size:14.5px;line-height:1.6}
+#view-uiux .ux-card a.in{color:var(--royal);font-weight:700;border-bottom:1px solid rgba(33,80,200,.3)}
+#view-uiux .ux-types{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#view-uiux .ux-type{display:flex;flex-direction:column}
+#view-uiux .ux-type .ux-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;margin-bottom:16px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line);color:var(--royal);transition:transform .4s var(--ease)}
+#view-uiux .ux-type:hover .ux-ic{transform:translateY(-3px) scale(1.06)}
+#view-uiux .ux-type:nth-child(2) .ux-ic, #view-uiux .ux-type:nth-child(5) .ux-ic{color:var(--em2);background:linear-gradient(140deg,var(--mint),#fff)}
+#view-uiux .ux-type:nth-child(3) .ux-ic, #view-uiux .ux-type:nth-child(6) .ux-ic{color:var(--teal);background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-uiux .ux-type .ux-ts{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--em2);margin:6px 0 10px;text-transform:uppercase}
+#view-uiux .ux-type p:not(.ux-ts){font-size:14.5px;line-height:1.65;margin-bottom:18px}
+#view-uiux .ux-type .ux-more{margin-top:auto;align-self:flex-start;font-weight:800;font-size:14px;color:var(--royal);display:inline-flex;gap:7px;align-items:center;border:2px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff;transition:transform .35s var(--ease),background .25s,color .25s,border-color .25s}
+#view-uiux .ux-type .ux-more:hover{transform:translateY(-2px);background:var(--royal);color:#fff;border-color:var(--royal)}
+#view-uiux .ux-type .ux-more svg{transition:transform .35s var(--ease)}
+#view-uiux .ux-type .ux-more:hover svg{transform:translateX(4px)}
+#view-uiux .ux-get{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+#view-uiux .ux-who{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#E6EEFB;border-radius:24px;padding:30px;position:relative;overflow:hidden}
+#view-uiux .ux-who::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(14,143,168,.45),transparent 70%)}
+#view-uiux .ux-who h3{color:#fff;margin-bottom:14px;position:relative}
+#view-uiux .ux-who ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;position:relative}
+#view-uiux .ux-who li{display:flex;gap:10px;font-weight:600}
+#view-uiux .ux-who li::before{content:"";flex:none;margin-top:8px;width:8px;height:8px;background:#5FD39A;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-uiux .ux-ben{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-uiux .ux-ben .ux-card{text-align:center}
+#view-uiux .ux-ben .ux-card .ux-n{margin-left:auto;margin-right:auto}
+#view-uiux .ux-ben .ux-card:nth-child(2) .ux-n{background:var(--sky);color:var(--royal)}
+#view-uiux .ux-ben .ux-card:nth-child(3) .ux-n{background:var(--aqua);color:var(--teal)}
+#view-uiux .ux-ben .ux-card:nth-child(4) .ux-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-uiux .ux-ben .ux-note{grid-column:1/-1;text-align:center;font-size:13.5px;color:var(--mute);max-width:720px;margin:6px auto 0}
+#view-uiux .ux-ben .ux-card{padding:20px}
+#view-uiux .ux-ben .ux-card h3{font-size:.98rem}
+#view-uiux .ux-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+#view-uiux .ux-steps::before{content:"";position:absolute;left:12%;right:12%;top:34px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--em),var(--teal),var(--royal));transform-origin:left;transform:scaleX(1);opacity:.35}
+html.ux-js #view-uiux .ux-steps::before{transform:scaleX(0);transition:transform 1.4s var(--ease) .2s}
+html.ux-js #view-uiux .ux-steps.in::before{transform:scaleX(1)}
+#view-uiux .ux-step{position:relative;text-align:center;padding:22px 20px 24px}
+#view-uiux .ux-step .ux-num{position:relative;display:grid;place-items:center;width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:#fff;border:3px solid var(--em);color:var(--navy);font-size:1.5rem;font-weight:800;box-shadow:0 0 0 6px rgba(0,154,73,.12);transition:transform .45s var(--ease)}
+#view-uiux .ux-step:hover .ux-num{transform:scale(1.08) rotate(-6deg)}
+#view-uiux .ux-step:nth-child(2) .ux-num{border-color:var(--teal);box-shadow:0 0 0 6px rgba(14,143,168,.12)}
+#view-uiux .ux-step:nth-child(3) .ux-num{border-color:var(--royal);box-shadow:0 0 0 6px rgba(33,80,200,.12)}
+#view-uiux .ux-step p{font-size:14.5px;margin-top:8px}
+#view-uiux .ux-faq{display:grid;gap:12px;max-width:860px;margin:0 auto}
+#view-uiux .ux-q{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:clip;transition:border-color .3s,box-shadow .35s var(--ease)}
+#view-uiux .ux-q:hover{border-color:#BFD0E6}
+#view-uiux .ux-q.open{border-color:var(--em);box-shadow:var(--shadow)}
+#view-uiux .ux-q button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:0;padding:17px 20px;font-weight:800;color:var(--navy);font-size:1rem}
+#view-uiux .ux-q .ux-pm{flex:none;position:relative;width:28px;height:28px;border-radius:50%;background:var(--sky);transition:background .3s,transform .45s var(--ease)}
+#view-uiux .ux-q .ux-pm::before, #view-uiux .ux-q .ux-pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;border-radius:2px;background:var(--navy);transition:transform .45s var(--ease)}
+#view-uiux .ux-q .ux-pm::after{transform:rotate(90deg)}
+#view-uiux .ux-q.open .ux-pm{background:var(--mint);transform:rotate(180deg)}
+#view-uiux .ux-q.open .ux-pm::after{transform:rotate(0)}
+#view-uiux .ux-q .ux-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+#view-uiux .ux-q.open .ux-body{grid-template-rows:1fr}
+#view-uiux .ux-q .ux-body>div{overflow:hidden;min-height:0}
+#view-uiux .ux-q .ux-body p{padding:0 20px 18px;opacity:0;transform:translateY(-6px);transition:opacity .35s var(--ease),transform .5s var(--ease)}
+#view-uiux .ux-q.open .ux-body p{opacity:1;transform:none;transition-delay:.08s}
+#view-uiux .ux-also{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#view-uiux .ux-also a.ux-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+#view-uiux .ux-also .ux-ic2{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--sky);color:var(--royal);margin-bottom:4px;transition:transform .4s var(--ease)}
+#view-uiux .ux-also a.ux-card:hover .ux-ic2{transform:translateY(-3px) scale(1.06)}
+#view-uiux .ux-also a.ux-card:nth-child(2) .ux-ic2{background:var(--mint);color:var(--em2)}
+#view-uiux .ux-also a.ux-card:nth-child(3) .ux-ic2{background:var(--aqua);color:var(--teal)}
+#view-uiux .ux-also a.ux-card b{color:var(--navy);font-size:1.05rem;font-weight:800;display:block;text-wrap:balance}
+#view-uiux .ux-also a.ux-card b svg{display:inline-block;margin-left:6px;vertical-align:-3px}
+#view-uiux .ux-also a.ux-card svg{flex:none;transition:transform .35s var(--ease);color:var(--em2)}
+#view-uiux .ux-also a.ux-card:hover svg{transform:translateX(5px)}
+#view-uiux .ux-also a.ux-card span{font-size:14.5px}
+#view-uiux .ux-final{margin:12px 0 64px;border-radius:28px;padding:44px 32px;background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#0B5E7E);color:#DCE8FA;display:flex;flex-direction:column;gap:22px;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+#view-uiux .ux-final::after{content:"";position:absolute;left:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(0,154,73,.4),transparent 70%)}
+#view-uiux .ux-final h2{color:#fff;max-width:620px;position:relative}
+#view-uiux .ux-final .ux-ctas{margin:0;position:relative;justify-content:center}
+#view-uiux .ux-final .ux-btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+#view-uiux .ux-final .ux-btn-line:hover{background:#fff;color:var(--navy)}
+#view-uiux .ux-final .ux-contact{width:100%;font-size:14px;position:relative}
+#view-uiux .ux-final .ux-contact a{font-weight:800;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+html.ux-js #view-uiux .ux-rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
+html.ux-js #view-uiux .ux-rv.in{opacity:1;transform:none}
+html.ux-js #view-uiux .ux-card.ux-rv.in{transition:opacity .8s var(--ease),transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+@media (max-width:980px){#view-uiux .ux-types{grid-template-columns:1fr 1fr}
+#view-uiux .ux-qa{grid-template-columns:1fr 1fr}
+#view-uiux .ux-hero, #view-uiux .ux-what, #view-uiux .ux-get{grid-template-columns:1fr}
+#view-uiux .ux-vis{max-width:520px;margin:0 auto;width:100%}
+#view-uiux .ux-also{grid-template-columns:1fr}
+#view-uiux .ux-steps{grid-template-columns:1fr}
+#view-uiux .ux-steps::before{display:none}}
+@media (max-width:980px){#view-uiux .ux-ben{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){#view-uiux .ux-types{grid-template-columns:1fr}}
+@media (max-width:560px){#view-uiux .ux-qa, #view-uiux .ux-ben{grid-template-columns:1fr}
+#view-uiux .ux-chip.ux-c2{display:none}
+#view-uiux .ux-dsk{margin-right:34px}
+#view-uiux .ux-phn{width:128px}
+#view-uiux .ux-sec{padding:42px 0}
+#view-uiux .ux-final{padding:28px 22px}
+#view-uiux .ux-chip.ux-c1{left:0}
+#view-uiux .ux-ctas .ux-btn{width:100%}}
+@media (prefers-reduced-motion:reduce){#view-uiux *, #view-uiux *::before, #view-uiux *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+html.ux-js #view-uiux .ux-rv{opacity:1;transform:none}
+html.ux-js #view-uiux .ux-steps::before{transform:none}}
+@media print{
+  #view-uiux .ux-hex,#view-uiux .ux-glow,#view-uiux .ux-vis{display:none!important}
+  html.ux-js #view-uiux .ux-rv{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  #view-uiux .ux-card,#view-uiux .ux-q,#view-uiux .ux-step{break-inside:avoid;box-shadow:none!important}
+  #view-uiux .ux-q .ux-body{grid-template-rows:1fr!important}
+}
+</style>
+<div class="ux-page"><div class="ux-hex" aria-hidden="true"></div><div class="ux-glow" aria-hidden="true" style="width:440px;height:440px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(0,154,73,.18),transparent 70%)"></div><div class="ux-glow" aria-hidden="true" style="width:380px;height:380px;left:-150px;top:900px;background:radial-gradient(circle,rgba(14,143,168,.14),transparent 70%)"></div>
+<div class="ux-wrap">
+    <nav class="ux-crumb" aria-label="Breadcrumb"><a href="/" data-go="home">Home</a><span aria-hidden="true">/</span><a href="/services" data-go="services">Services</a><span aria-hidden="true">/</span><span>UI/UX Design</span></nav>
+
+    <section class="ux-hero" aria-labelledby="uxH1">
+      <div>
+        <span class="ux-eyebrow"><i></i>UI/UX design · Pali, Rajasthan</span>
+        <h1 id="uxH1">Clean, easy-to-use website and app design that <em>turns visitors</em> into customers.</h1>
+        <p class="ux-lead">Good design helps people understand what you offer in seconds and tap the right button: call, book, order or enquire.</p>
+        <div class="ux-ctas">
+          <button type="button"  class="ux-btn ux-btn-em" data-pick="uiux">Get a quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <p class="ux-micro"><i></i>Free to ask. We reply within 1 working day.</p>
+      </div>
+      <div class="ux-vis" aria-hidden="true" data-notr>
+        <div class="ux-dsk">
+          <div class="ux-bar"><i></i><i></i><i></i></div>
+          <div class="ux-pg">
+            <div class="ux-nv"><b></b><span><i></i><i></i><i></i></span></div>
+            <span class="ux-tag">HEADING</span>
+            <h4>Care you can trust, close to home.</h4>
+            <div class="ux-ln"></div><div class="ux-ln ux-s"></div>
+            <div class="ux-grid"><s></s><s></s><s></s></div>
+          </div>
+        </div>
+        <div class="ux-phn">
+          <div class="ux-nt"></div>
+          <div class="ux-sc">
+            <h5>Book a visit in one tap</h5>
+            <div class="ux-ln"></div><div class="ux-ln ux-s"></div>
+            <div class="ux-ac"><span><b><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></b>Call</span><span><b><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg></b>Chat</span><span><b><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 11h16"/></svg></b>Book</span></div>
+          </div>
+        </div>
+        <div class="ux-chip ux-c1"><i>&#10003;</i>Easy to tap</div>
+        <div class="ux-chip ux-c2"><i>Aa</i>Readable text</div>
+      </div>
+    </section>
+
+    <section class="ux-sec" aria-labelledby="uxWhatH" style="padding-top:20px">
+      <div class="ux-what ux-one">
+        <div class="ux-rv">
+          <span class="ux-eyebrow"><i></i>What it is</span>
+          <h2 id="uxWhatH" style="margin:12px 0 14px">Design people understand in seconds.</h2>
+          <p data-hx-what>UI is how your website or app looks: colours, fonts and layout. UX is how easy it feels to use: simple navigation, clear buttons and short forms. Horex IT Solutions designs phone-first layouts, with Hindi and English options if you want them, and tap-friendly call and WhatsApp buttons, so visitors grasp your offer in seconds.</p>
+          <p>We work remotely with businesses across Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar and anywhere in India.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ux-sec" aria-labelledby="uxQaH">
+      <div class="ux-sec-h ux-rv"><span class="ux-eyebrow"><i></i>Quick answers</span><h2 id="uxQaH" style="margin-top:12px">The four things people ask first.</h2></div>
+      <div class="ux-qa" data-hx-qa>
+        <div class="ux-card ux-rv"><div class="ux-n">1</div><h3 data-q>What does UI/UX design mean?</h3><p data-a>UI is how it looks: colours, fonts and layout. UX is how easy it feels: finding information, tapping buttons and filling forms. Together they decide whether visitors call, book or buy instead of leaving.</p></div>
+        <div class="ux-card ux-rv" style="--i:1"><div class="ux-n">2</div><h3 data-q>How long does UI/UX design take?</h3><p data-a>The main pages of a small business website usually take 1 to 2 weeks after you share content and a logo. Bigger app flows take longer. You give feedback before anything is built.</p></div>
+        <div class="ux-card ux-rv" style="--i:2"><div class="ux-n">3</div><h3 data-q>What affects the cost of UI/UX design?</h3><p data-a>The number of pages or screens, whether you have a logo and brand colours, revision rounds, and whether the full build is included. You get the price in writing first.</p></div>
+        <div class="ux-card ux-rv" style="--i:3"><div class="ux-n">4</div><h3 data-q>How do I start?</h3><p data-a>Send your business details, logo, photos and a few sites or apps you like, on the quote form or WhatsApp <a class="in" href="tel:+919414122762">+91 9414122762</a>. Or see our style first with a <a class="in" href="/demo" data-go="demo">free demo website</a>. We reply within 1 working day.</p></div>
+      </div>
+    </section>
+
+    <section class="ux-sec" aria-labelledby="uxTypesH">
+      <div class="ux-sec-h ux-rv"><span class="ux-eyebrow"><i></i>UI/UX we design</span><h2 id="uxTypesH" style="margin-top:12px">UI/UX we design for every business and niche.</h2><p>Whether you run a business in Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar or anywhere in India, we design around how your customers read, tap and decide on their phones.</p></div>
+      <div class="ux-types">
+        <article class="ux-card ux-type ux-rv"><div class="ux-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M9 20v-6h6v6"/></svg></div>
+          <h3>Shops, Showrooms &amp; Retail</h3>
+          <p class="ux-ts">Clear categories and enquiry paths.</p>
+          <p>Buyers judge trust and product clarity fast on mobile. Clear categories, pricing or enquiry paths and call or WhatsApp buttons turn browsing into store visits and orders.</p>
+          <button type="button" class="ux-more" data-pick="uiux">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ux-card ux-type ux-rv" style="--i:1"><div class="ux-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></div>
+          <h3>Clinics, Doctors &amp; Healthcare</h3>
+          <p class="ux-ts">Doctor info, timings and appointment steps.</p>
+          <p>Hurried or worried patients look for doctor details, timings and appointment steps immediately. Simple mobile flows cut confusion and missed calls.</p>
+          <button type="button" class="ux-more" data-pick="uiux">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ux-card ux-type ux-rv" style="--i:2"><div class="ux-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+          <h3>Schools, Colleges &amp; Coaching Institutes</h3>
+          <p class="ux-ts">Courses, batches and fees, easy to find.</p>
+          <p>Parents and students compare courses, batches and fees on their phones. Structured layouts make the key answers easy to find and boost admission enquiries.</p>
+          <button type="button" class="ux-more" data-pick="uiux">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ux-card ux-type ux-rv"><div class="ux-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6"/></svg></div>
+          <h3>Hotels, Cafes &amp; Hospitality</h3>
+          <p class="ux-ts">Visual appeal and effortless enquiry.</p>
+          <p>Visual appeal and effortless booking or enquiry actions matter most. Clean galleries and direct contact options help convert visitors without friction.</p>
+          <button type="button" class="ux-more" data-pick="uiux">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ux-card ux-type ux-rv" style="--i:1"><div class="ux-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
+          <h3>Service Providers &amp; Local Professionals</h3>
+          <p class="ux-ts">Clear services, proof and next steps.</p>
+          <p>Clear service breakdowns, proof and obvious next steps help visitors pick you quickly over slower or cluttered competitors.</p>
+          <button type="button" class="ux-more" data-pick="uiux">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="ux-card ux-type ux-rv" style="--i:2"><div class="ux-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+          <h3>Startups, Apps &amp; Digital Products</h3>
+          <p class="ux-ts">Intuitive screens and tested journeys.</p>
+          <p>Early users abandon confusing flows fast. Intuitive screens, clear hierarchy and tested user journeys help you validate the idea and grow adoption.</p>
+          <button type="button" class="ux-more" data-pick="uiux">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+      </div>
+    </section>
+
+    <section class="ux-sec" aria-labelledby="uxGetH">
+      <div class="ux-sec-h ux-rv"><span class="ux-eyebrow"><i></i>What you get</span><h2 id="uxGetH" style="margin-top:12px">What you get</h2><p>Everything included in your design scope to move cleanly into build.</p></div>
+      <div class="ux-ben">
+        <div class="ux-card ux-rv"><div class="ux-n">1</div><h3>Clear page layouts</h3><p>Clean layouts that explain your offer in seconds.</p></div>
+        <div class="ux-card ux-rv" style="--i:1"><div class="ux-n">2</div><h3>Mobile-first screens</h3><p>Easy menus and clear call, WhatsApp and enquiry buttons.</p></div>
+        <div class="ux-card ux-rv" style="--i:2"><div class="ux-n">3</div><h3>Matched to your brand</h3><p>Colours, fonts and logo placement that fit your brand.</p></div>
+        <div class="ux-card ux-rv" style="--i:3"><div class="ux-n">4</div><h3>Ready for build handover</h3><p>A finished design handed over, ready to be built.</p></div>
+      </div>
+    </section>
+
+    <section class="ux-sec" aria-labelledby="uxProcH">
+      <div class="ux-sec-h ux-rv"><span class="ux-eyebrow"><i></i>How it works</span><h2 id="uxProcH" style="margin-top:12px">Three simple steps from brief to finished design.</h2></div>
+      <div class="ux-steps" id="uxSteps" data-hx-steps>
+        <div class="ux-step ux-rv"><div class="ux-num">1</div><h3 data-step>Share your brief</h3><p>Tell us about your business, your customers, and websites or apps you like.</p></div>
+        <div class="ux-step ux-rv" style="--i:1"><div class="ux-num">2</div><h3 data-step>We design for review</h3><p>We design the key pages or screens for your review.</p></div>
+        <div class="ux-step ux-rv" style="--i:2"><div class="ux-num">3</div><h3 data-step>Refine and hand over</h3><p>We refine the design with your feedback and hand over a design ready to build. Everything runs remotely, across Rajasthan and India.</p></div>
+      </div>
+    </section>
+
+    <section class="ux-sec" aria-labelledby="uxFaqH">
+      <div class="ux-sec-h ux-rv"><span class="ux-eyebrow"><i></i>FAQ</span><h2 id="uxFaqH" style="margin-top:12px">Frequently asked questions.</h2></div>
+      <div class="ux-faq" id="uxFaq" data-ux-faq></div>
+    </section>
+
+    <section class="ux-sec" aria-labelledby="uxAlsoH" style="padding-bottom:20px">
+      <div class="ux-sec-h ux-rv"><span class="ux-eyebrow"><i></i>You may also need</span><h2 id="uxAlsoH" style="margin-top:12px">Pair your design with these.</h2></div>
+      <div class="ux-also">
+        <a class="ux-card ux-rv" href="/website" data-go="website"><div class="ux-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div><b>Custom Business Websites <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>A fast website that builds trust and brings enquiries.</span></a>
+        <a class="ux-card ux-rv" style="--i:1" href="/app" data-go="app"><div class="ux-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><b>Mobile Apps <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Android and iPhone apps for customers who come back often.</span></a>
+        <a class="ux-card ux-rv" style="--i:2" href="/services" data-go="services"><div class="ux-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div><b>View All Services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>See everything Horex builds for growing businesses.</span></a>
+      </div>
+    </section>
+
+    <section class="ux-final ux-rv" aria-labelledby="uxFinH">
+      <h2 id="uxFinH">Ready for a design that makes action effortless?</h2>
+      <div class="ux-ctas"><button type="button"  class="ux-btn ux-btn-em" data-pick="uiux">Get a quote</button></div>
+      <p class="ux-contact">Or call / WhatsApp <a href="tel:+919414122762">+91 9414122762</a>. Free to ask. We reply within 1 working day.</p>
+    </section>
+  </div>
+</div>
+</div>
 <div id="view-terms" class="hidden"></div>
 <div id="view-privacy" class="hidden"></div>
 <div id="view-refunds" class="hidden"></div>
