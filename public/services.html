@@ -3296,7 +3296,445 @@ html.mt-js #view-meta .mt-steps::before{transform:none}}
   </div>
 </div>
 </div>
-<div id="view-social" class="hidden"></div>
+<div id="view-social" class="hidden"><style>
+#view-social{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
+#view-social *,#view-social *::before,#view-social *::after{box-sizing:border-box}
+#view-social [hidden]{display:none!important}
+#view-social a{color:inherit;text-decoration:none}
+#view-social button{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit}
+#view-social h1,#view-social h2,#view-social h3{font-family:var(--font)}
+#view-social p{margin:0}
+#view-social svg{vertical-align:middle}
+#view-social .so-btn{border:2px solid transparent}
+#view-social .so-btn-line{border-color:var(--navy)}
+#view-social .so-btn-em{border-color:transparent}
+#view-social .so-final .so-btn-line{border-color:rgba(255,255,255,.7)}
+#view-social{
+  --navy:#001F5B; --navy2:#0A3A86; --royal:#2150C8; --em:#009A49; --em2:#007D3B; --teal:#0E8FA8;
+  --bg:#F7F9FC; --cream:#FBF9F3; --bg2:#F4F7F5; --card:#FFFFFF; --line:#DCE4EE; --mint:#E4F5EC; --sky:#EAF0FA; --aqua:#E3F4F7;
+  --ink:#001F5B; --body:#44546A; --mute:#667790;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(0,31,91,.05),0 10px 28px rgba(0,31,91,.07);
+  --shadow2:0 2px 4px rgba(0,31,91,.06),0 18px 40px rgba(0,31,91,.13);
+  color-scheme:light}
+#view-social *{box-sizing:border-box}
+#view-social p{margin:0}
+#view-social :focus-visible{outline:3px solid var(--em);outline-offset:3px;border-radius:10px}
+#view-social .so-page{position:relative;overflow:clip;background:linear-gradient(180deg,var(--bg) 0,var(--cream) 26%,var(--bg2) 52%,var(--bg) 78%,var(--cream) 100%)}
+#view-social .so-hex{position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17z M28 64v33M2 79l26-15 26 15' fill='none' stroke='%23001F5B' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%);mask-image:linear-gradient(180deg,#fff 0,#fff 18%,transparent 48%)}
+#view-social .so-glow{position:absolute;border-radius:50%;pointer-events:none}
+#view-social .so-wrap{position:relative;max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#view-social .so-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view-social .so-toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;z-index:60;transition:transform .4s var(--ease),opacity .3s;max-width:calc(100vw - 32px)}
+#view-social .so-toast.on{opacity:1;transform:translate(-50%,0)}
+#view-social h1, #view-social h2, #view-social h3{color:var(--ink);margin:0;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+#view-social h1{font-size:clamp(2rem,4.6vw,3.35rem);font-weight:800}
+#view-social h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:800}
+#view-social h3{font-size:1.1rem;font-weight:800;line-height:1.28}
+#view-social .so-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--em2)}
+#view-social .so-eyebrow i{width:10px;height:11px;background:var(--em);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-social .so-lead{font-size:1.1rem;line-height:1.7}
+#view-social .so-sec{padding:56px 0}
+#view-social .so-sec-h{max-width:720px;margin:0 auto 30px;text-align:center}
+#view-social .so-sec-h p{margin-top:12px}
+#view-social .so-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:999px;font-weight:800;padding:13px 26px;background:none;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+#view-social .so-btn:hover{transform:translateY(-2px)}
+#view-social .so-btn:active{transform:translateY(0) scale(.97)}
+#view-social .so-btn svg{transition:transform .35s var(--ease)}
+#view-social .so-btn:hover svg{transform:translateX(3px)}
+#view-social .so-btn-em{background:var(--em);color:#fff;box-shadow:0 0 0 5px rgba(0,154,73,.2)}
+#view-social .so-btn-em:hover{background:var(--em2);box-shadow:0 0 0 7px rgba(0,154,73,.22),0 10px 22px rgba(0,31,91,.14)}
+#view-social .so-btn-navy{background:var(--navy);color:#fff}
+#view-social .so-btn-navy:hover{background:var(--navy2);box-shadow:0 10px 22px rgba(0,31,91,.18)}
+#view-social .so-btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+#view-social .so-btn-line:hover{background:var(--navy);color:#fff}
+#view-social .so-crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:20px 0 0;font-size:14px;color:var(--mute)}
+#view-social .so-crumb a{font-weight:600;color:var(--royal)}
+#view-social .so-crumb a:hover{text-decoration:underline}
+#view-social .so-crumb span:last-child{color:var(--navy);font-weight:700}
+#view-social .so-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:34px 0 56px}
+#view-social .so-hero h1{margin:16px 0 18px}
+#view-social .so-hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--em),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+#view-social .so-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#view-social .so-micro{margin-top:14px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}
+#view-social .so-micro i{width:8px;height:8px;border-radius:50%;background:var(--em);box-shadow:0 0 0 4px rgba(0,154,73,.18)}
+#view-social .so-trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#view-social .so-trust span{font-size:13px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;transition:transform .3s var(--ease),border-color .3s}
+#view-social .so-trust span:hover{transform:translateY(-2px);border-color:var(--em)}
+#view-social .so-vis{position:relative;min-height:440px;display:grid;place-items:center}
+#view-social .so-dsk{position:relative;width:min(430px,92%);margin-right:60px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow2);overflow:hidden;animation:sok-floatA 7s var(--ease) infinite alternate}
+#view-social .so-dsk .so-bar{display:flex;gap:6px;padding:10px 14px;background:var(--sky);border-bottom:1px solid var(--line)}
+#view-social .so-dsk .so-bar i{width:9px;height:9px;border-radius:50%;background:#B9C6DC}
+#view-social .so-dsk .so-pg{padding:18px 18px 20px;background:linear-gradient(160deg,#fff,var(--mint) 160%)}
+#view-social .so-dsk .so-nv{display:flex;justify-content:space-between;align-items:center}
+#view-social .so-dsk .so-nv b{width:54px;height:9px;border-radius:9px;background:var(--navy)}
+#view-social .so-dsk .so-nv span{display:flex;gap:8px}
+#view-social .so-dsk .so-nv span i{width:26px;height:6px;border-radius:6px;background:#C5D2E6}
+#view-social .so-dsk .so-tag{display:inline-block;margin-top:16px;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--em2);background:var(--mint);border-radius:6px;padding:2px 7px}
+#view-social .so-dsk h4{margin:8px 0 6px;font-size:1.25rem;line-height:1.15;color:var(--navy);font-weight:800}
+#view-social .so-dsk .so-ln{height:7px;border-radius:7px;background:#D6E0EE;margin-top:7px}
+#view-social .so-dsk .so-ln.so-s{width:62%}
+#view-social .so-dsk .so-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+#view-social .so-dsk .so-grid s{display:block;height:54px;border-radius:12px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line)}
+#view-social .so-dsk .so-grid s:nth-child(2){background:linear-gradient(140deg,var(--mint),#fff)}
+#view-social .so-dsk .so-grid s:nth-child(3){background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-social .so-phn{position:absolute;right:0;bottom:6px;width:150px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:9px;box-shadow:var(--shadow2);animation:sok-floatB 6s var(--ease) infinite alternate}
+#view-social .so-phn .so-nt{width:40px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 9px}
+#view-social .so-phn .so-sc{border-radius:18px;background:linear-gradient(170deg,#fff,var(--sky) 160%);padding:12px 10px}
+#view-social .so-phn h5{margin:0;font-size:.82rem;color:var(--navy);font-weight:800;line-height:1.2}
+#view-social .so-phn .so-ln{height:6px;border-radius:6px;background:#D6E0EE;margin-top:6px}
+#view-social .so-phn .so-ln.so-s{width:60%}
+#view-social .so-phn .so-ac{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+#view-social .so-phn .so-ac span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9px;font-weight:800;color:var(--navy)}
+#view-social .so-phn .so-ac span b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sky);color:var(--royal)}
+#view-social .so-phn .so-ac span:nth-child(1) b{background:var(--em);color:#fff}
+#view-social .so-phn .so-ac span:nth-child(2) b{background:var(--mint);color:var(--em2)}
+#view-social .so-chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 13px;box-shadow:var(--shadow);font-size:12.5px;font-weight:800;color:var(--navy)}
+#view-social .so-chip i{display:grid;place-items:center;width:26px;height:26px;border-radius:9px;background:var(--mint);color:var(--em2);font-style:normal}
+#view-social .so-chip.so-c1{left:0;top:0;animation:sok-floatB 5.5s var(--ease) infinite alternate}
+#view-social .so-chip.so-c2{right:8%;top:6px;animation:sok-floatA 6.5s var(--ease) infinite alternate}
+#view-social .so-chip.so-c2 i{background:var(--aqua);color:var(--teal)}
+@keyframes sok-floatA{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+@keyframes sok-floatB{from{transform:translateY(0)}to{transform:translateY(-9px)}}
+#view-social .so-what{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+#view-social .so-what.so-one{grid-template-columns:1fr;max-width:780px;margin:0 auto;text-align:center}
+#view-social .so-panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+#view-social .so-panel h3{margin-bottom:14px}
+#view-social .so-cities{display:flex;flex-wrap:wrap;gap:9px}
+#view-social .so-cities li{list-style:none;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:12px;padding:9px 14px;transition:transform .3s var(--ease),background .3s}
+#view-social .so-cities li:hover{transform:translateY(-3px);background:var(--mint)}
+#view-social .so-cities li small{font-weight:600;color:var(--mute);font-size:12.5px}
+#view-social .so-cities{margin:0;padding:0}
+#view-social .so-what p+p{margin-top:12px}
+#view-social .so-qa{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-social .so-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+#view-social .so-card:hover{transform:translateY(-6px);box-shadow:var(--shadow2);border-color:#BFD0E6}
+#view-social .so-card .so-n{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--mint);color:var(--em2);font-weight:800;margin-bottom:14px;transition:transform .4s var(--ease)}
+#view-social .so-card:hover .so-n{transform:rotate(-8deg) scale(1.08)}
+#view-social .so-qa .so-card:nth-child(2) .so-n{background:var(--sky);color:var(--royal)}
+#view-social .so-qa .so-card:nth-child(3) .so-n{background:var(--aqua);color:var(--teal)}
+#view-social .so-qa .so-card:nth-child(4) .so-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-social .so-card h3{font-size:1rem;margin-bottom:8px}
+#view-social .so-card p{font-size:14.5px;line-height:1.6}
+#view-social .so-card a.in{color:var(--royal);font-weight:700;border-bottom:1px solid rgba(33,80,200,.3)}
+#view-social .so-types{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#view-social .so-type{display:flex;flex-direction:column}
+#view-social .so-type .so-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;margin-bottom:16px;background:linear-gradient(140deg,var(--sky),#fff);border:1px solid var(--line);color:var(--royal);transition:transform .4s var(--ease)}
+#view-social .so-type:hover .so-ic{transform:translateY(-3px) scale(1.06)}
+#view-social .so-type:nth-child(2) .so-ic, #view-social .so-type:nth-child(5) .so-ic{color:var(--em2);background:linear-gradient(140deg,var(--mint),#fff)}
+#view-social .so-type:nth-child(3) .so-ic, #view-social .so-type:nth-child(6) .so-ic{color:var(--teal);background:linear-gradient(140deg,var(--aqua),#fff)}
+#view-social .so-type .so-ts{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--em2);margin:6px 0 10px;text-transform:uppercase}
+#view-social .so-type p:not(.so-ts){font-size:14.5px;line-height:1.65;margin-bottom:18px}
+#view-social .so-type .so-more{margin-top:auto;align-self:flex-start;font-weight:800;font-size:14px;color:var(--royal);display:inline-flex;gap:7px;align-items:center;border:2px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff;transition:transform .35s var(--ease),background .25s,color .25s,border-color .25s}
+#view-social .so-type .so-more:hover{transform:translateY(-2px);background:var(--royal);color:#fff;border-color:var(--royal)}
+#view-social .so-type .so-more svg{transition:transform .35s var(--ease)}
+#view-social .so-type .so-more:hover svg{transform:translateX(4px)}
+#view-social .so-get{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+#view-social .so-who{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#E6EEFB;border-radius:24px;padding:30px;position:relative;overflow:hidden}
+#view-social .so-who::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(14,143,168,.45),transparent 70%)}
+#view-social .so-who h3{color:#fff;margin-bottom:14px;position:relative}
+#view-social .so-who ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;position:relative}
+#view-social .so-who li{display:flex;gap:10px;font-weight:600}
+#view-social .so-who li::before{content:"";flex:none;margin-top:8px;width:8px;height:8px;background:#5FD39A;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#view-social .so-ben{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#view-social .so-ben .so-card{text-align:center}
+#view-social .so-ben .so-card .so-n{margin-left:auto;margin-right:auto}
+#view-social .so-ben .so-card:nth-child(2) .so-n{background:var(--sky);color:var(--royal)}
+#view-social .so-ben .so-card:nth-child(3) .so-n{background:var(--aqua);color:var(--teal)}
+#view-social .so-ben .so-card:nth-child(4) .so-n{background:var(--cream);color:var(--navy);border:1px solid var(--line)}
+#view-social .so-ben .so-note{grid-column:1/-1;text-align:center;font-size:13.5px;color:var(--mute);max-width:720px;margin:6px auto 0}
+#view-social .so-ben .so-card{padding:20px}
+#view-social .so-ben .so-card h3{font-size:.98rem}
+#view-social .so-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+#view-social .so-steps::before{content:"";position:absolute;left:12%;right:12%;top:34px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--em),var(--teal),var(--royal));transform-origin:left;transform:scaleX(1);opacity:.35}
+html.so-js #view-social .so-steps::before{transform:scaleX(0);transition:transform 1.4s var(--ease) .2s}
+html.so-js #view-social .so-steps.in::before{transform:scaleX(1)}
+#view-social .so-step{position:relative;text-align:center;padding:22px 20px 24px}
+#view-social .so-step .so-num{position:relative;display:grid;place-items:center;width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:#fff;border:3px solid var(--em);color:var(--navy);font-size:1.5rem;font-weight:800;box-shadow:0 0 0 6px rgba(0,154,73,.12);transition:transform .45s var(--ease)}
+#view-social .so-step:hover .so-num{transform:scale(1.08) rotate(-6deg)}
+#view-social .so-step:nth-child(2) .so-num{border-color:var(--teal);box-shadow:0 0 0 6px rgba(14,143,168,.12)}
+#view-social .so-step:nth-child(3) .so-num{border-color:var(--royal);box-shadow:0 0 0 6px rgba(33,80,200,.12)}
+#view-social .so-step p{font-size:14.5px;margin-top:8px}
+#view-social .so-faq{display:grid;gap:12px;max-width:860px;margin:0 auto}
+#view-social .so-q{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:clip;transition:border-color .3s,box-shadow .35s var(--ease)}
+#view-social .so-q:hover{border-color:#BFD0E6}
+#view-social .so-q.open{border-color:var(--em);box-shadow:var(--shadow)}
+#view-social .so-q button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:0;padding:17px 20px;font-weight:800;color:var(--navy);font-size:1rem}
+#view-social .so-q .so-pm{flex:none;position:relative;width:28px;height:28px;border-radius:50%;background:var(--sky);transition:background .3s,transform .45s var(--ease)}
+#view-social .so-q .so-pm::before, #view-social .so-q .so-pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;border-radius:2px;background:var(--navy);transition:transform .45s var(--ease)}
+#view-social .so-q .so-pm::after{transform:rotate(90deg)}
+#view-social .so-q.open .so-pm{background:var(--mint);transform:rotate(180deg)}
+#view-social .so-q.open .so-pm::after{transform:rotate(0)}
+#view-social .so-q .so-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+#view-social .so-q.open .so-body{grid-template-rows:1fr}
+#view-social .so-q .so-body>div{overflow:hidden;min-height:0}
+#view-social .so-q .so-body p{padding:0 20px 18px;opacity:0;transform:translateY(-6px);transition:opacity .35s var(--ease),transform .5s var(--ease)}
+#view-social .so-q.open .so-body p{opacity:1;transform:none;transition-delay:.08s}
+#view-social .so-also{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#view-social .so-also a.so-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+#view-social .so-also .so-ic2{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--sky);color:var(--royal);margin-bottom:4px;transition:transform .4s var(--ease)}
+#view-social .so-also a.so-card:hover .so-ic2{transform:translateY(-3px) scale(1.06)}
+#view-social .so-also a.so-card:nth-child(2) .so-ic2{background:var(--mint);color:var(--em2)}
+#view-social .so-also a.so-card:nth-child(3) .so-ic2{background:var(--aqua);color:var(--teal)}
+#view-social .so-also a.so-card b{color:var(--navy);font-size:1.05rem;font-weight:800;display:block;text-wrap:balance}
+#view-social .so-also a.so-card b svg{display:inline-block;margin-left:6px;vertical-align:-3px}
+#view-social .so-also a.so-card svg{flex:none;transition:transform .35s var(--ease);color:var(--em2)}
+#view-social .so-also a.so-card:hover svg{transform:translateX(5px)}
+#view-social .so-also a.so-card span{font-size:14.5px}
+#view-social .so-final{margin:12px 0 64px;border-radius:28px;padding:44px 32px;background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#0B5E7E);color:#DCE8FA;display:flex;flex-direction:column;gap:22px;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+#view-social .so-final::after{content:"";position:absolute;left:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(0,154,73,.4),transparent 70%)}
+#view-social .so-final h2{color:#fff;max-width:620px;position:relative}
+#view-social .so-final .so-ctas{margin:0;position:relative;justify-content:center}
+#view-social .so-final .so-btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+#view-social .so-final .so-btn-line:hover{background:#fff;color:var(--navy)}
+#view-social .so-final .so-contact{width:100%;font-size:14px;position:relative}
+#view-social .so-final .so-contact a{font-weight:800;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+#view-social .so-vis{min-height:540px}
+#view-social .so-vis .so-dash{margin:40px 0}
+#view-social .so-vis .so-chip.so-c1{top:0;left:0}
+#view-social .so-vis .so-chip.so-c2{top:auto;bottom:0;right:6%}
+#view-social .so-dash{position:relative;width:min(440px,100%);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow2);overflow:hidden;animation:sok-floatA 7s var(--ease) infinite alternate}
+#view-social .so-dash .so-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--sky);border-bottom:1px solid var(--line)}
+#view-social .so-dash .so-bar i{width:9px;height:9px;border-radius:50%;background:#B9C6DC}
+#view-social .so-dash .so-bar span{margin-left:8px;font-size:11px;font-weight:800;color:var(--navy);letter-spacing:.04em}
+#view-social .so-dash .so-in2{padding:16px 18px 18px;background:linear-gradient(160deg,#fff,var(--mint) 170%)}
+#view-social .so-dash .so-top2{display:flex;align-items:center;gap:16px}
+#view-social .so-ring{position:relative;width:86px;height:86px;flex:none}
+#view-social .so-ring svg{width:86px;height:86px;transform:rotate(-90deg)}
+#view-social .so-ring circle{fill:none;stroke-width:9;stroke-linecap:round}
+#view-social .so-ring .so-tr{stroke:#DCE7F3}
+#view-social .so-ring .so-pr{stroke:var(--em);stroke-dasharray:213.6;stroke-dashoffset:38.4}
+#view-social .so-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:1.55rem;font-weight:800;color:var(--navy);line-height:1}
+#view-social .so-ring b small{display:block;font-size:9px;font-weight:700;color:var(--mute);text-align:center;margin-top:-18px}
+#view-social .so-dash .so-ttl{font-size:13px;font-weight:800;color:var(--navy)}
+#view-social .so-dash .so-sub{font-size:11.5px;color:var(--mute);margin-top:2px}
+#view-social .so-dash .so-up{display:inline-flex;align-items:center;gap:4px;margin-top:8px;font-size:11px;font-weight:800;color:var(--em2);background:var(--mint);border-radius:999px;padding:3px 9px}
+#view-social .so-dash .so-rows{display:grid;gap:9px;margin-top:16px}
+#view-social .so-dash .so-row{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:12px;font-weight:700;color:var(--navy)}
+#view-social .so-dash .so-row em{font-style:normal;margin-left:auto;font-size:11px;font-weight:800;color:var(--em2);display:flex;align-items:center;gap:5px}
+#view-social .so-dash .so-row .so-ok{display:grid;place-items:center;width:20px;height:20px;border-radius:7px;background:var(--mint);color:var(--em2);font-size:11px;flex:none}
+#view-social .so-dash .so-meter{margin-left:auto;width:92px;height:7px;border-radius:7px;background:#DCE7F3;overflow:hidden}
+#view-social .so-dash .so-meter i{display:block;height:100%;width:86%;border-radius:7px;background:linear-gradient(90deg,var(--teal),var(--em))}
+#view-social .so-dash .so-row .so-n2{font-size:11px;font-weight:800;color:var(--em2);margin-left:8px;min-width:22px;text-align:right}
+#view-social .so-dash .so-spark{margin-top:14px;border-radius:12px;background:var(--sky);padding:10px 12px 6px}
+#view-social .so-dash .so-spark p{margin:0;font-size:10.5px;font-weight:800;color:var(--navy);letter-spacing:.04em;display:flex;justify-content:space-between}
+#view-social .so-dash .so-spark svg{display:block;width:100%;height:46px;margin-top:4px}
+#view-social .so-ben.so-b5{grid-template-columns:repeat(6,1fr);gap:16px}
+#view-social .so-ben.so-b5>.so-card{grid-column:span 2}
+#view-social .so-ben.so-b5>.so-card:nth-child(4){grid-column:2/span 2}
+#view-social .so-ben.so-b5>.so-card:nth-child(5){grid-column:4/span 2}
+@media (max-width:980px){#view-social .so-ben.so-b5{grid-template-columns:1fr 1fr}
+#view-social .so-ben.so-b5>.so-card, #view-social .so-ben.so-b5>.so-card:nth-child(4), #view-social .so-ben.so-b5>.so-card:nth-child(5){grid-column:auto}
+#view-social .so-ben.so-b5>.so-card:nth-child(5){grid-column:1/-1}}
+@media (max-width:560px){#view-social .so-ben.so-b5{grid-template-columns:1fr}
+#view-social .so-ben.so-b5>.so-card:nth-child(5){grid-column:auto}
+#view-social .so-dash .so-in2{padding:14px}
+#view-social .so-dash .so-meter{width:70px}}
+#view-social .so-vis .so-adc{position:relative;width:min(380px,100%);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow2);overflow:hidden;animation:sok-floatA 7s var(--ease) infinite alternate}
+#view-social .so-adc .so-hd{display:flex;align-items:center;gap:10px;padding:12px 14px}
+#view-social .so-adc .so-av{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:14px}
+#view-social .so-adc .so-nm{font-size:13px;font-weight:800;color:var(--navy);line-height:1.2}
+#view-social .so-adc .so-sp{font-size:11px;color:var(--mute)}
+#view-social .so-adc .so-cr{position:relative;height:178px;margin:0 14px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,var(--navy) 0%,var(--royal) 55%,var(--teal) 130%);padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
+#view-social .so-adc .so-cr::before{content:"";position:absolute;right:-38px;top:-38px;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.13)}
+#view-social .so-adc .so-cr::after{content:"";position:absolute;right:30px;top:46px;width:64px;height:64px;border-radius:18px;background:rgba(0,154,73,.85);transform:rotate(14deg)}
+#view-social .so-adc .so-cr small{position:relative;z-index:1;font-size:10px;font-weight:800;letter-spacing:.12em;color:#BFE9D3}
+#view-social .so-adc .so-cr b{position:relative;z-index:1;display:block;margin-top:4px;font-size:1.22rem;line-height:1.15;color:#fff;font-weight:800;max-width:230px}
+#view-social .so-adc .so-cta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--sky)}
+#view-social .so-adc .so-cta span{font-size:12px;font-weight:700;color:var(--navy)}
+#view-social .so-adc .so-cta i{font-style:normal;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:#fff;background:var(--em);border-radius:999px;padding:6px 13px}
+#view-social .so-adc .so-met{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 14px 14px}
+#view-social .so-adc .so-met div{border:1px solid var(--line);border-radius:12px;padding:8px 6px;text-align:center;background:linear-gradient(160deg,#fff,var(--mint) 220%)}
+#view-social .so-adc .so-met b{display:block;font-size:1.05rem;color:var(--navy);font-weight:800;line-height:1.1}
+#view-social .so-adc .so-met span{display:block;margin-top:3px;font-size:10px;font-weight:700;color:var(--mute);letter-spacing:.03em}
+#view-social .so-adc .so-met em{font-style:normal;color:var(--em2);font-size:10px;font-weight:800}
+#view-social .so-qa.so-q3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:980px){#view-social .so-qa.so-q3{grid-template-columns:1fr}}
+#view-social .so-vis .so-scc{position:relative;width:min(400px,100%);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow2);overflow:hidden;animation:sok-floatA 7s var(--ease) infinite alternate}
+#view-social .so-scc .so-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line);background:var(--sky)}
+#view-social .so-scc .so-hd b{font-size:12.5px;font-weight:800;color:var(--navy)}
+#view-social .so-scc .so-sw{display:flex;gap:5px}
+#view-social .so-scc .so-sw i{width:15px;height:15px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+#view-social .so-scc .so-wk{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;padding:14px 16px 4px}
+#view-social .so-scc .so-wk div{text-align:center;border:1px solid var(--line);border-radius:12px;padding:7px 0 8px;background:#fff}
+#view-social .so-scc .so-wk span{display:block;font-size:9.5px;font-weight:800;color:var(--mute);letter-spacing:.06em}
+#view-social .so-scc .so-wk b{display:block;font-size:14px;color:var(--navy);margin-top:1px}
+#view-social .so-scc .so-wk i{display:block;width:6px;height:6px;border-radius:50%;margin:5px auto 0;background:var(--em)}
+#view-social .so-scc .so-wk .on{background:var(--navy);border-color:var(--navy)}
+#view-social .so-scc .so-wk .on span{color:#BFD2F5}
+#view-social .so-scc .so-wk .on b{color:#fff}
+#view-social .so-scc .so-wk .on i{background:#7FE3AE}
+#view-social .so-scc .so-sl{display:grid;gap:8px;padding:10px 16px 6px}
+#view-social .so-scc .so-r{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:#fff}
+#view-social .so-scc .so-pl{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;color:#fff;font-size:11px;font-weight:800;flex:none}
+#view-social .so-scc .so-pl.so-a{background:linear-gradient(135deg,var(--royal),var(--teal))}
+#view-social .so-scc .so-pl.so-b{background:var(--royal)}
+#view-social .so-scc .so-pl.so-c{background:var(--navy)}
+#view-social .so-scc .so-r p{margin:0;font-size:12px;font-weight:800;color:var(--navy);line-height:1.2}
+#view-social .so-scc .so-r small{font-size:10.5px;color:var(--mute)}
+#view-social .so-scc .so-st{margin-left:auto;font-size:10px;font-weight:800;border-radius:999px;padding:4px 9px;white-space:nowrap;background:var(--mint);color:var(--em2)}
+#view-social .so-scc .so-st.so-w{background:var(--sky);color:var(--royal)}
+#view-social .so-scc .so-pv{display:flex;gap:12px;align-items:center;margin:8px 16px 16px;padding:10px;border-radius:14px;background:linear-gradient(160deg,#fff,var(--mint) 200%);border:1px solid var(--line)}
+#view-social .so-scc .so-th{position:relative;flex:none;width:76px;height:76px;border-radius:12px;background:linear-gradient(135deg,var(--navy),var(--royal) 60%,var(--teal));overflow:hidden;display:flex;align-items:flex-end;padding:8px}
+#view-social .so-scc .so-th::after{content:"";position:absolute;right:-10px;top:-10px;width:40px;height:40px;border-radius:50%;background:rgba(0,154,73,.85)}
+#view-social .so-scc .so-th b{position:relative;z-index:1;color:#fff;font-size:10.5px;line-height:1.15}
+#view-social .so-scc .so-pv .so-ln{height:7px;border-radius:7px;background:#DCE7F3;margin:6px 0 0}
+#view-social .so-scc .so-pv .so-ln:first-child{margin-top:0}
+@media (max-width:560px){#view-social .so-scc .so-st{font-size:9px;padding:3px 7px}}
+html.so-js #view-social .so-rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
+html.so-js #view-social .so-rv.in{opacity:1;transform:none}
+html.so-js #view-social .so-card.so-rv.in{transition:opacity .8s var(--ease),transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+@media (max-width:980px){#view-social .so-types{grid-template-columns:1fr 1fr}
+#view-social .so-qa{grid-template-columns:1fr 1fr}
+#view-social .so-hero, #view-social .so-what, #view-social .so-get{grid-template-columns:1fr}
+#view-social .so-vis{max-width:520px;margin:0 auto;width:100%}
+#view-social .so-also{grid-template-columns:1fr}
+#view-social .so-steps{grid-template-columns:1fr}
+#view-social .so-steps::before{display:none}}
+@media (max-width:980px){#view-social .so-ben{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){#view-social .so-types{grid-template-columns:1fr}}
+@media (max-width:560px){#view-social .so-qa, #view-social .so-ben{grid-template-columns:1fr}
+#view-social .so-chip.so-c2{display:none}
+#view-social .so-dsk{margin-right:34px}
+#view-social .so-phn{width:128px}
+#view-social .so-sec{padding:42px 0}
+#view-social .so-final{padding:28px 22px}
+#view-social .so-chip.so-c1{left:0}
+#view-social .so-ctas .so-btn{width:100%}}
+@media (prefers-reduced-motion:reduce){#view-social *, #view-social *::before, #view-social *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+html.so-js #view-social .so-rv{opacity:1;transform:none}
+html.so-js #view-social .so-steps::before{transform:none}}
+@media print{
+  #view-social .so-hex,#view-social .so-glow,#view-social .so-vis{display:none!important}
+  html.so-js #view-social .so-rv{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  #view-social .so-card,#view-social .so-q,#view-social .so-step{break-inside:avoid;box-shadow:none!important}
+  #view-social .so-q .so-body{grid-template-rows:1fr!important}
+}
+</style>
+<div class="so-page"><div class="so-hex" aria-hidden="true"></div><div class="so-glow" aria-hidden="true" style="width:440px;height:440px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(0,154,73,.18),transparent 70%)"></div><div class="so-glow" aria-hidden="true" style="width:380px;height:380px;left:-150px;top:900px;background:radial-gradient(circle,rgba(14,143,168,.14),transparent 70%)"></div>
+<div class="so-wrap">
+    <nav class="so-crumb" aria-label="Breadcrumb"><a href="/" data-go="home">Home</a><span aria-hidden="true">/</span><a href="/services" data-go="services">Services</a><span aria-hidden="true">/</span><span>Social Media</span></nav>
+
+    <section class="so-hero" aria-labelledby="soH1">
+      <div>
+        <span class="so-eyebrow"><i></i>Social media · Pali, Rajasthan</span>
+        <h1 id="soH1">Regular Instagram, Facebook &amp; LinkedIn posts, <em>made and posted for you.</em></h1>
+        <p class="so-lead">A steady, professional social media presence managed by our team so you can focus on running your business.</p>
+        <div class="so-ctas">
+          <button type="button"  class="so-btn so-btn-em" data-pick="social">Get a quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <p class="so-micro"><i></i>Free to ask. We reply within 1 working day.</p>
+      </div>
+      <div class="so-vis" aria-hidden="true" data-notr>
+        <div class="so-scc">
+          <div class="so-hd"><b>This month's content plan</b><span class="so-sw"><i style="background:#001F5B"></i><i style="background:#009A49"></i><i style="background:#1D4ED8"></i><i style="background:#0E9CB0"></i></span></div>
+          <div class="so-wk"><div><span>MON</span><b>3</b><i></i></div><div class="on"><span>WED</span><b>5</b><i></i></div><div><span>FRI</span><b>7</b><i></i></div><div><span>SAT</span><b>8</b><i></i></div><div><span>MON</span><b>10</b><i></i></div></div>
+          <div class="so-sl">
+            <div class="so-r"><span class="so-pl so-a">IG</span><div><p>Festive collection reel</p><small>Instagram · 6:00 pm</small></div><span class="so-st">Approved</span></div>
+            <div class="so-r"><span class="so-pl so-b">f</span><div><p>Weekend offer post</p><small>Facebook · 11:00 am</small></div><span class="so-st">Approved</span></div>
+            <div class="so-r"><span class="so-pl so-c">in</span><div><p>Customer story</p><small>LinkedIn · 9:30 am</small></div><span class="so-st so-w">Awaiting approval</span></div>
+          </div>
+          <div class="so-pv"><div class="so-th"><b>Wedding season is here</b></div><div style="flex:1"><div class="so-ln" style="width:90%"></div><div class="so-ln" style="width:100%"></div><div class="so-ln" style="width:62%"></div></div></div>
+        </div>
+        <div class="so-chip so-c1"><i>&#10003;</i>Posted after approval</div>
+        <div class="so-chip so-c2"><i>&#9679;</i>Hindi + English</div>
+      </div>
+    </section>
+
+    <section class="so-sec" aria-labelledby="soWhatH" style="padding-top:20px">
+      <div class="so-what so-one">
+        <div class="so-rv">
+          <span class="so-eyebrow"><i></i>What it is</span>
+          <h2 id="soWhatH" style="margin:12px 0 14px">Your pages, planned and posted every month.</h2>
+          <p data-hx-what>Social media management means planning, designing and posting content on your business pages every month. Horex IT Solutions creates the posts, captions and monthly calendar for Instagram, Facebook and LinkedIn, and publishes only after your approval.</p>
+          <p>Calendars adapt to local seasons across Rajasthan and India, such as weddings, festivals and travel peaks, in Hindi, English or both, whichever city you serve.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="so-sec" aria-labelledby="soQaH">
+      <div class="so-sec-h so-rv"><span class="so-eyebrow"><i></i>Quick answers</span><h2 id="soQaH" style="margin-top:12px">The three things people ask first.</h2></div>
+      <div class="so-qa so-q3" data-hx-qa>
+        <div class="so-card so-rv"><div class="so-n">1</div><h3 data-q>What does social media management include?</h3><p data-a>A monthly content calendar, post designs, captions and hashtags in your brand colours, publishing on Instagram, Facebook and LinkedIn, plus basic comment and DM replies. Everything is approved before it goes live.</p></div>
+        <div class="so-card so-rv" style="--i:1"><div class="so-n">2</div><h3 data-q>How long does it take and what affects the cost?</h3><p data-a>Your first month's calendar is usually shared within about a week. Pricing depends on the number of platforms, monthly post and video volume, custom design depth and reply management, and you get it in writing first.</p></div>
+        <div class="so-card so-rv" style="--i:2"><div class="so-n">3</div><h3 data-q>How do I start?</h3><p data-a>Share your business details, your Instagram, Facebook and LinkedIn links and your target customers on the quote form or WhatsApp <a class="in" href="tel:+919414122762">+91 9414122762</a>. We reply within 1 working day with a plan and price. Nothing posts without your approval.</p></div>
+      </div>
+    </section>
+
+    <section class="so-sec" aria-labelledby="soTypesH">
+      <div class="so-sec-h so-rv"><span class="so-eyebrow"><i></i>Social media for every niche</span><h2 id="soTypesH" style="margin-top:12px">Social media for every business and niche.</h2><p>Whether you run a business in Pali, Jodhpur, Jaipur, Udaipur, Kota, Sikar or anywhere in India, consistent posting keeps customers seeing and trusting you.</p></div>
+      <div class="so-types">
+        <article class="so-card so-type so-rv"><div class="so-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M9 3l3 18M15 3l-3 18"/></svg></div>
+          <h3>Jewellery, Boutiques &amp; Retail Brands</h3>
+          <p>Visual feeds and festive or wedding collections keep buyers engaged between visits and build trust before they message or walk in.</p>
+          <button type="button" class="so-more" data-pick="social">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="so-card so-type so-rv" style="--i:1"><div class="so-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6"/></svg></div>
+          <h3>Hotels, Cafes &amp; Hospitality</h3>
+          <p>Regular reels, menus and seasonal packages attract locals and travellers looking for credible, active places to visit.</p>
+          <button type="button" class="so-more" data-pick="social">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="so-card so-type so-rv" style="--i:2"><div class="so-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></div>
+          <h3>Clinics, Doctors &amp; Healthcare</h3>
+          <p>Educational posts, clinic updates and clear contact prompts reassure patients and keep your practice top of mind.</p>
+          <button type="button" class="so-more" data-pick="social">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="so-card so-type so-rv"><div class="so-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+          <h3>Schools, Colleges &amp; Coaching Institutes</h3>
+          <p>Student achievements, batch announcements and parent updates build community trust ahead of admissions.</p>
+          <button type="button" class="so-more" data-pick="social">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="so-card so-type so-rv" style="--i:1"><div class="so-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+          <h3>Service Providers &amp; Local Businesses</h3>
+          <p>Steady before-and-after proof, tips and clear calls to action help founders stay active without spending hours every week designing posts.</p>
+          <button type="button" class="so-more" data-pick="social">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+        <article class="so-card so-type so-rv" style="--i:2"><div class="so-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+          <h3>B2B Firms, Agencies &amp; Founders</h3>
+          <p>LinkedIn thought leadership, case highlights and company updates strengthen credibility with clients and partners.</p>
+          <button type="button" class="so-more" data-pick="social">Get a quote <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+      </div>
+    </section>
+
+    <section class="so-sec" aria-labelledby="soGetH">
+      <div class="so-sec-h so-rv"><span class="so-eyebrow"><i></i>What you get</span><h2 id="soGetH" style="margin-top:12px">What you get</h2><p>Planned in advance with your brand palette and full approval control.</p></div>
+      <div class="so-ben">
+        <div class="so-card so-rv"><div class="so-n">1</div><h3>Monthly content calendar</h3><p>Planned ahead, so you always know what is going live.</p></div>
+        <div class="so-card so-rv" style="--i:1"><div class="so-n">2</div><h3>Designs and captions</h3><p>Custom graphics, captions and hashtag sets matched to your brand.</p></div>
+        <div class="so-card so-rv" style="--i:2"><div class="so-n">3</div><h3>Scheduled publishing</h3><p>On Instagram, Facebook and LinkedIn, on time.</p></div>
+        <div class="so-card so-rv" style="--i:3"><div class="so-n">4</div><h3>Community support</h3><p>Basic replies to comments and messages.</p></div>
+      </div>
+    </section>
+
+    <section class="so-sec" aria-labelledby="soProcH">
+      <div class="so-sec-h so-rv"><span class="so-eyebrow"><i></i>How it works</span><h2 id="soProcH" style="margin-top:12px">Three simple steps from brand to posts.</h2></div>
+      <div class="so-steps" id="soSteps" data-hx-steps>
+        <div class="so-step so-rv"><div class="so-num">1</div><h3 data-step>We learn your brand</h3><p>We learn your brand voice, your goals and your core services.</p></div>
+        <div class="so-step so-rv" style="--i:1"><div class="so-num">2</div><h3 data-step>You approve the plan</h3><p>We design and share a monthly content calendar for your approval.</p></div>
+        <div class="so-step so-rv" style="--i:2"><div class="so-num">3</div><h3 data-step>We publish on schedule</h3><p>We publish everything on schedule across your social channels.</p></div>
+      </div>
+    </section>
+
+    <section class="so-sec" aria-labelledby="soFaqH">
+      <div class="so-sec-h so-rv"><span class="so-eyebrow"><i></i>FAQ</span><h2 id="soFaqH" style="margin-top:12px">Frequently asked questions.</h2></div>
+      <div class="so-faq" id="soFaq" data-so-faq></div>
+    </section>
+
+    <section class="so-sec" aria-labelledby="soAlsoH" style="padding-bottom:20px">
+      <div class="so-sec-h so-rv"><span class="so-eyebrow"><i></i>You may also need</span><h2 id="soAlsoH" style="margin-top:12px">Pair your posts with these.</h2></div>
+      <div class="so-also">
+        <a class="so-card so-rv" href="/meta" data-go="meta"><div class="so-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></svg></div><b>Facebook &amp; Instagram Ads <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Reach nearby buyers who are ready to enquire.</span></a>
+        <a class="so-card so-rv" style="--i:1" href="/website" data-go="website"><div class="so-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div><b>Custom Business Websites <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>A fast website that builds trust and brings enquiries.</span></a>
+        <a class="so-card so-rv" style="--i:2" href="/services" data-go="services"><div class="so-ic2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div><b>View All Services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>See everything Horex builds for growing businesses.</span></a>
+      </div>
+    </section>
+
+    <section class="so-final so-rv" aria-labelledby="soFinH">
+      <h2 id="soFinH">Ready for a consistent social presence?</h2>
+      <div class="so-ctas"><button type="button"  class="so-btn so-btn-em" data-pick="social">Get a quote</button></div>
+      <p class="so-contact">Or call / WhatsApp <a href="tel:+919414122762">+91 9414122762</a>. Free to ask. We reply within 1 working day.</p>
+    </section>
+  </div>
+</div>
+</div>
 <div id="view-chatbot" class="hidden"></div>
 <div id="view-whatsapp" class="hidden"></div>
 <div id="view-voice" class="hidden"></div>

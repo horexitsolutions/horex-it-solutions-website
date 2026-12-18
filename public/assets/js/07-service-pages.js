@@ -2,18 +2,6 @@
 const tick = '<svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const TRUST = 'Free to ask. We reply within 1 working day.';
 const SP = {
- social: { crumb: 'Social Media', pick: 'social',
-  h: 'Regular Instagram, Facebook & LinkedIn posts, made and posted for you.', sub: 'A steady, professional social media presence managed by our team so you can focus on running your business.',
-  local: "Rajasthan businesses have strong seasons: weddings, festivals and tourism. We plan posts around them, such as festive offers for a jewellery shop in Jaipur or travel content for a stay in Udaipur or Ajmer, in Hindi, English or both.", what: 'Social media management means planning, designing and posting content on your business pages every month. Horex IT Solutions makes the posts, captions and a monthly calendar for Instagram, Facebook and LinkedIn, and publishes them only after you approve.',
-  aeo: [
-   ['What does social media management include?', 'We plan a monthly calendar, design the posts, write captions and hashtags in your brand colours, and publish on your Instagram, Facebook and LinkedIn pages. We also reply to basic comments and messages. You see and approve everything before it goes live.'],
-   ['How long does it take and what affects the cost?', 'We usually share the first month\'s content calendar within about a week of starting. Cost depends on how many platforms you want, how many posts and videos you need each month, and how much custom design and reply management is included. We quote it in writing first.'],
-   ['How do I start?', 'Share your business details, your Instagram, Facebook or LinkedIn page links, and the kind of customers you want, using the quote form or WhatsApp +91 9414122762. We reply within 1 working day and send a plan and price. Nothing is posted without your approval.']],
-  who: ['Founders and business owners who don’t have time to create daily posts.', 'Brands wanting an active, professional look on Instagram, Facebook, and LinkedIn.', 'Companies looking to build strong community trust through regular content.'],
-  get: ['A complete monthly content calendar planned out in advance.', 'Engaging graphic designs, captions, and hashtag strategies matching your brand palette.', 'Consistent publishing and basic community engagement management.'],
-  steps: ['We learn your brand voice, goals, and core services.', 'We design and share a monthly content calendar for your approval.', 'We publish everything on schedule across your social channels.'],
-  faq: [['Do I need to approve posts before they go live?', 'Yes, nothing is published without your final green light.']],
-  more: [['Facebook & Instagram Ads', 'meta'], ['Custom Business Websites', 'website'], ['All Services', 'all']] },
  chatbot: { crumb: 'AI Chatbots', pick: 'chatbot',
   h: 'WhatsApp AI chatbot for business in India that replies to customers automatically.', sub: 'Answer customer questions day and night, collect enquiries, and save hours every week with simple automation.',
   local: "Customers in Rajasthan write in Hindi, English and Hinglish, often late in the evening after the shop closes. A chatbot can answer in the language they use, so a clinic in Bikaner or a store in Ajmer does not lose enquiries overnight.", what: 'An AI chatbot is a smart assistant on your website or WhatsApp that answers common customer questions instantly, collects names and phone numbers, and passes serious enquiries to you. Horex IT Solutions builds it from your own prices, timings and FAQs, and adds simple workflow automation.',
@@ -92,7 +80,6 @@ const SP = {
   more: [["Automatic Lead Follow-up", "followup"], ["Booking & Reminders", "booking"], ["All Services", "all"]] },
 };
 const art = {
- social: '<div class="card deep p-4 max-w-sm mx-auto"><div class="grid grid-cols-3 gap-2"><div class="aspect-square rounded-2xl bg-em"></div><div class="aspect-square rounded-2xl bg-navy"></div><div class="aspect-square rounded-2xl bg-mint"></div><div class="aspect-square rounded-2xl bg-navy"></div><div class="aspect-square rounded-2xl bg-mint"></div><div class="aspect-square rounded-2xl bg-em"></div></div><div class="mt-3 flex gap-1.5"><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-em"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span><span class="flex-1 h-8 rounded-lg bg-em"></span><span class="flex-1 h-8 rounded-lg bg-mint"></span></div></div>',
  chatbot: '<div class="card deep p-4 max-w-sm mx-auto"><div class="flex items-center gap-2 pb-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center text-white font-extrabold">H</span><span class="h-2.5 w-24 rounded-full bg-navy/60"></span></div><div class="rounded-2xl bg-cream p-3 space-y-2.5"><div class="flex justify-end"><span class="block h-9 w-40 rounded-2xl rounded-br-md bg-navy"></span></div><div class="flex"><span class="block h-9 w-48 rounded-2xl rounded-bl-md bg-white soft"></span></div><div class="flex"><span class="flex gap-1.5 rounded-2xl bg-white soft px-4 py-3.5"><span class="dot"></span><span class="dot"></span><span class="dot"></span></span></div></div><div class="mt-3 flex gap-2"><span class="flex-1 h-10 rounded-full bg-cream"></span><span class="w-10 h-10 rounded-full bg-em"></span></div></div>',
  whatsapp: '<div class="mx-auto w-48 rounded-[2rem] p-3 deep" style="background:#003366"><div class="rounded-[1.5rem] bg-mint p-3 space-y-2.5 min-h-[15rem]"><div class="flex items-center gap-2 pb-1"><span class="w-7 h-7 rounded-full bg-em"></span><span class="h-2 w-16 rounded-full bg-navy/50"></span></div><div class="flex"><span class="block h-8 w-28 rounded-2xl rounded-bl-md bg-white"></span></div><div class="flex justify-end"><span class="block h-8 w-32 rounded-2xl rounded-br-md bg-em"></span></div><div class="flex"><span class="block h-8 w-24 rounded-2xl rounded-bl-md bg-white"></span></div><div class="flex justify-end"><span class="block h-12 w-36 rounded-2xl rounded-br-md bg-em"></span></div></div></div>',
  voice: '<div class="card deep p-6 max-w-sm mx-auto text-center"><div class="mx-auto w-20 h-20 rounded-full bg-em grid place-items-center shadow-[0_0_0_10px_rgba(0,168,107,.18)]"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div class="mt-5 flex items-end justify-center gap-1.5 h-12"><span class="w-1.5 h-4 rounded-full bg-em"></span><span class="w-1.5 h-8 rounded-full bg-em"></span><span class="w-1.5 h-12 rounded-full bg-navy"></span><span class="w-1.5 h-7 rounded-full bg-em"></span><span class="w-1.5 h-10 rounded-full bg-navy"></span><span class="w-1.5 h-5 rounded-full bg-em"></span><span class="w-1.5 h-9 rounded-full bg-em"></span><span class="w-1.5 h-3 rounded-full bg-navy"></span></div><span class="mt-4 inline-block h-2.5 w-28 rounded-full bg-navy/25"></span></div>',
@@ -421,5 +408,60 @@ Object.keys(SP).forEach(k => {
     if (visible()) arm();
     var prevOnView = window.onView;
     window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'meta') arm(); };
+  }
+})();
+
+/* Social Media Management page (/social): hero with content calendar preview, quick answers, six niche cards, benefits, process and FAQ for #view-social.
+   Markup and CSS live in index.html (#view-social; every rule is scoped under it and every class carries the so- prefix).
+   Hidden "before" states exist only under html.so-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="social" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-social');
+  if (!root || !root.querySelector('#soFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'so-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[
+['Do I need to approve posts before they go live?','Yes. Nothing is published without your final green light. You see the monthly calendar and every post first, and we only schedule what you approve.']
+];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#soFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="soA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="soA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#soFaq .so-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.so-q'), o = !q.classList.contains('open');
+      $$('#soFaq .so-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.so-rv,.so-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('so-js'); } catch (e) { document.documentElement.classList.remove('so-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'social') arm(); };
   }
 })();
