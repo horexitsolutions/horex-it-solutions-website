@@ -2,76 +2,8 @@
 const tick = '<svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const TRUST = 'Free to ask. We reply within 1 working day.';
 const SP = {
- whatsapp: { crumb: 'WhatsApp Automation', pick: 'whatsapp',
-  h: 'WhatsApp auto-reply that answers customers and books them for you.', sub: 'Never miss a customer message. Instant replies, simple menus and booking options on WhatsApp.',
-  local: "For many shops, clinics and institutes in Rajasthan, WhatsApp is the first place a customer messages. Auto-reply helps a sweet shop in Bikaner or a coaching centre in Kota answer prices, timings and admission questions at once, even in the rush hour.", what: 'WhatsApp automation sends instant replies to customers who message your business number, shows menus for prices and bookings, and hands serious chats to you. Horex IT Solutions sets it up on the official WhatsApp Business platform so customers get answers in seconds.',
-  aeo: [
-   ['What does WhatsApp auto-reply do?', 'It answers customer messages instantly on WhatsApp, even when you are busy or asleep. Customers can tap a menu to see prices, products, timings or booking options. When someone is ready to buy, the chat is passed to you, so you spend time only on real customers.'],
-   ['How long does WhatsApp automation take to set up?', 'Setup usually takes one to two weeks. Part of this time is for getting your WhatsApp Business account approved, which depends on Meta. We prepare your reply flows while approval is in progress and test everything with you before customers see it.'],
-   ['What affects the cost of WhatsApp automation?', 'Cost depends on how many reply flows you need, whether it should also book appointments or save leads to a sheet, and message charges set by Meta. A simple auto-reply costs less than a full booking and follow-up flow. We give you the full price in writing first.'],
-   ['How do I start?', 'Share the questions customers ask you most and the WhatsApp number you use for business, through the quote form or WhatsApp +91 9414122762. We reply within 1 working day, explain what is possible on your number, and send a simple plan and price.']],
-  who: ['Businesses whose customers prefer chatting over WhatsApp rather than filling forms.', 'Local service providers, institutes, and agencies handling high message volumes.', 'Brands wanting instant response rates to boost customer trust.'],
-  get: ['Automated instant replies to incoming WhatsApp customer queries.', 'Interactive menu flows (catalogs, pricing, booking options).', 'Direct lead handoff to your team when human intervention is needed.'],
-  steps: ['Share your common customer questions and desired reply flows.', 'We set up your WhatsApp Business automation rules.', 'Test and launch smooth, instant messaging for your audience.'],
-  faq: [['Do you set up WhatsApp auto-reply for shops and clinics in Pali and Rajasthan?', 'Yes. We set up WhatsApp Business auto-reply for shops, clinics and coaching institutes in Pali, Jaipur, Jodhpur, Kota and across Rajasthan, all online. You test the replies before they go live.'], ['Will it work on my regular WhatsApp number?', 'It works with the WhatsApp Business platform. We check your number first and tell you exactly what is possible.'], ['Can customers still talk to a real person?', 'Yes. When a customer needs a person, the chat is handed over to you or your team.']],
-  more: [['AI Chatbots', 'chatbot'], ['Booking & Reminders', 'booking'], ['All Services', 'all']] },
- voice: { crumb: 'AI Voice Agent', pick: 'voice',
-  h: 'AI voice calling agent that follows up with your new leads in Hindi or English.', sub: 'Natural-sounding automated calls that reach new enquiries within minutes, so no lead goes cold.',
-  local: "A Hindi-speaking voice agent suits Rajasthan businesses that get many enquiries from forms and ads, such as admissions for institutes in Kota and Sikar or service requests in Jodhpur. It calls quickly, asks your questions, and passes interested people to your team.", what: 'An AI voice agent is an automated caller that phones your new enquiries, asks a few simple questions in Hindi or English, and tells you who is interested. Horex IT Solutions sets it up with your script and sends you call notes.',
-  aeo: [
-   ['What does an AI voice agent do?', 'It calls people who fill your enquiry form, asks the questions you choose, such as what they need and when, and records their answers. You get a list of interested customers with call notes, so your team calls only the people who are ready to talk.'],
-   ['How long does it take and what affects the cost?', 'Setup usually takes one to two weeks, including writing your call script and testing calls with you. Cost depends on the languages, the number of calls each month, how many questions it asks, and whether it connects to your lead sheet. We quote in writing first.'],
-   ['How do I start?', 'Tell us what your leads usually ask and what you want to know from them, using the quote form or WhatsApp +91 9414122762. We reply within 1 working day, suggest a simple call script, and share a plan and price before any work begins.']],
-  who: ['Companies with high lead volume where manual calling takes too much time.', 'Businesses wanting lightning-fast lead response within minutes of enquiry.', 'Sales teams needing automated reminder and follow-up calling support.'],
-  get: ['Natural-sounding AI voice agents trained for professional outreach.', 'Automated lead qualification calls right after form submission.', 'Detailed call logs, notes and interest ratings sent to you.'],
-  steps: ['Define your calling script and lead qualification questions.', 'We connect the voice agent with your enquiry form or lead sheet.', 'The agent calls new leads quickly and sends you their answers.'],
-  faq: [['Does the voice sound robotic?', 'We choose natural-sounding voices and test them with you before going live, so you can hear exactly how calls will sound.']],
-  more: [['AI Chatbots', 'chatbot'], ['WhatsApp Auto-Reply', 'whatsapp'], ['All Services', 'all']] },
- followup: { crumb: "Lead Follow-up",
-  pick: "followup",
-  btn: "Get a Free Quote",
-  h: "Automatic lead follow-up: reply to every enquiry in seconds, without chasing.",
-  sub: "The moment someone leaves their details, they get a reply, then polite reminders on WhatsApp or email, until they book, buy or say no.",
-  local: "Admission season at institutes in Kota and Sikar, wedding season for shops in Jaipur, or tourist season for hotels in Udaipur all bring a rush of enquiries. Automatic follow-up makes sure each one gets a reply while you are busy serving customers.", what: "Lead follow-up automation sends an instant reply to every new enquiry and then follow-up messages at the right times, on WhatsApp or email. Horex IT Solutions sets it up so no potential customer is forgotten, and you can see each lead's status.",
-  aeo: [["What does automatic lead follow-up do?", "When someone enquires, they get an instant reply thanking them and asking for details. If they do not respond, polite reminders are sent on the days you choose. You can see each enquiry marked as new, interested or closed, so no customer is forgotten."], ["What is the difference between follow-up and a chatbot?", "A chatbot answers questions while a visitor is chatting. Lead follow-up starts after someone leaves their details: it sends the first reply, then reminders over the next days, and marks each enquiry as new, interested or closed. Many businesses use both together, and we can set up each one."], ["How many follow-up messages are sent?", "You decide. A common plan is an instant thank-you, a reminder after one day, another after three days, and a final check-in after a week. Each message is written with you in your own words, and the messages stop as soon as the customer replies."], ["How long does it take and what affects the cost?", "A basic follow-up flow is usually ready in about one to two weeks. Cost depends on how many messages and steps you want, whether it uses WhatsApp, email or both, and if it connects to your website form or sheet. We quote everything in writing first."], ["How do I start?", "Tell us where your enquiries come from and how you reply today, through the quote form or WhatsApp +91 9414122762. We reply within 1 working day, suggest a simple follow-up plan, and send a price. Messages are written with you and approved by you."]],
-  who: ["Businesses losing potential clients because replies take too long.", "Founders tired of manually chasing leads every single day.", "Teams wanting a reliable system that keeps prospects engaged automatically."],
-  get: ["Instant automated email or WhatsApp acknowledgment for every new enquiry.", "Multi-step follow-up sequences triggered based on customer actions.", "Centralized lead status tracking from interested to closed."],
-  extra: ["A simple follow-up plan", [["Minute 1: instant reply", "The customer gets a thank-you on WhatsApp or email, with your phone number and the next step."], ["Day 1: friendly reminder", "If there is no reply, a short polite message asks whether they still need help."], ["Day 3: useful nudge", "A message with a price list, offer or photo that helps them decide."], ["Day 7: last check-in", "A final message, then the enquiry is marked closed so your list stays clean."]]],
-  steps: ["Map out your ideal customer follow-up timeline.", "We set up automated triggers and message templates.", "Every enquiry receives timely, professional replies on autopilot."],
-  faq: [["Can I customize the follow-up messages?", "Yes, every word is tailored to your brand voice."], ["Will customers feel they are talking to a machine?", "Messages are written in your own words and sound like you. They stop as soon as the customer replies, and you take over the chat."], ["Which tools does it work with?", "It works with WhatsApp and email, and can read enquiries from your website form or a Google Sheet. We confirm what is possible for your setup before you pay."], ["What happens to enquiries that never reply?", "After the last reminder, they are marked closed. You can still see them in your list and contact them later."]],
-  more: [["Booking & Reminders", "booking"], ["Sales Dashboards", "dash"], ["All Services", "all"]] },
- booking: { crumb: 'Booking Reminders', pick: 'booking', btn: 'Get a Free Quote',
-  h: 'Clinic appointment website and online booking with reminders, so customers show up.', sub: 'A simple booking page plus automatic SMS and WhatsApp reminders that cut missed appointments.',
-  local: "Clinics, salons and service providers in Jaipur, Jodhpur, Bikaner and Pali lose time to missed appointments. Online booking with reminders lets customers book at any hour and helps them remember, so your day runs smoother.", what: 'Online booking lets customers pick a day and time on your website, and automatic reminders go out before the appointment. Horex IT Solutions sets up the booking page and the SMS, WhatsApp or email reminders so you have fewer no-shows.',
-  aeo: [
-   ['What does online booking with reminders do?', 'Customers choose a free time slot on a simple page, on their phone, without calling you. You get the booking instantly, and a reminder is sent to them before the visit. This means fewer phone calls, fewer double bookings and fewer customers forgetting their appointment.'],
-   ['How long does it take and what affects the cost?', 'A basic booking page with reminders is usually ready in about one to two weeks. Cost depends on how many services and staff you have, whether you want WhatsApp, SMS or email reminders, payment on booking, and calendar sync. We quote everything in writing first.'],
-   ['How do I start?', 'Share your services, working hours and how long each appointment takes, using the quote form or WhatsApp +91 9414122762. We reply within 1 working day, suggest a simple setup, and send a written price. Work begins only after you say yes.']],
-  who: ['Clinics, consultants, salons, and service providers relying on client appointments.', 'Businesses suffering from revenue loss due to missed meetings or forgotten bookings.', 'Teams wanting a self-service calendar for clients.'],
-  get: ['Clean, mobile-friendly booking page integrated directly into your site.', 'Automated email, SMS, and WhatsApp reminders sent before appointments.', 'Calendar sync to prevent double-booking.'],
-  steps: ['Share your working hours, service types, and appointment duration.', 'We add the booking page to your website.', 'Clients book slots easily while reminders run in the background.'],
-  faq: [['Can you build a clinic appointment website in Rajasthan?', 'Yes. We build clinic websites with doctor details, timings, a map and an online appointment form, plus WhatsApp or SMS reminders. We work with clinics in Pali, Jaipur, Jodhpur, Bikaner and across Rajasthan, all online.'], ['Does it sync with Google Calendar?', 'Yes, full calendar synchronization is supported.']],
-  more: [['Automatic Lead Follow-up', 'followup'], ['Sales Dashboards', 'dash'], ['All Services', 'all']] },
- dash: { crumb: "Sales Dashboards",
-  pick: "dash",
-  btn: "Get a Free Quote",
-  h: "Sales and lead dashboard for small businesses: see today's numbers on one screen.",
-  sub: "Enquiries, sales and pending follow-ups in one clean view, on your phone or laptop, so you know how your business is doing without opening five sheets.",
-  local: "If you run more than one shop, branch or team, for example in Pali and Jaipur or across Alwar and Sikar, a dashboard puts all your enquiries and sales in one view, so you do not have to call each place to find out how the day went.", what: "A sales and lead dashboard is one simple screen that shows today's enquiries, sales and pending follow-ups, taken from your forms, sheets and messages. Horex IT Solutions builds it around the numbers you already track, and you can open it on your phone or laptop.",
-  aeo: [["What can I see on a sales dashboard?", "It shows the numbers you care about on one screen: new enquiries today, sales this week, follow-ups pending, and which source brings the most customers. It updates automatically from your forms and sheets, so you do not need to add up numbers by hand."], ["Do I have to move my data to use it?", "No. We connect the dashboard to where your numbers already live, such as your enquiry form, Google Sheet or booking list. You keep working the way you do now, and the dashboard reads the data and keeps itself updated, so nothing has to be typed twice."], ["Who can see my business numbers?", "Only the people you choose. The dashboard opens with a private login, and you decide who gets access, such as yourself, a partner or a manager. Some people can be given a smaller view with only the numbers they need, such as daily enquiries."], ["How long does it take and what affects the cost?", "A simple dashboard is usually ready in about one to two weeks. Cost depends on how many numbers and charts you want, where your data is kept today, how many people need access, and whether it must update automatically. We quote everything in writing first."], ["How do I start?", "Tell us which numbers you check every day and where they are stored, using the quote form or WhatsApp +91 9414122762. We reply within 1 working day, suggest a simple dashboard layout, and send a written price. Work begins only after you say yes."]],
-  who: ["Business owners tired of juggling multiple spreadsheets and messy data.", "Founders who want instant visibility into what’s driving sales today.", "Teams needing a single source of truth for daily performance metrics."],
-  get: ["Custom-built, clean dashboard displaying key business metrics.", "Live tracking of leads, conversion rates, and total revenue.", "Accessible securely from any phone, tablet, or laptop."],
-  extra: ["What a dashboard can show", [["New enquiries", "How many came today and this week, and from where: website, WhatsApp, Instagram or calls."], ["Sales and revenue", "Daily and monthly sales, your best-selling items or services, and how you compare with last month."], ["Follow-ups pending", "Which customers still need a reply or a call, so nothing is forgotten."], ["Where customers come from", "Which page, ad or Google listing brings you the most customers."]]],
-  steps: ["Identify the key numbers and metrics you track daily.", "We design and connect your central dashboard.", "Open your screen anytime to see how your business is doing."],
-  faq: [["Can I view the dashboard on my mobile phone?", "Yes, fully responsive across all devices."], ["Is a dashboard different from a spreadsheet?", "A spreadsheet holds the raw numbers. A dashboard reads them and shows the important ones as simple totals and charts, so you can understand your day in a minute."], ["Can it send me a daily summary?", "If you want, we can send a short summary of the day on WhatsApp or email, so you see the key numbers even without opening the dashboard."], ["Do I need to be good with computers?", "No. The dashboard is made to be read at a glance, and we show you how to use it when we hand it over."]],
-  more: [["Automatic Lead Follow-up", "followup"], ["Booking & Reminders", "booking"], ["All Services", "all"]] },
 };
 const art = {
- whatsapp: '<div class="mx-auto w-48 rounded-[2rem] p-3 deep" style="background:#003366"><div class="rounded-[1.5rem] bg-mint p-3 space-y-2.5 min-h-[15rem]"><div class="flex items-center gap-2 pb-1"><span class="w-7 h-7 rounded-full bg-em"></span><span class="h-2 w-16 rounded-full bg-navy/50"></span></div><div class="flex"><span class="block h-8 w-28 rounded-2xl rounded-bl-md bg-white"></span></div><div class="flex justify-end"><span class="block h-8 w-32 rounded-2xl rounded-br-md bg-em"></span></div><div class="flex"><span class="block h-8 w-24 rounded-2xl rounded-bl-md bg-white"></span></div><div class="flex justify-end"><span class="block h-12 w-36 rounded-2xl rounded-br-md bg-em"></span></div></div></div>',
- voice: '<div class="card deep p-6 max-w-sm mx-auto text-center"><div class="mx-auto w-20 h-20 rounded-full bg-em grid place-items-center shadow-[0_0_0_10px_rgba(0,168,107,.18)]"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div class="mt-5 flex items-end justify-center gap-1.5 h-12"><span class="w-1.5 h-4 rounded-full bg-em"></span><span class="w-1.5 h-8 rounded-full bg-em"></span><span class="w-1.5 h-12 rounded-full bg-navy"></span><span class="w-1.5 h-7 rounded-full bg-em"></span><span class="w-1.5 h-10 rounded-full bg-navy"></span><span class="w-1.5 h-5 rounded-full bg-em"></span><span class="w-1.5 h-9 rounded-full bg-em"></span><span class="w-1.5 h-3 rounded-full bg-navy"></span></div><span class="mt-4 inline-block h-2.5 w-28 rounded-full bg-navy/25"></span></div>',
- followup: '<div class="card deep p-5 max-w-sm mx-auto space-y-3"><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div><div class="flex items-center gap-3 pl-4"><span class="w-1 h-6 rounded-full bg-em/40"></span><span class="flex-1 h-9 rounded-2xl bg-cream"></span></div><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-navy grid place-items-center text-white text-xs font-extrabold">2</span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div><div class="flex items-center gap-3 pl-4"><span class="w-1 h-6 rounded-full bg-em/40"></span><span class="flex-1 h-9 rounded-2xl bg-cream"></span></div><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center text-white text-xs font-extrabold">3</span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div></div>',
- booking: '<div class="card deep p-5 max-w-sm mx-auto"><div class="flex items-center justify-between"><span class="h-3 w-24 rounded-full bg-navy/70"></span><span class="w-8 h-8 rounded-full bg-mint grid place-items-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span></div><div class="mt-4 grid grid-cols-7 gap-1.5"><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-em"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-cream"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-navy"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-mint"></span><span class="h-8 rounded-lg bg-cream"></span></div><div class="mt-4 flex gap-2"><span class="flex-1 h-10 rounded-full bg-em"></span><span class="flex-1 h-10 rounded-full bg-cream"></span></div></div>',
- dash: '<div class="card deep p-5 max-w-sm mx-auto"><div class="grid grid-cols-3 gap-2"><span class="h-14 rounded-2xl bg-mint"></span><span class="h-14 rounded-2xl bg-em"></span><span class="h-14 rounded-2xl bg-mint"></span></div><div class="mt-4 flex items-end gap-2 h-28"><span class="flex-1 rounded-t-xl bg-mint h-1/3"></span><span class="flex-1 rounded-t-xl bg-em h-1/2"></span><span class="flex-1 rounded-t-xl bg-mint h-2/5"></span><span class="flex-1 rounded-t-xl bg-em h-3/4"></span><span class="flex-1 rounded-t-xl bg-navy h-full"></span><span class="flex-1 rounded-t-xl bg-em h-2/3"></span></div><div class="mt-3 h-2.5 w-2/3 rounded-full bg-navy/20"></div></div>'
 };
 const grid = (arr, cols) => `<div class="mt-6 grid ${cols} gap-5">${arr.map(t => `<div class="card hov deep p-6 flex gap-3">${tick}<p class="font-semibold leading-relaxed">${t}</p></div>`).join('')}</div>`;
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -502,5 +434,376 @@ Object.keys(SP).forEach(k => {
     if (visible()) arm();
     var prevOnView = window.onView;
     window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'chatbot') arm(); };
+  }
+})();
+
+/* WhatsApp Automation page (/whatsapp): hero with a product preview, quick answers, six niche cards, benefits, process and FAQ for #view-whatsapp.
+   Markup and CSS live in index.html (#view-whatsapp; every rule is scoped under it and every class carries the wh- prefix).
+   Hidden "before" states exist only under html.wh-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="whatsapp" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-whatsapp');
+  if (!root || !root.querySelector('#whFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'wh-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[["Do you set up WhatsApp auto-reply for shops and clinics in Pali and Rajasthan?", "Yes. We set up WhatsApp Business auto-reply for shops, clinics and coaching institutes in Pali, Jaipur, Jodhpur, Kota and across Rajasthan, all online. You test the replies before they go live."], ["Will it work on my regular WhatsApp number?", "Automation runs on the official WhatsApp Business platform. If your number is currently on the regular WhatsApp app, it usually has to be moved to the business platform, or we can set up a new number for automation. We check your number first and explain the options before any work begins."], ["Can customers still talk to a real person?", "Yes. Serious chats are handed to you, and a person can take over any conversation at any time."]];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#whFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="whA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="whA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#whFaq .wh-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.wh-q'), o = !q.classList.contains('open');
+      $$('#whFaq .wh-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.wh-rv,.wh-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('wh-js'); } catch (e) { document.documentElement.classList.remove('wh-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'whatsapp') arm(); };
+  }
+})();
+
+/* AI Voice Agent page (/voice): hero with a product preview, quick answers, six niche cards, benefits, process and FAQ for #view-voice.
+   Markup and CSS live in index.html (#view-voice; every rule is scoped under it and every class carries the vc- prefix).
+   Hidden "before" states exist only under html.vc-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="voice" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-voice');
+  if (!root || !root.querySelector('#vcFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'vc-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[["Does the voice sound robotic?", "We choose natural-sounding voices and test them with you before going live, so you can hear exactly how calls will sound."]];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#vcFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="vcA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="vcA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#vcFaq .vc-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.vc-q'), o = !q.classList.contains('open');
+      $$('#vcFaq .vc-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.vc-rv,.vc-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('vc-js'); } catch (e) { document.documentElement.classList.remove('vc-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'voice') arm(); };
+  }
+})();
+
+/* Lead Follow-up page (/followup): hero with a product preview, quick answers, six niche cards, benefits, process and FAQ for #view-followup.
+   Markup and CSS live in index.html (#view-followup; every rule is scoped under it and every class carries the fu- prefix).
+   Hidden "before" states exist only under html.fu-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="followup" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-followup');
+  if (!root || !root.querySelector('#fuFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'fu-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[["Can I customize the follow-up messages?", "Yes. Every message is written in your brand voice, and the wording can be changed whenever you like."], ["Will customers feel they are talking to a machine?", "No. Messages are written naturally in your own tone, and they stop as soon as the customer replies."], ["Which tools does it work with?", "It works with website forms, Google Sheets, the WhatsApp Business API and email."], ["What happens to enquiries that never reply?", "After the Day 7 check-in with no reply, the lead is marked closed cleanly, so your list stays tidy."]];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#fuFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="fuA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="fuA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#fuFaq .fu-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.fu-q'), o = !q.classList.contains('open');
+      $$('#fuFaq .fu-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.fu-rv,.fu-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('fu-js'); } catch (e) { document.documentElement.classList.remove('fu-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'followup') arm(); };
+  }
+})();
+
+/* Booking & Reminders page (/booking): hero with a product preview, quick answers, six niche cards, benefits, process and FAQ for #view-booking.
+   Markup and CSS live in index.html (#view-booking; every rule is scoped under it and every class carries the bk- prefix).
+   Hidden "before" states exist only under html.bk-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="booking" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-booking');
+  if (!root || !root.querySelector('#bkFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'bk-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[["Can you build a clinic appointment website in Rajasthan?", "Yes. We build clinic websites with doctor details, timings, a map and an online appointment form, plus WhatsApp or SMS reminders, across Pali, Jaipur, Jodhpur, Bikaner and Rajasthan, all online."], ["Does it sync with Google Calendar?", "Yes. Calendar sync prevents double-bookings."]];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#bkFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="bkA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="bkA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#bkFaq .bk-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.bk-q'), o = !q.classList.contains('open');
+      $$('#bkFaq .bk-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.bk-rv,.bk-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('bk-js'); } catch (e) { document.documentElement.classList.remove('bk-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'booking') arm(); };
+  }
+})();
+
+/* Sales Dashboards page (/dash): hero with a product preview, quick answers, six niche cards, benefits, process and FAQ for #view-dash.
+   Markup and CSS live in index.html (#view-dash; every rule is scoped under it and every class carries the ds- prefix).
+   Hidden "before" states exist only under html.ds-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="dash" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-dash');
+  if (!root || !root.querySelector('#dsFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'ds-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[["Can I view the dashboard on my mobile phone?", "Yes. The dashboard is fully responsive and works on phones, tablets and laptops."], ["Is a dashboard different from a spreadsheet?", "Yes. A dashboard is a visual, live summary you can read at a glance, without scrolling through rows."], ["Can it send me a daily summary?", "Yes. An optional daily snapshot can be sent to you on WhatsApp or email."], ["Do I need to be good with computers?", "No. It is built to be simple and easy to read at a glance."]];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#dsFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="dsA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="dsA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#dsFaq .ds-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.ds-q'), o = !q.classList.contains('open');
+      $$('#dsFaq .ds-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.ds-rv,.ds-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('ds-js'); } catch (e) { document.documentElement.classList.remove('ds-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'dash') arm(); };
+  }
+})();
+
+/* Online Orders page (/orders): hero with a product preview, quick answers, six niche cards, benefits, process and FAQ for #view-orders.
+   Markup and CSS live in index.html (#view-orders; every rule is scoped under it and every class carries the od- prefix).
+   Hidden "before" states exist only under html.od-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="orders" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-orders');
+  if (!root || !root.querySelector('#odFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'od-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[["Do I need to pay commission on each order?", "No. Direct orders come to your own website or WhatsApp. Only standard payment-gateway charges apply if online payment is added."], ["Can customers pay by UPI or Cash on Delivery?", "Yes, depending on your written scope."], ["Can I update prices or mark items out of stock?", "Yes. We include a simple way to update items anytime."]];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#odFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="odA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="odA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#odFaq .od-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.od-q'), o = !q.classList.contains('open');
+      $$('#odFaq .od-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.od-rv,.od-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('od-js'); } catch (e) { document.documentElement.classList.remove('od-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'orders') arm(); };
+  }
+})();
+
+/* Invoices & Payment Reminders page (/invoices): hero with a product preview, quick answers, six niche cards, benefits, process and FAQ for #view-invoices.
+   Markup and CSS live in index.html (#view-invoices; every rule is scoped under it and every class carries the iv- prefix).
+   Hidden "before" states exist only under html.iv-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="invoices" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-invoices');
+  if (!root || !root.querySelector('#ivFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'iv-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[["Do reminders stop automatically once someone pays?", "Yes, as soon as the bill is marked paid."], ["Can I customize the reminder wording?", "Yes. The wording is tailored to your polite, brand-friendly tone."], ["Can it include my UPI or payment link?", "Yes. It can include your UPI ID, bank details or a payment gateway link."]];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#ivFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="ivA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="ivA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#ivFaq .iv-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.iv-q'), o = !q.classList.contains('open');
+      $$('#ivFaq .iv-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.iv-rv,.iv-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('iv-js'); } catch (e) { document.documentElement.classList.remove('iv-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'invoices') arm(); };
   }
 })();

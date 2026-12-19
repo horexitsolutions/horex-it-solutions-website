@@ -35,6 +35,8 @@
     followup: ['Automatic Lead Follow-up', 'Business automation'],
     booking:  ['Online Booking and Appointment Reminders', 'Online booking software'],
     dash:     ['Sales and Lead Dashboards', 'Business dashboards'],
+    orders:   ['Online Orders from Website and WhatsApp', 'Online ordering system'],
+    invoices: ['Invoices and Payment Reminders', 'Invoicing and payment reminder automation'],
     uiux:     ['UI/UX Design for Websites and Apps', 'UI/UX design'],
     services: ['Website Design, Mobile App, SEO and AI Chatbot Services', 'Website design and digital marketing services']
   };
@@ -107,6 +109,34 @@
     });
     root.querySelectorAll('[data-cb-faq] .cb-q').forEach(function (f) {
       var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.cb-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
+    root.querySelectorAll('[data-wh-faq] .wh-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.wh-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
+    root.querySelectorAll('[data-vc-faq] .vc-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.vc-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
+    root.querySelectorAll('[data-fu-faq] .fu-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.fu-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
+    root.querySelectorAll('[data-bk-faq] .bk-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.bk-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
+    root.querySelectorAll('[data-ds-faq] .ds-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.ds-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
+    root.querySelectorAll('[data-od-faq] .od-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.od-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
+    root.querySelectorAll('[data-iv-faq] .iv-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.iv-body p'));
       if (q && a) pairs.push([q, a]);
     });
     root.querySelectorAll('[data-gb-faq] .gb-q').forEach(function (f) {

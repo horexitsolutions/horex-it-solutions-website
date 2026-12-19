@@ -19,7 +19,7 @@ const PUB = path.join(__dirname, '..', 'public');
 /* Routes that target search keywords (local + service) get their own static snapshot, so Google and AI crawlers see the
    right <title>, description, canonical, H1, copy, FAQ and JSON-LD without running JavaScript. Home is index.html itself. */
 const DEFAULT = ['website', 'app', 'chatbot', 'whatsapp', 'gbp', 'seo', 'audit', 'services', 'freetools', 'contact', 'demo', 'booking',
-  'qr', 'dash', 'followup', 'businessPlan'];
+  'qr', 'dash', 'followup', 'businessPlan', 'orders', 'invoices', 'voice'];
 const SITE = 'https://horexitsolutions.com';
 /* the three static blocks in index.html's <head> are never copied from a page; everything else with id schema-* is page JSON-LD */
 const STATIC_LD = ['schema-organization', 'schema-website', 'schema-localbusiness'];

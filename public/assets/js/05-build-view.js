@@ -14,7 +14,7 @@ const LISTS = [
 ];
 const names = {}; LISTS.forEach(l => l[2].forEach(i => names[i[0]] = i[1]));
 const sel = new Set(); let demo = false;
-const PAGES = { website: 'website', app: 'app', gbp: 'gbp', seo: 'seo', meta: 'meta', social: 'social', chatbot: 'chatbot', whatsapp: 'whatsapp', voice: 'voice', followup: 'followup', booking: 'booking', dash: 'dash' };
+const PAGES = { website: 'website', app: 'app', gbp: 'gbp', seo: 'seo', meta: 'meta', social: 'social', chatbot: 'chatbot', whatsapp: 'whatsapp', voice: 'voice', followup: 'followup', booking: 'booking', dash: 'dash', invoices: 'invoices', orders: 'orders' };
 
 $('#svcLists').innerHTML = LISTS.map((l, n) => `<section><div class="flex items-start gap-4"><span class="w-11 h-11 rounded-2xl bg-navy text-white font-extrabold grid place-items-center shrink-0">${n + 1}</span><div><h2 class="text-2xl sm:text-3xl font-extrabold">${l[0]}</h2><p class="mt-1 text-slate2">${l[1]}</p></div></div>
  <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">${l[2].map(i => `<div class="svc card hov deep p-5 flex flex-col" data-id="${i[0]}">

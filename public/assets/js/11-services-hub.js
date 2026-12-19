@@ -100,8 +100,8 @@
    ['Save time','Automate routine','Let software handle the daily routine.','Follow-ups, bookings, bills and orders run on their own, and one dashboard shows how the business is doing.',[
     ['followup','follow','Lead follow-up','Every enquiry gets a reply without you chasing.',1],
     ['booking','book','Booking and reminders','Customers book alone and never forget.',1],
-    ['invoices','inv','Invoices and payment reminders','Bills go out and dues get chased for you.',0],
-    ['orders','ord','Online orders','Take orders from your site or WhatsApp.',0],
+    ['invoices','inv','Invoices and payment reminders','Bills go out and dues get chased for you.',1],
+    ['orders','ord','Online orders','Take orders from your site or WhatsApp.',1],
     ['dash','dash','Dashboards','See sales and leads on one screen.',1]]]
   ];
   /* ---------- per-service illustrations ---------- */
