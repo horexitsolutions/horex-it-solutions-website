@@ -2,19 +2,6 @@
 const tick = '<svg class="shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const TRUST = 'Free to ask. We reply within 1 working day.';
 const SP = {
- chatbot: { crumb: 'AI Chatbots', pick: 'chatbot',
-  h: 'WhatsApp AI chatbot for business in India that replies to customers automatically.', sub: 'Answer customer questions day and night, collect enquiries, and save hours every week with simple automation.',
-  local: "Customers in Rajasthan write in Hindi, English and Hinglish, often late in the evening after the shop closes. A chatbot can answer in the language they use, so a clinic in Bikaner or a store in Ajmer does not lose enquiries overnight.", what: 'An AI chatbot is a smart assistant on your website or WhatsApp that answers common customer questions instantly, collects names and phone numbers, and passes serious enquiries to you. Horex IT Solutions builds it from your own prices, timings and FAQs, and adds simple workflow automation.',
-  aeo: [
-   ['What does an AI chatbot do for my business?', 'It answers customer questions instantly, even at night or on holidays, using your own prices, timings and details. It collects the visitor\'s name and phone number and sends you the enquiry. You miss fewer customers and spend less time answering the same questions again and again.'],
-   ['How long does it take to set up a chatbot?', 'A basic chatbot trained on your common questions is usually ready in about one to two weeks after you share your business details. Chatbots connected to WhatsApp, booking or customer lists take longer. We test it with you and show how it replies before it goes live.'],
-   ['What affects the cost of an AI chatbot?', 'Cost depends on where the chatbot runs (website, WhatsApp or both), how much business information it must know, languages such as Hindi and English, and whether it connects to your booking or customer sheet. WhatsApp message charges may apply. We quote everything in writing first.'],
-   ['How do I start?', 'Send your common customer questions, price list and business details through the quote form or WhatsApp +91 9414122762. We reply within 1 working day, suggest what to automate first, and share a simple plan and price before any work begins.']],
-  who: ['Businesses receiving enquiries outside working hours or on weekends.', 'Shops and service websites wanting customers to get answers without waiting.', 'Founders who want to answer, qualify and follow up leads without hiring extra support staff.'],
-  get: ['A chatbot trained on your own products, prices and services.', 'Automatic lead capture: names, phone numbers and questions come to you.', 'Setup on your website or WhatsApp, plus simple automation that saves daily work.'],
-  steps: ['Share your common questions, pricing details and website info.', 'We build and test your chatbot with your approval.', 'We put it live on your website or WhatsApp so every visitor gets an instant reply.'],
-  faq: [['Can you build a WhatsApp AI chatbot for my business in India?', 'Yes. We build WhatsApp and website chatbots for businesses anywhere in India, with replies in Hindi, English or Hinglish. We start from your own prices, timings and FAQs, and your team can take over any chat.'], ['Can the bot speak in Hindi or regional languages?', 'Yes, multilingual capabilities are fully supported.'], ['Will the chatbot give wrong answers?', 'We set it up to answer only from the details you give us, and to pass the chat to you when it is not sure.'], ['Can the chatbot work on WhatsApp?', 'Yes. We can set it up on your website, on WhatsApp, or both.'], ['What is simple workflow automation?', 'It means small tasks run by themselves, for example sending every new enquiry to your phone and a sheet, and replying to the customer automatically.']],
-  more: [['WhatsApp Auto-Reply', 'whatsapp'], ['Automatic Lead Follow-up', 'followup'], ['All Services', 'all']] },
  whatsapp: { crumb: 'WhatsApp Automation', pick: 'whatsapp',
   h: 'WhatsApp auto-reply that answers customers and books them for you.', sub: 'Never miss a customer message. Instant replies, simple menus and booking options on WhatsApp.',
   local: "For many shops, clinics and institutes in Rajasthan, WhatsApp is the first place a customer messages. Auto-reply helps a sweet shop in Bikaner or a coaching centre in Kota answer prices, timings and admission questions at once, even in the rush hour.", what: 'WhatsApp automation sends instant replies to customers who message your business number, shows menus for prices and bookings, and hands serious chats to you. Horex IT Solutions sets it up on the official WhatsApp Business platform so customers get answers in seconds.',
@@ -80,7 +67,6 @@ const SP = {
   more: [["Automatic Lead Follow-up", "followup"], ["Booking & Reminders", "booking"], ["All Services", "all"]] },
 };
 const art = {
- chatbot: '<div class="card deep p-4 max-w-sm mx-auto"><div class="flex items-center gap-2 pb-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center text-white font-extrabold">H</span><span class="h-2.5 w-24 rounded-full bg-navy/60"></span></div><div class="rounded-2xl bg-cream p-3 space-y-2.5"><div class="flex justify-end"><span class="block h-9 w-40 rounded-2xl rounded-br-md bg-navy"></span></div><div class="flex"><span class="block h-9 w-48 rounded-2xl rounded-bl-md bg-white soft"></span></div><div class="flex"><span class="flex gap-1.5 rounded-2xl bg-white soft px-4 py-3.5"><span class="dot"></span><span class="dot"></span><span class="dot"></span></span></div></div><div class="mt-3 flex gap-2"><span class="flex-1 h-10 rounded-full bg-cream"></span><span class="w-10 h-10 rounded-full bg-em"></span></div></div>',
  whatsapp: '<div class="mx-auto w-48 rounded-[2rem] p-3 deep" style="background:#003366"><div class="rounded-[1.5rem] bg-mint p-3 space-y-2.5 min-h-[15rem]"><div class="flex items-center gap-2 pb-1"><span class="w-7 h-7 rounded-full bg-em"></span><span class="h-2 w-16 rounded-full bg-navy/50"></span></div><div class="flex"><span class="block h-8 w-28 rounded-2xl rounded-bl-md bg-white"></span></div><div class="flex justify-end"><span class="block h-8 w-32 rounded-2xl rounded-br-md bg-em"></span></div><div class="flex"><span class="block h-8 w-24 rounded-2xl rounded-bl-md bg-white"></span></div><div class="flex justify-end"><span class="block h-12 w-36 rounded-2xl rounded-br-md bg-em"></span></div></div></div>',
  voice: '<div class="card deep p-6 max-w-sm mx-auto text-center"><div class="mx-auto w-20 h-20 rounded-full bg-em grid place-items-center shadow-[0_0_0_10px_rgba(0,168,107,.18)]"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div class="mt-5 flex items-end justify-center gap-1.5 h-12"><span class="w-1.5 h-4 rounded-full bg-em"></span><span class="w-1.5 h-8 rounded-full bg-em"></span><span class="w-1.5 h-12 rounded-full bg-navy"></span><span class="w-1.5 h-7 rounded-full bg-em"></span><span class="w-1.5 h-10 rounded-full bg-navy"></span><span class="w-1.5 h-5 rounded-full bg-em"></span><span class="w-1.5 h-9 rounded-full bg-em"></span><span class="w-1.5 h-3 rounded-full bg-navy"></span></div><span class="mt-4 inline-block h-2.5 w-28 rounded-full bg-navy/25"></span></div>',
  followup: '<div class="card deep p-5 max-w-sm mx-auto space-y-3"><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div><div class="flex items-center gap-3 pl-4"><span class="w-1 h-6 rounded-full bg-em/40"></span><span class="flex-1 h-9 rounded-2xl bg-cream"></span></div><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-navy grid place-items-center text-white text-xs font-extrabold">2</span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div><div class="flex items-center gap-3 pl-4"><span class="w-1 h-6 rounded-full bg-em/40"></span><span class="flex-1 h-9 rounded-2xl bg-cream"></span></div><div class="flex items-center gap-3"><span class="w-9 h-9 rounded-full bg-em grid place-items-center text-white text-xs font-extrabold">3</span><span class="flex-1 h-9 rounded-2xl bg-mint"></span></div></div>',
@@ -463,5 +449,58 @@ Object.keys(SP).forEach(k => {
     if (visible()) arm();
     var prevOnView = window.onView;
     window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'social') arm(); };
+  }
+})();
+
+/* AI Chatbots page (/chatbot): hero with WhatsApp chat preview, quick answers, six niche cards, benefits, process and FAQ for #view-chatbot.
+   Markup and CSS live in index.html (#view-chatbot; every rule is scoped under it and every class carries the cb- prefix).
+   Hidden "before" states exist only under html.cb-js, which this script adds after everything is set up, so if anything here
+   fails the page stays fully visible. The hero is never hidden. Reveal uses IntersectionObserver with a 2500ms fallback that
+   starts when the page is shown; reduced motion shows the final state directly.
+   FAQPage / Service / HowTo / BreadcrumbList JSON-LD is built from the visible page by 21-schema.js (HXSchema.sync).
+   The data-pick="chatbot" buttons open the existing quote form through the global data-pick handler in 06-website-page.js. */
+(function () {
+  var root = document.getElementById('view-chatbot');
+  if (!root || !root.querySelector('#cbFaq')) return;
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var STATE = { 'in': 1, open: 1, on: 1 };
+  function P(h) {
+    return h.replace(/class="([^"]*)"/g, function (m, c) {
+      return 'class="' + c.split(/\s+/).filter(Boolean).map(function (x) { return STATE[x] ? x : 'cb-' + x; }).join(' ') + '"';
+    });
+  }
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  var FAQ=[["Can you build a WhatsApp AI chatbot for my business in India?", "Yes. We build WhatsApp and website chatbots for businesses anywhere in India, with replies in Hindi, English or Hinglish. We start from your own prices, timings and FAQs, and your team can take over any chat."], ["Can the bot speak in Hindi or regional languages?", "Yes, multilingual capabilities are fully supported."], ["Will the chatbot give wrong answers?", "We set it up to answer only from the details you give us, and to pass the chat to you when it is not sure."], ["Can the chatbot work on WhatsApp?", "Yes. We can set it up on your website, on WhatsApp, or both."], ["What is simple workflow automation?", "It means small tasks run by themselves, for example sending every new enquiry to your phone and a sheet, and replying to the customer automatically."]];
+
+  /* FAQ accordion (rebuilt from scratch each time, so the pre-rendered snapshot never doubles up) */
+  var f = $('#cbFaq');
+  f.innerHTML = P(FAQ.map(function (x, i) {
+    return '<div class="q rv" style="--i:' + (i % 3) + '"><h3><button type="button" aria-expanded="false" aria-controls="cbA' + i + '"><span>' + esc(x[0]) + '</span><span class="pm" aria-hidden="true"></span></button></h3><div class="body" id="cbA' + i + '" role="region"><div><p>' + esc(x[1]) + '</p></div></div></div>';
+  }).join(''));
+  $$('#cbFaq .cb-q button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.cb-q'), o = !q.classList.contains('open');
+      $$('#cbFaq .cb-q.open').forEach(function (x) { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (o) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  /* scroll reveal: hero is never hidden; the 2500ms fallback shows everything once the page is on screen */
+  var items = $$('.cb-rv,.cb-steps'), done = false, armed = false;
+  function showAll() { if (done) return; done = true; items.forEach(function (e) { e.classList.add('in'); }); }
+  function visible() { return !root.classList.contains('hidden'); }
+  function arm() { if (armed || done) return; armed = true; setTimeout(showAll, 2500); }
+  if (RM || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (e) { io.observe(e); });
+    try { document.documentElement.classList.add('cb-js'); } catch (e) { document.documentElement.classList.remove('cb-js'); }
+    if (visible()) arm();
+    var prevOnView = window.onView;
+    window.onView = function (view) { if (prevOnView) prevOnView(view); if (view === 'chatbot') arm(); };
   }
 })();

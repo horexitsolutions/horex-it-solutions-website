@@ -105,6 +105,10 @@
       var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.so-body p'));
       if (q && a) pairs.push([q, a]);
     });
+    root.querySelectorAll('[data-cb-faq] .cb-q').forEach(function (f) {
+      var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.cb-body p'));
+      if (q && a) pairs.push([q, a]);
+    });
     root.querySelectorAll('[data-gb-faq] .gb-q').forEach(function (f) {
       var q = txt(f.querySelector('button > span')), a = txt(f.querySelector('.gb-body p'));
       if (q && a) pairs.push([q, a]);
