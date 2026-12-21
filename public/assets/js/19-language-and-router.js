@@ -1344,6 +1344,9 @@ const HI = {
 "Ready to get found on Google Maps?": "Google Maps पर मिलने के लिए तैयार हैं?"
 });
 (function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+  "For founders who know what they want to build and plan to invest in it. No plans, no advice, just the work. Pick what you need from the four lists below. Send one form. We reply within 1 working day. We work with founders and businesses across Rajasthan, online, wherever you are.": "उन फाउंडर्स के लिए जो जानते हैं कि उन्हें क्या बनाना है और उसमें निवेश करने की योजना है। कोई प्लान नहीं, कोई सलाह नहीं, बस काम। नीचे की चार लिस्ट से जो चाहिए चुनिए। एक फ़ॉर्म भेजिए। हम 1 कार्य-दिवस में जवाब देते हैं। हम राजस्थान भर के फ़ाउंडर्स और बिज़नेस के साथ ऑनलाइन काम करते हैं, आप जहाँ भी हों।"
+});
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
   "WhatsApp Automation": "WhatsApp ऑटोमेशन",
   "WhatsApp automation · Pali, Rajasthan": "WhatsApp ऑटोमेशन · पाली, राजस्थान",
   "WhatsApp auto-reply that": "WhatsApp ऑटो-रिप्लाई जो",
@@ -1970,7 +1973,7 @@ const HI = {
   const SITE = 'https://horexitsolutions.com';
   const GA_ID = 'G-8B5HWVRE2M';
 
-  const views = ['home','audit','report','build','website','app','gbp','seo','meta',
+  const views = ['home','audit','report','website','app','gbp','seo','meta',
     'social','chatbot','whatsapp','voice','followup','booking','dash','orders','invoices','demo','qr',
     'quote','services','contact','freetools','names','buildsite','budgetPlanner','breakEven','businessPlan','walink',
     'uiux','terms','privacy','refunds','shipping','disclaimer'];
@@ -1984,6 +1987,9 @@ const HI = {
   PATH_MAP['/businessplan']  = 'businessPlan';
   PATH_MAP['/buildsite']     = 'buildsite';
   PATH_MAP['/walink']        = 'walink';
+  /* /build was merged into /services: keep the old path working as an alias that lands on the quote block */
+  PATH_MAP['/build']         = 'services';
+  var viaBuild = false;
 
   /* view key → clean path */
   function viewToPath(v) {
@@ -2123,10 +2129,12 @@ const HI = {
     }
 
     var key = PATH_MAP[path] || PATH_MAP[path.toLowerCase()];
+    if (path.toLowerCase().replace(/\/+$/, '') === '/build') viaBuild = true;
     return views.includes(key) ? key : 'home';
   }
 
   function route(v, scroll, fromPopState) {
+    if (v === 'build') { v = 'services'; scroll = scroll || 'svBuild'; }
     if (!views.includes(v)) v = 'home';
 
     /* Show/hide views */
@@ -2185,7 +2193,7 @@ const HI = {
 
   /* Initial load */
   var initView = resolveView();
-  route(initView, null, true);
+  route(initView, viaBuild ? 'svBuild' : null, true);
   /* Replace initial history entry with state so popstate works on first back */
   try { history.replaceState({ view: initView }, '', viewToPath(initView)); } catch (e) {}
 })();
