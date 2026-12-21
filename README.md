@@ -29,7 +29,7 @@ public/
         ├── 02-home.js                   Home: services tabs, chat demo, mobile menu
         ├── 03-audit-wizard.js           Free business audit: 8-step form
         ├── 04-audit-report.js           Audit report: scoring engine and bilingual report
-        ├── 05-build-view.js             "Starting a business" service picker
+        ├── 05-build-view.js             service picker and quote form (now shown inside /services)
         ├── 06-website-page.js           Website service page
         ├── 07-service-pages.js          App, Google Business Profile, SEO, Meta Ads, Social Media,
         │                                Chatbot, WhatsApp Agent, Voice Agent, Lead Follow-up,

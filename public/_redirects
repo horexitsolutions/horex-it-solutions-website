@@ -9,3 +9,7 @@
 #     * it is not needed: with no top-level 404.html, Cloudflare Pages already serves /index.html
 #       for clean SPA paths such as /walink, /voice, /audit, /uiux, /privacy. Do NOT add a 404.html,
 #       or that stops working.
+#
+# /build was merged into /services (checklist + quote form now live there). Old links keep working.
+/build   /services   301
+/build/  /services   301

@@ -748,7 +748,7 @@ html.hm-js #view-home .zrv{transition:opacity .9s var(--ease),transform 1.1s var
     <p class="lead zrv" style="--rd:.2s">Horex IT Solutions is a website developer and app development team in Pali, Rajasthan. We build business websites, mobile apps, Google Maps listings and WhatsApp AI chatbots for shops, clinics, coaching institutes and startups across Rajasthan and India.</p>
     <div class="paths zrv" style="--rd:.3s" aria-label="Quick paths">
      <a class="path p1" href="/audit" data-go="audit" data-ev="hero_checkup"><b><span>Get Free Checkup</span><svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><small>For growing businesses: see what to fix first on your website and Google listing.</small></a>
-     <a class="path p2" href="/build" data-go="build" data-ev="hero_build"><b><span>Build My Business</span><svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><small>For new startups: start with a name and website, then win your first customers.</small></a>
+     <a class="path p2" href="/services#svBuild" data-go="services" data-scroll="svBuild" data-ev="hero_build"><b><span>Build My Business</span><svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><small>For new startups: start with a name and website, then win your first customers.</small></a>
     </div>
     <div class="kps zrv" style="--rd:.4s" aria-label="Horex at a glance in numbers">
      <div class="kp"><b><span data-count="2">2</span> min</b><small>to fill the form</small></div>
@@ -1390,56 +1390,6 @@ html.au-js #view-audit .au-rv, html.au-js #view-audit .au-mk .au-w>span{opacity:
   <div class="glow top-[44rem] -left-28 w-96 h-96" style="background:radial-gradient(circle,rgba(0,51,102,.2),transparent 70%)"></div>
   <div id="reportRoot" class="relative max-w-5xl mx-auto px-5 pb-16 space-y-14"></div>
 </main></div>
-<div id="view-build" class="hidden">
-<main class="relative overflow-hidden">
-  <div class="glow -top-24 -right-24 w-[28rem] h-[28rem]" style="background:radial-gradient(circle,rgba(0,168,107,.35),transparent 70%)"></div>
-  <div class="glow top-[50rem] -left-28 w-96 h-96" style="background:radial-gradient(circle,rgba(0,51,102,.2),transparent 70%)"></div>
-  <div class="relative max-w-6xl mx-auto px-5 pb-16">
-    <nav class="pt-8 text-sm font-semibold text-slate2 flex items-center gap-2" aria-label="Breadcrumb"><a href="/" data-go="home" class="hover:text-em2 transition">Home</a><span>/</span><span class="text-navy">Starting a business</span></nav>
-
-    <section class="pt-8 pb-10 grid lg:grid-cols-3 gap-8 items-end">
-      <div class="lg:col-span-2">
-        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">You know the business. We build it.</h1>
-        <p class="mt-5 text-lg text-slate2 leading-relaxed">For founders who know what they want to build and plan to invest in it. No plans, no advice, just the work. Pick what you need from the four lists below. Send one form. We reply within 1 working day. We work with founders and businesses across Rajasthan, online, wherever you are.</p>
-      </div>
-      <div class="card deep p-6 text-center">
-        <a href="/build" data-go="build" data-scroll="quote" class="btn inline-block bg-em hover:bg-em2 text-white font-extrabold px-8 py-3.5 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.22)]">Get a quote</a>
-        <p class="mt-3 text-sm text-slate2 font-semibold">Free to ask. You get a written quote before anything starts.</p>
-      </div>
-    </section>
-
-    <div id="svcLists" class="space-y-14"></div>
-
-    <section class="mt-14 grid md:grid-cols-2 gap-5">
-      <div class="card deep p-6 flex gap-4 items-start" style="background:#E4F6EE"><span class="w-11 h-11 rounded-full bg-em text-white font-extrabold grid place-items-center shrink-0">?</span><p class="font-semibold leading-relaxed">Not sure what to ask for? Tick what sounds close in the form. We will help you pick.</p></div>
-      <div class="card deep p-6 flex flex-wrap gap-x-3 gap-y-2 items-center"><span class="font-semibold">Already running a growing business?</span><a href="/audit" data-go="audit" class="font-extrabold text-em2 hover:text-em transition">Get the free audit →</a></div>
-    </section>
-
-    <section id="quote" class="mt-14 card deep p-6 sm:p-10">
-      <h2 class="text-3xl sm:text-4xl font-extrabold">You know the business. We build it.</h2>
-      <p class="mt-3 text-slate2 text-lg">Tell us what you need. We reply within 1 working day.</p>
-      <div id="qForm" class="mt-6">
-        <div id="selSummary" class="rounded-2xl bg-mint p-4 text-sm font-semibold text-slate2"></div>
-        <div class="grid sm:grid-cols-2 gap-x-5">
-          <div><label class="lbl" for="q-name">Your name</label><input id="q-name" class="inp" type="text" autocomplete="name" placeholder="Your full name"></div>
-          <div><label class="lbl" for="q-mobile">Mobile number</label><input id="q-mobile" class="inp" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number"></div>
-        </div>
-        <label class="lbl" for="q-email">Email</label><input id="q-email" class="inp" type="email" autocomplete="email" placeholder="you@business.com">
-        <label class="lbl" for="q-brief">Project brief / requirements</label><textarea id="q-brief" class="inp" rows="5" placeholder="Tell us what you want to build, who it is for, and any deadline."></textarea>
-        <p id="qErr" role="alert" class="hidden mt-5 rounded-2xl bg-amber-100 text-navy text-sm font-semibold px-4 py-3"></p>
-        <button id="qSubmit" type="button" class="btn mt-6 bg-em hover:bg-em2 text-white font-extrabold text-lg px-10 py-4 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.2)]">Get a quote</button>
-        <p class="mt-3 text-sm text-slate2 font-semibold">Free to ask. We reply within 1 working day.</p>
-      </div>
-      <div id="qDone" class="hidden text-center py-6">
-        <div class="mx-auto w-20 h-20 rounded-full bg-em grid place-items-center shadow-[0_0_0_10px_rgba(0,168,107,.18)]"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-        <h3 class="mt-6 text-3xl font-extrabold"><span>Thank you,</span> <span id="qDoneName"></span>!</h3>
-        <p class="mt-3 text-slate2 text-lg max-w-md mx-auto">We got your request. We will reply within 1 working day with a written quote.</p>
-        <p class="mt-6 text-sm font-semibold text-slate2">Need help right now?</p><div class="mt-3 flex flex-wrap justify-center gap-3"><a href="tel:+919414122762" class="btn bg-em hover:bg-em2 text-white font-extrabold px-6 py-3 rounded-full">Call +91 9414122762</a><a href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" class="btn bg-white text-navy border-2 border-navy hover:bg-navy hover:text-white font-extrabold px-6 py-3 rounded-full">WhatsApp us</a></div>
-      </div>
-    </section>
-  </div>
-</main>
-</div>
 <div id="view-website" class="hidden"><style>
 #view-website{font-family:var(--font);color:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
 #view-website *,#view-website *::before,#view-website *::after{box-sizing:border-box}
@@ -11153,7 +11103,62 @@ html.dx-js #view-demo .dx-rv, html.dx-js #view-demo .dx-mk .dx-w>span{opacity:1!
       <div class="sv-dir" id="svChips"><a href="/audit" data-go="audit" class="sv-tile sv-rv" style="--d:0ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 11l2 2 3.5-4"/></svg></span><b>Free website SEO &amp; speed checkup</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/demo" data-go="demo" class="sv-tile sv-rv" style="--d:45ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 8.5v5l4-2.5zM7 21h10"/></svg></span><b>Free demo website</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/build" data-go="build" class="sv-tile sv-rv" style="--d:90ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9zM9 15l-2 5 5-2M15 15l2 5-5-2"/><circle cx="12" cy="10" r="1.5"/></svg></span><b>Start a new business online</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/freetools" data-go="freetools" class="sv-tile sv-rv" style="--d:135ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></span><b>Free business tools</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/qr" data-go="qr" class="sv-tile sv-rv" style="--d:180ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2h-2zM18 14h2v6h-4M14 18v2"/></svg></span><b>Google review QR poster</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/walink" data-go="walink" class="sv-tile sv-rv" style="--d:225ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><b>WhatsApp link &amp; QR maker</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/budgetPlanner" data-go="budgetPlanner" class="sv-tile sv-rv" style="--d:270ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/></svg></span><b>Startup budget planner</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/breakEven" data-go="breakEven" class="sv-tile sv-rv" style="--d:315ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16M5 20h14M5 8h14M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/></svg></span><b>Price &amp; break-even calculator</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/names" data-go="names" class="sv-tile sv-rv" style="--d:360ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg></span><b>Business name generator</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/quote" data-go="quote" class="sv-tile sv-hot sv-rv" style="--d:405ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span><b>Get a free quote</b><span class="sv-ar" aria-hidden="true"></span></a><a href="/contact" data-go="contact" class="sv-tile sv-alt sv-rv" style="--d:450ms"><span class="sv-ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>Contact Horex IT Solutions</b><span class="sv-ar" aria-hidden="true"></span></a></div>
     </section>
 
-    <section class="sv-sec" id="svFaqSec" aria-labelledby="svFaqH"><div class="sv-faq-wrap"><h2 id="svFaqH" class="sv-mh" style="text-align:center">Frequently Asked Questions</h2><div id="svFaqs" data-sv-faq><div class="sv-faq sv-rv open" style="--d:0ms"><button type="button" aria-expanded="true" aria-controls="svfa0"><span>Which service should I start with?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa0" role="region"><div><p>If you already have a business, start with the free audit. It shows what is stopping customers from finding you. If you are starting a new business, start with a website and a Google Business Profile.</p></div></div></div><div class="sv-faq sv-rv" style="--d:70ms"><button type="button" aria-expanded="false" aria-controls="svfa1"><span>Do I need to know technical words to work with you?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa1" role="region"><div><p>No. Tell us what you want in simple words, in English or Hindi. We explain everything in plain language and send a written plan and price before any work starts.</p></div></div></div><div class="sv-faq sv-rv" style="--d:140ms"><button type="button" aria-expanded="false" aria-controls="svfa2"><span>Can I pick more than one service?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa2" role="region"><div><p>Yes. Many businesses combine a website, Google Maps setup and a chatbot or WhatsApp auto-reply. On the quote form you can pick up to three services, and we help you choose the right order.</p></div></div></div><div class="sv-faq sv-rv" style="--d:210ms"><button type="button" aria-expanded="false" aria-controls="svfa3"><span>Do you work with businesses in my city in Rajasthan?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa3" role="region"><div><p>Yes. We are based in Pali and work with businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar and other towns across Rajasthan, mostly by phone, WhatsApp and email.</p></div></div></div><div class="sv-faq sv-rv" style="--d:280ms"><button type="button" aria-expanded="false" aria-controls="svfa4"><span>Do you have app developers for Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa4" role="region"><div><p>Yes. Our team in Pali builds Android and iOS apps for businesses in all of these cities and works online by phone, WhatsApp and video call, so you never need to travel.</p></div></div></div><div class="sv-faq sv-rv" style="--d:350ms"><button type="button" aria-expanded="false" aria-controls="svfa5"><span>Can you set up Google Maps and Business Profile in Pali?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa5" role="region"><div><p>Yes. We set up and improve Google Business Profiles for shops, clinics and institutes in Pali and across Rajasthan, so customers nearby can find you on Google Maps.</p></div></div></div></div></div></section>
+    <section class="sv-sec" id="svBuild" aria-labelledby="svBuildH">
+<style>
+/* /services owns resets for a, button and p; restore the picker + quote form look inside this block only */
+#view-services #svBuild a.btn,#view-services #svBuild button.btn{display:inline-block;text-align:center;font-weight:800;border-radius:999px;color:#fff;background:#009A49;border:0;padding:.85rem 2rem;line-height:1.2;transition:background-color .25s cubic-bezier(.22,1,.36,1),color .25s cubic-bezier(.22,1,.36,1)}
+#view-services #svBuild a.btn:hover,#view-services #svBuild button.btn:hover{background:#007D3B}
+#view-services #svBuild .btn.bg-white{background:#fff;color:#001F5B;border:2px solid #001F5B}
+#view-services #svBuild .btn.bg-white:hover{background:#001F5B;color:#fff}
+#view-services #svBuild button.btn.text-sm{padding:.5rem 1.15rem;font-size:.875rem}
+#view-services #svBuild #qSubmit{font-size:1.125rem;padding:1rem 2.5rem}
+#view-services #svBuild a.text-em2{color:#007D3B}
+#view-services #svBuild a.text-em2:hover{color:#009A49}
+#view-services #svBuild p.mt-3{margin-top:.75rem}#view-services #svBuild p.mt-4{margin-top:1rem}#view-services #svBuild p.mt-5{margin-top:1.25rem}#view-services #svBuild p.mt-6{margin-top:1.5rem}
+#view-services #svBuild h2{color:#001F5B}
+</style>
+<div class="max-w-6xl mx-auto px-5">
+  <div class="grid lg:grid-cols-3 gap-8 items-end">
+    <div class="lg:col-span-2">
+      <h2 id="svBuildH" class="text-3xl sm:text-4xl font-extrabold leading-tight">Build My Business</h2>
+      <p class="mt-4 text-lg text-slate2 leading-relaxed">For founders who know what they want to build and plan to invest in it. No plans, no advice, just the work. Pick what you need from the four lists below. Send one form. We reply within 1 working day. We work with founders and businesses across Rajasthan, online, wherever you are.</p>
+    </div>
+    <div class="card deep p-6 text-center">
+      <a href="/services" data-go="services" data-scroll="quote" class="btn inline-block bg-em hover:bg-em2 text-white font-extrabold px-8 py-3.5 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.22)]">Get a quote</a>
+      <p class="mt-3 text-sm text-slate2 font-semibold">Free to ask. You get a written quote before anything starts.</p>
+    </div>
+  </div>
+  <div class="mt-10"><div id="svcLists" class="space-y-14"></div></div>
+  <div class="mt-14 grid md:grid-cols-2 gap-5">
+      <div class="card deep p-6 flex gap-4 items-start" style="background:#E4F6EE"><span class="w-11 h-11 rounded-full bg-em text-white font-extrabold grid place-items-center shrink-0">?</span><p class="font-semibold leading-relaxed">Not sure what to ask for? Tick what sounds close in the form. We will help you pick.</p></div>
+      <div class="card deep p-6 flex flex-wrap gap-x-3 gap-y-2 items-center"><span class="font-semibold">Already running a growing business?</span><a href="/audit" data-go="audit" class="font-extrabold text-em2 hover:text-em transition">Get the free audit →</a></div>
+    </div>
+  <div id="quote" class="mt-14 card deep p-6 sm:p-10">
+      <h2 class="text-3xl sm:text-4xl font-extrabold">You know the business. We build it.</h2>
+      <p class="mt-3 text-slate2 text-lg">Tell us what you need. We reply within 1 working day.</p>
+      <div id="qForm" class="mt-6">
+        <div id="selSummary" class="rounded-2xl bg-mint p-4 text-sm font-semibold text-slate2"></div>
+        <div class="grid sm:grid-cols-2 gap-x-5">
+          <div><label class="lbl" for="q-name">Your name</label><input id="q-name" class="inp" type="text" autocomplete="name" placeholder="Your full name"></div>
+          <div><label class="lbl" for="q-mobile">Mobile number</label><input id="q-mobile" class="inp" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number"></div>
+        </div>
+        <label class="lbl" for="q-email">Email</label><input id="q-email" class="inp" type="email" autocomplete="email" placeholder="you@business.com">
+        <label class="lbl" for="q-brief">Project brief / requirements</label><textarea id="q-brief" class="inp" rows="5" placeholder="Tell us what you want to build, who it is for, and any deadline."></textarea>
+        <p id="qErr" role="alert" class="hidden mt-5 rounded-2xl bg-amber-100 text-navy text-sm font-semibold px-4 py-3"></p>
+        <button id="qSubmit" type="button" class="btn mt-6 bg-em hover:bg-em2 text-white font-extrabold text-lg px-10 py-4 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.2)]">Get a quote</button>
+        <p class="mt-3 text-sm text-slate2 font-semibold">Free to ask. We reply within 1 working day.</p>
+      </div>
+      <div id="qDone" class="hidden text-center py-6">
+        <div class="mx-auto w-20 h-20 rounded-full bg-em grid place-items-center shadow-[0_0_0_10px_rgba(0,168,107,.18)]"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3 class="mt-6 text-3xl font-extrabold"><span>Thank you,</span> <span id="qDoneName"></span>!</h3>
+        <p class="mt-3 text-slate2 text-lg max-w-md mx-auto">We got your request. We will reply within 1 working day with a written quote.</p>
+        <p class="mt-6 text-sm font-semibold text-slate2">Need help right now?</p><div class="mt-3 flex flex-wrap justify-center gap-3"><a href="tel:+919414122762" class="btn bg-em hover:bg-em2 text-white font-extrabold px-6 py-3 rounded-full">Call +91 9414122762</a><a href="https://wa.me/919414122762" target="_blank" rel="noopener noreferrer" class="btn bg-white text-navy border-2 border-navy hover:bg-navy hover:text-white font-extrabold px-6 py-3 rounded-full">WhatsApp us</a></div>
+      </div>
+    </div>
+</div>
+</section>
+
+<section class="sv-sec" id="svFaqSec" aria-labelledby="svFaqH"><div class="sv-faq-wrap"><h2 id="svFaqH" class="sv-mh" style="text-align:center">Frequently Asked Questions</h2><div id="svFaqs" data-sv-faq><div class="sv-faq sv-rv open" style="--d:0ms"><button type="button" aria-expanded="true" aria-controls="svfa0"><span>Which service should I start with?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa0" role="region"><div><p>If you already have a business, start with the free audit. It shows what is stopping customers from finding you. If you are starting a new business, start with a website and a Google Business Profile.</p></div></div></div><div class="sv-faq sv-rv" style="--d:70ms"><button type="button" aria-expanded="false" aria-controls="svfa1"><span>Do I need to know technical words to work with you?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa1" role="region"><div><p>No. Tell us what you want in simple words, in English or Hindi. We explain everything in plain language and send a written plan and price before any work starts.</p></div></div></div><div class="sv-faq sv-rv" style="--d:140ms"><button type="button" aria-expanded="false" aria-controls="svfa2"><span>Can I pick more than one service?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa2" role="region"><div><p>Yes. Many businesses combine a website, Google Maps setup and a chatbot or WhatsApp auto-reply. On the quote form you can pick up to three services, and we help you choose the right order.</p></div></div></div><div class="sv-faq sv-rv" style="--d:210ms"><button type="button" aria-expanded="false" aria-controls="svfa3"><span>Do you work with businesses in my city in Rajasthan?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa3" role="region"><div><p>Yes. We are based in Pali and work with businesses in Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar, Sikar and other towns across Rajasthan, mostly by phone, WhatsApp and email.</p></div></div></div><div class="sv-faq sv-rv" style="--d:280ms"><button type="button" aria-expanded="false" aria-controls="svfa4"><span>Do you have app developers for Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Alwar and Sikar?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa4" role="region"><div><p>Yes. Our team in Pali builds Android and iOS apps for businesses in all of these cities and works online by phone, WhatsApp and video call, so you never need to travel.</p></div></div></div><div class="sv-faq sv-rv" style="--d:350ms"><button type="button" aria-expanded="false" aria-controls="svfa5"><span>Can you set up Google Maps and Business Profile in Pali?</span><span class="sv-pm" aria-hidden="true"></span></button><div class="sv-body" id="svfa5" role="region"><div><p>Yes. We set up and improve Google Business Profiles for shops, clinics and institutes in Pali and across Rajasthan, so customers nearby can find you on Google Maps.</p></div></div></div></div></div></section>
 
     <section class="sv-sec sv-surface sv-mint sv-dont sv-rv" aria-labelledby="svDont"><h2 id="svDont">What we don’t do</h2><p>GST registration or filing, Udyam registration, trademark search or filing, company incorporation, or tax, legal or accounting advice. Udyam registration is free on the government portal, udyamregistration.gov.in, and trademark work is done by a trademark agent or lawyer.</p></section>
 
