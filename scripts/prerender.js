@@ -57,6 +57,8 @@ const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g,
       h1: document.getElementById('view-' + v).querySelectorAll('h1').length,
       schema: [...document.querySelectorAll('script[type="application/ld+json"][id^="schema-"]')].filter(e => !STATIC_LD.includes(e.id)).map(e => ({ id: e.id, json: e.textContent }))
     }), [v, STATIC_LD]);
+    /* the shared motion hook (HorexMotion in 19-language-and-router.js) adds data-hx / hx-in / --hx-i at run time; keep that state out of the snapshot */
+    d.html = d.html.replace(/ data-hx=""/g, '').replace(/\s*--hx-i:\s*\d+;/g, '').replace(/\s+hx-in(?=[\s"])/g, '').replace(/ style=""/g, '');
     let out = src; const rep = (re, to) => { if (!re.test(out)) throw new Error('pattern not found: ' + re); out = out.replace(re, () => to); };
     rep(/<title>[\s\S]*?<\/title>/, '<title>' + d.title.replace(/&/g, '&amp;') + '</title>');
     rep(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + attr(d.desc) + '">');

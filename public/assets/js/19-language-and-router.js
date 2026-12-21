@@ -2198,3 +2198,42 @@ const HI = {
   try { history.replaceState({ view: initView }, '', viewToPath(initView)); } catch (e) {}
 })();
 
+/* Shared motion hook for the Free Tools pages (the CSS lives in #hx-motion in index.html; service pages share the same tokens).
+   Tags the blocks below the breadcrumb and intro of each tool view with data-hx and fades them in once (opacity + transform, 360ms ease-out).
+   Inputs, results and forms are never touched; the page stays fully visible if anything fails, if IntersectionObserver is missing,
+   or if the visitor prefers reduced motion. */
+(function () {
+  var TOOLS = ['qr', 'names', 'walink', 'budgetPlanner', 'breakEven', 'businessPlan', 'buildsite'];
+  var RM = false, IO = 'IntersectionObserver' in window, io = null, timers = {}, seen = typeof WeakSet === 'function' ? new WeakSet() : null;
+  try { RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+  function targets(root) {
+    var box = root.querySelector('main > div.relative'), out = [];
+    if (!box) return out;
+    Array.prototype.forEach.call(box.children, function (k, i) {
+      if (i < 2) return;
+      if (k.classList.contains('grid')) Array.prototype.forEach.call(k.children, function (c) { out.push(c); });
+      else out.push(k);
+    });
+    return out;
+  }
+  function arm(v) {
+    if (RM || !IO || TOOLS.indexOf(v) < 0) return;
+    try {
+      var root = document.getElementById('view-' + v); if (!root) return;
+      if (!io) io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('hx-in'); io.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.01 });
+      targets(root).forEach(function (e, i) {
+        if (seen) { if (seen.has(e)) return; seen.add(e); }
+        e.setAttribute('data-hx', ''); e.style.setProperty('--hx-i', Math.min(i, 4)); io.observe(e);
+      });
+      document.documentElement.classList.add('hx-on');
+      clearTimeout(timers[v]);
+      timers[v] = setTimeout(function () { root.querySelectorAll('[data-hx]').forEach(function (e) { e.classList.add('hx-in'); }); }, 2500);
+    } catch (e) { document.documentElement.classList.remove('hx-on'); }
+  }
+  var prev = window.onView;
+  window.onView = function (v) { if (prev) prev(v); arm(v); };
+  TOOLS.forEach(function (v) { var r = document.getElementById('view-' + v); if (r && !r.classList.contains('hidden')) arm(v); });
+  window.HorexMotion = { arm: arm };
+})();
