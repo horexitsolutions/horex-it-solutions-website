@@ -1927,6 +1927,76 @@ const HI = {
 "Ready for a design that makes action effortless?": "ऐसे डिज़ाइन के लिए तैयार हैं जो एक्शन आसान बना दे?"
 });
 
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+"How to use": "कैसे इस्तेमाल करें",
+"Related tools": "संबंधित टूल्स",
+"Common questions": "आम सवाल",
+"Want a website or Google listing built for you?": "क्या आप चाहते हैं कि आपके लिए वेबसाइट या Google लिस्टिंग बनाई जाए?",
+"See our services": "हमारी सर्विसेज़ देखें",
+"QR Poster Maker": "QR पोस्टर मेकर",
+"Print a Google review QR poster for your shop.": "अपनी दुकान के लिए Google रिव्यू QR पोस्टर प्रिंट करें।",
+"Business Name Ideas": "बिज़नेस नाम के आइडिया",
+"Get simple name ideas in English or Hindi.": "अंग्रेज़ी या हिंदी में आसान नाम के आइडिया पाएँ।",
+"WhatsApp link and QR": "WhatsApp लिंक और QR",
+"Make a chat link and QR with your own number.": "अपने नंबर से चैट लिंक और QR बनाएँ।",
+"Startup budget planner": "स्टार्टअप बजट प्लानर",
+"List one-time and monthly costs in one place.": "एक बार के और मासिक खर्च एक जगह लिखें।",
+"Price and break-even calculator": "कीमत और ब्रेक-ईवन कैलकुलेटर",
+"See what you keep on each sale.": "देखें कि हर बिक्री पर आपके पास क्या बचता है।",
+"One-page business plan": "वन-पेज बिज़नेस प्लान",
+"Write a simple plan in your own words.": "अपने शब्दों में एक सरल योजना लिखें।",
+"Build my website": "मेरी वेबसाइट बनाओ",
+"Tell us about your business and we write the site.": "हमें अपने बिज़नेस के बारे में बताएँ, हम साइट लिखेंगे।",
+"Enter your business name and paste your Google review link.": "अपने बिज़नेस का नाम लिखें और Google रिव्यू लिंक पेस्ट करें।",
+"Pick the poster language and style.": "पोस्टर की भाषा और स्टाइल चुनें।",
+"Download the poster, print it and place it at your counter.": "पोस्टर डाउनलोड करें, प्रिंट करें और अपने काउंटर पर लगाएँ।",
+"Tell us what you sell and add your city or area.": "बताएँ कि आप क्या बेचते हैं और अपना शहर या इलाका जोड़ें।",
+"Choose a style and the language of the names.": "स्टाइल और नामों की भाषा चुनें।",
+"Get ideas, then check each name yourself before you decide.": "आइडिया पाएँ, फिर तय करने से पहले हर नाम खुद जाँचें।",
+"Is the name checked legally?": "क्या नाम की कानूनी जाँच होती है?",
+"No. These are ideas only. Check each name yourself on Google, Maps, Instagram and a domain search before you register or print anything.": "नहीं। ये सिर्फ़ आइडिया हैं। रजिस्टर या प्रिंट कराने से पहले हर नाम को Google, Maps, Instagram और डोमेन सर्च पर खुद जाँचें।",
+"Do I need to log in?": "क्या लॉगिन करना पड़ेगा?",
+"No. There is no login, and your file is made on your own phone and is not saved by us.": "नहीं। कोई लॉगिन नहीं है, और आपकी फ़ाइल आपके अपने फ़ोन पर बनती है, हम उसे सेव नहीं करते।",
+"Can I get names in Hindi?": "क्या मुझे हिंदी में नाम मिल सकते हैं?",
+"Yes. Choose English or Hindi as the name language before you get ideas.": "हाँ। आइडिया पाने से पहले नामों की भाषा अंग्रेज़ी या हिंदी चुनें।",
+"Pick your country and type your own WhatsApp number.": "अपना देश चुनें और अपना WhatsApp नंबर लिखें।",
+"Add a first message if you want one.": "चाहें तो पहला मैसेज जोड़ें।",
+"Copy the link or download the QR code, then test it with your phone.": "लिंक कॉपी करें या QR कोड डाउनलोड करें, फिर अपने फ़ोन से जाँच लें।",
+"Is my number saved or sent anywhere?": "क्या मेरा नंबर कहीं सेव या भेजा जाता है?",
+"No. The link is made on your own phone. We never see, store or send your number.": "नहीं। लिंक आपके अपने फ़ोन पर बनता है। हम आपका नंबर कभी नहीं देखते, सेव नहीं करते और भेजते नहीं।",
+"Which countries can I use?": "मैं किन देशों के नंबर इस्तेमाल कर सकता/सकती हूँ?",
+"India, UAE, Saudi Arabia, Singapore, UK, USA and Canada, Australia, Nepal, Bangladesh and Sri Lanka.": "भारत, UAE, सऊदी अरब, सिंगापुर, UK, USA और कनाडा, ऑस्ट्रेलिया, नेपाल, बांग्लादेश और श्रीलंका।",
+"Can I add a first message?": "क्या मैं पहला मैसेज जोड़ सकता/सकती हूँ?",
+"Yes. Type your own message or pick a ready example, and the link opens WhatsApp with it filled in.": "हाँ। अपना मैसेज लिखें या तैयार उदाहरण चुनें, और लिंक खुलने पर वही मैसेज WhatsApp में भरा मिलेगा।",
+"Add your one-time costs, such as a deposit or equipment.": "अपने एक बार के खर्च जोड़ें, जैसे डिपॉज़िट या उपकरण।",
+"Add your monthly costs and the money you have ready.": "अपने मासिक खर्च और तैयार रखे पैसे जोड़ें।",
+"Check how much you need to start, then print the one-page budget.": "देखें कि शुरू करने के लिए कितना चाहिए, फिर एक पन्ने का बजट प्रिंट करें।",
+"Is my budget saved?": "क्या मेरा बजट सेव होता है?",
+"Your entries stay on this device. Nothing is sent unless you choose to leave your details for the free audit.": "आपकी एंट्री इसी डिवाइस पर रहती हैं। जब तक आप फ्री ऑडिट के लिए अपनी जानकारी खुद न दें, कुछ नहीं भेजा जाता।",
+"Can I print the budget?": "क्या मैं बजट प्रिंट कर सकता/सकती हूँ?",
+"Yes. The planner makes a one-page budget that you can print.": "हाँ। प्लानर एक पन्ने का बजट बनाता है जिसे आप प्रिंट कर सकते हैं।",
+"Do I need to fill every line?": "क्या हर लाइन भरना ज़रूरी है?",
+"No. Type only your own numbers in rupees and leave a line empty if it does not apply.": "नहीं। सिर्फ़ अपने नंबर रुपये में लिखें और जो लाइन लागू न हो उसे खाली छोड़ दें।",
+"Enter the cost and the selling price of one unit.": "एक यूनिट की लागत और बिक्री कीमत लिखें।",
+"Add your monthly fixed costs and the salary you want.": "अपने मासिक फ़िक्स्ड खर्च और अपनी मनचाही सैलरी जोड़ें।",
+"Read your profit per sale and the sales you need each month.": "हर बिक्री का मुनाफ़ा और हर महीने ज़रूरी बिक्री देखें।",
+"What does break-even mean?": "ब्रेक-ईवन का मतलब क्या है?",
+"It is the number of sales each month where your income covers your costs and the salary you want to pay yourself.": "यह हर महीने की उतनी बिक्री है जिससे आपकी कमाई आपके खर्च और आपकी मनचाही सैलरी को पूरा कर दे।",
+"Does the calculator handle GST?": "क्या कैलकुलेटर GST को संभालता है?",
+"Yes. Enter your GST percentage and say whether GST is already in your selling price. Enter your cost without GST if you can claim it back.": "हाँ। अपना GST प्रतिशत लिखें और बताएँ कि GST पहले से आपकी बिक्री कीमत में शामिल है या नहीं। अगर GST वापस क्लेम कर सकते हैं तो लागत बिना GST के लिखें।",
+"Is my data saved?": "क्या मेरा डेटा सेव होता है?",
+"No. Your entries stay on this device.": "नहीं। आपकी एंट्री इसी डिवाइस पर रहती हैं।",
+"Enter your business name and city.": "अपने बिज़नेस का नाम और शहर लिखें।",
+"Choose your business type and a design.": "अपना बिज़नेस टाइप और एक डिज़ाइन चुनें।",
+"Review your details and send them to us.": "अपनी जानकारी जाँचें और हमें भेज दें।",
+"Is it really free to build?": "क्या बनाना सच में फ्री है?",
+"Yes. Building is free. You pay only to put the site on your own domain.": "हाँ। बनाना फ्री है। आप सिर्फ़ अपने डोमेन पर साइट लगवाने के लिए भुगतान करते हैं।",
+"What do I need to start?": "शुरू करने के लिए मुझे क्या चाहिए?",
+"Your business name and city. We find your Google details, then you choose a design.": "आपके बिज़नेस का नाम और शहर। हम आपकी Google जानकारी ढूँढ लेते हैं, फिर आप एक डिज़ाइन चुनते हैं।",
+"Who is it for?": "यह किसके लिए है?",
+"Shops, clinics, institutes and other local businesses, mainly across Rajasthan.": "दुकानें, क्लिनिक, इंस्टिट्यूट और दूसरे लोकल बिज़नेस, खासकर राजस्थान भर में।"
+});
+
 (function () {
   const orig = new WeakMap(), norm = s => s.replace(/\s+/g, ' ').trim();
   const cfg = { childList: true, subtree: true, characterData: true };
@@ -2105,7 +2175,10 @@ const HI = {
     if (_robots)    _robots.content    = v === 'report' ? 'noindex, follow' : 'index, follow, max-image-preview:large';
   }
 
+  var gaBooted = false;
   function fireGA(path) {
+    /* the first page view is already sent by the gtag('config') snippet in index.html; only later route changes are sent from here */
+    if (!gaBooted) { gaBooted = true; return; }
     if (typeof gtag === 'function') {
       gtag('config', GA_ID, { page_path: path });
     }
@@ -2209,10 +2282,15 @@ const HI = {
   function targets(root) {
     var box = root.querySelector('main > div.relative'), out = [];
     if (!box) return out;
+    /* the breadcrumb and intro (first two blocks) are never hidden */
     Array.prototype.forEach.call(box.children, function (k, i) {
       if (i < 2) return;
       if (k.classList.contains('grid')) Array.prototype.forEach.call(k.children, function (c) { out.push(c); });
       else out.push(k);
+    });
+    /* sections marked data-reveal in the markup are always bound, even if the layout changes */
+    Array.prototype.forEach.call(root.querySelectorAll('[data-reveal]'), function (e) {
+      if (out.indexOf(e) < 0 && !e.closest('[data-hx]') && !out.some(function (o) { return o.contains(e); })) out.push(e);
     });
     return out;
   }

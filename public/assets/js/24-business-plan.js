@@ -46,6 +46,7 @@
       ['Choose a printer or Save as PDF, keep the page where you can see it, and update it as your business changes.', 'प्रिंटर या PDF के रूप में सेव करना चुनिए, पन्ना ऐसी जगह रखिए जहाँ आप उसे देख सकें, और बिज़नेस बदलने पर उसे अपडेट कीजिए।']],
     qaH: ['Quick answers', 'त्वरित जवाब'],
     moreH: ['More free tools', 'और फ्री टूल'], all: ['All tools', 'सभी टूल'],
+    cta: ['Want a website or Google listing built for you?', 'क्या आप चाहते हैं कि आपके लिए वेबसाइट या Google लिस्टिंग बनाई जाए?'], ctaLink: ['See our services', 'हमारी सर्विसेज़ देखें'],
     sheetTitle: ['One-page business plan', 'वन-पेज बिज़नेस प्लान'], sheetBiz: ['Business', 'बिज़नेस'], sheetBy: ['Prepared by', 'तैयार करने वाले'],
     sheetFoot: ['A planning sheet only: no forecasts and no promise of income. Made on the owner’s own device with the free tool by Horex IT Solutions (horexitsolutions.com). Information only, not legal, tax or financial advice.',
       'सिर्फ़ एक प्लानिंग शीट: कोई अनुमान नहीं और कमाई का कोई वादा नहीं। Horex IT Solutions (horexitsolutions.com) के फ्री टूल से मालिक के अपने डिवाइस पर बनी। सिर्फ़ जानकारी, कानूनी, टैक्स या वित्तीय सलाह नहीं।']
@@ -137,7 +138,7 @@
    <div class="mt-5 flex flex-wrap items-center gap-2.5" role="group" aria-label="${esc(L(TXT.lang))}"><span class="font-bold text-slate2 text-sm">${esc(L(TXT.lang))}:</span>
     <button type="button" class="chip${hi() ? '' : ' sel'}" data-lang="en" aria-pressed="${!hi()}">English</button><button type="button" class="chip${hi() ? ' sel' : ''}" data-lang="hi" aria-pressed="${hi()}">हिंदी</button></div></section>
   <div class="grid lg:grid-cols-3 gap-8 items-start">
-   <div class="lg:col-span-2 space-y-8">
+   <div class="lg:col-span-2 space-y-8" data-reveal>
     <section class="card deep p-6 sm:p-9">
      <label class="lbl" style="margin-top:0" for="pl-name">${esc(L(TXT.bizName))}</label><input id="pl-name" class="inp" type="text" maxlength="80" autocomplete="organization" data-f="name" value="${esc(S.name)}">
      <label class="lbl" for="pl-owner">${esc(L(TXT.yourName))}</label><input id="pl-owner" class="inp" type="text" maxlength="60" autocomplete="name" data-f="owner" value="${esc(S.owner)}">
@@ -148,7 +149,7 @@
     <section class="card soft p-5 sm:p-6"><h2 class="font-extrabold text-lg">${esc(L(TXT.howH))}</h2><ol data-hx-steps class="mt-3 space-y-2 text-slate2 list-decimal pl-5">${TXT.how.map(x => `<li data-step>${esc(L(x))}</li>`).join('')}</ol></section>
     <section><h2 class="text-3xl font-extrabold">${esc(L(TXT.qaH))}</h2><div data-hx-qa class="mt-6 grid md:grid-cols-2 gap-5">${QA.map(x => `<div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>${esc(L(x[0]))}</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>${esc(L(x[1]))}</p></div>`).join('')}</div></section>
    </div>
-   <aside class="lg:sticky lg:top-24 space-y-5">
+   <aside class="lg:sticky lg:top-24 space-y-5" data-reveal>
     <section class="card deep p-6"><h2 class="text-xl font-extrabold">${esc(L(TXT.actions))}</h2>
      <div class="mt-4 flex flex-wrap gap-3"><button id="pl-print" type="button" class="btn bg-em hover:bg-em2 text-white font-extrabold px-6 py-3 rounded-full shadow-[0_0_0_5px_rgba(0,168,107,.2)]">${esc(L(TXT.print))}</button><button id="pl-clear" type="button" class="btn bg-white text-navy border-2 border-navy hover:bg-navy hover:text-white font-extrabold px-6 py-3 rounded-full">${esc(L(TXT.clear))}</button></div>
      <p id="pl-status" role="status" class="mt-3 text-sm font-bold text-em2"></p>
@@ -157,6 +158,7 @@
     <section class="card deep p-6"><h2 class="text-xl font-extrabold">${esc(L(TXT.moreH))}</h2><ul class="mt-3 space-y-1 text-sm">
      ${MORE.map(m => `<li><a href="/${m[2]}" data-go="${m[2]}"${m[3] ? ` data-scroll="${m[3]}"` : ''} class="flex justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>${esc(hi() ? m[1] : m[0])}</span>${arrow}</a></li>`).join('')}
     </ul><a href="/freetools" data-go="freetools" class="mt-3 inline-block font-extrabold text-em2 hover:text-em transition">${esc(L(TXT.all))} →</a></section>
+    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate2"><span>${esc(L(TXT.cta))}</span><a href="/services" data-go="services" class="font-extrabold text-em2 hover:text-em transition">${esc(L(TXT.ctaLink))}</a></div>
    </aside>
   </div>
  </div></main>`;
