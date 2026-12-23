@@ -98,6 +98,7 @@ const FONT = '"Plus Jakarta Sans","Noto Sans Devanagari",system-ui,-apple-system
 
 function chips(id, opts, key) {
   const box = $(id);
+  box.innerHTML = ''; /* a prerendered snapshot already holds the chips; build them once */
   opts.forEach(o => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip' + (S[key] === o ? ' sel' : ''); b.textContent = o;
     b.addEventListener('click', () => { const prev = S[key]; S[key] = o; box.querySelectorAll('.chip').forEach(c => c.classList.toggle('sel', c === b));
       if (key === 'lang' && prev !== o) { const hd = $('#qr-head'); if (!hd.value.trim() || hd.value === TXT[prev].h) hd.value = TXT[o].h; }

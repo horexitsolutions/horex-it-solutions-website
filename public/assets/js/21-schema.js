@@ -10,6 +10,8 @@
      FAQPage       – from [data-hx-qa] answer cards and every .faq accordion on the page
      HowTo         – from [data-hx-steps] [data-step] on service pages
      BreadcrumbList– from the visible breadcrumb on the page
+     WebApplication– free tool pages (qr, names, walink, budgetPlanner, breakEven, businessPlan, buildsite): name from the h1,
+                     description from the visible intro, offers price 0 INR
 
    Because every value is read from the page itself, the JSON-LD always matches visible content.
    Public API kept for older callers: HXSchema.setFAQ / setHowTo / clearPageSchemas / sync.
@@ -47,6 +49,9 @@
     return CITIES.map(function (c) { return { '@type': 'City', name: c }; })
       .concat([{ '@type': 'State', name: 'Rajasthan' }, { '@type': 'Country', name: 'India' }]);
   }
+
+  /* free tool views: a WebApplication block is built from the visible h1 and intro */
+  var TOOLS = { qr: 1, names: 1, walink: 1, budgetPlanner: 1, breakEven: 1, businessPlan: 1, buildsite: 1 };
 
   var PATHS = { home: '/', budgetPlanner: '/budgetPlanner', breakEven: '/breakEven', businessPlan: '/businessPlan' };
   function urlFor(v) { return SITE + (PATHS[v] || '/' + v).replace(/^\/$/, '/'); }
@@ -174,7 +179,7 @@
   }
 
   function sync(v) {
-    ['service', 'faq', 'howto', 'breadcrumb'].forEach(remove);
+    ['service', 'faq', 'howto', 'breadcrumb', 'webapp'].forEach(remove);
     /* Schema is built from English page text, so skip while the Hindi view is showing */
     if (window.LANG === 'hi') return;
     var root = document.getElementById('view-' + v);
@@ -208,6 +213,28 @@
           return { '@type': 'Question', name: p[0], acceptedAnswer: { '@type': 'Answer', text: p[1] } };
         })
       });
+    }
+
+    if (TOOLS[v]) {
+      var h1 = txt(root.querySelector('h1')), intro = txt(root.querySelector('h1 + p'));
+      if (h1 && intro) {
+        upsert('webapp', {
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          '@id': pageUrl + '#webapp',
+          name: h1,
+          url: pageUrl,
+          description: intro,
+          applicationCategory: 'BusinessApplication',
+          operatingSystem: 'Any (runs in a web browser)',
+          browserRequirements: 'Requires JavaScript',
+          isAccessibleForFree: true,
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+          provider: { '@id': SITE + '/#business' },
+          inLanguage: ['en', 'hi'],
+          areaServed: areaServed()
+        });
+      }
     }
 
     var steps = stepList(root);

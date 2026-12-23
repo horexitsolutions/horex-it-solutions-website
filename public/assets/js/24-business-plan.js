@@ -46,7 +46,13 @@
       ['Choose a printer or Save as PDF, keep the page where you can see it, and update it as your business changes.', 'प्रिंटर या PDF के रूप में सेव करना चुनिए, पन्ना ऐसी जगह रखिए जहाँ आप उसे देख सकें, और बिज़नेस बदलने पर उसे अपडेट कीजिए।']],
     qaH: ['Quick answers', 'त्वरित जवाब'],
     moreH: ['More free tools', 'और फ्री टूल'], all: ['All tools', 'सभी टूल'],
-    cta: ['Want a website or Google listing built for you?', 'क्या आप चाहते हैं कि आपके लिए वेबसाइट या Google लिस्टिंग बनाई जाए?'], ctaLink: ['See our services', 'हमारी सर्विसेज़ देखें'],
+    _cta: ['Want a website or Google listing built for you?', 'क्या आप चाहते हैं कि आपके लिए वेबसाइट या Google लिस्टिंग बनाई जाए?'], ctaLink: ['See our services', 'हमारी सर्विसेज़ देखें'],
+    trust: ['Free • No login • Runs on your phone, nothing saved', 'फ्री • बिना लॉगिन • आपके फ़ोन पर चलता है, कुछ सेव नहीं होता'],
+    useH: ['How to use', 'कैसे इस्तेमाल करें'], rajH: ['For businesses in Rajasthan', 'राजस्थान के बिज़नेस के लिए'], faqH: ['Common questions', 'आम सवाल'],
+    relH: ['Related tools', 'संबंधित टूल्स'], allTools: ['See all free tools →', 'सभी फ्री टूल देखें →'],
+    ctaH: ['Want this set up for your business?', 'क्या आप चाहते हैं कि यह आपके बिज़नेस के लिए सेट अप हो?'],
+    ctaP: ['Websites, Google Business Profile, WhatsApp automation and more — built across Rajasthan, online.', 'वेबसाइट, Google Business Profile, WhatsApp ऑटोमेशन और बहुत कुछ — पूरे राजस्थान में, ऑनलाइन।'],
+    ctaBtn: ['See our services →', 'हमारी सर्विसेज़ देखें →'], ctaQuote: ['Get a free quote', 'फ्री कोट पाएँ'],
     sheetTitle: ['One-page business plan', 'वन-पेज बिज़नेस प्लान'], sheetBiz: ['Business', 'बिज़नेस'], sheetBy: ['Prepared by', 'तैयार करने वाले'],
     sheetFoot: ['A planning sheet only: no forecasts and no promise of income. Made on the owner’s own device with the free tool by Horex IT Solutions (horexitsolutions.com). Information only, not legal, tax or financial advice.',
       'सिर्फ़ एक प्लानिंग शीट: कोई अनुमान नहीं और कमाई का कोई वादा नहीं। Horex IT Solutions (horexitsolutions.com) के फ्री टूल से मालिक के अपने डिवाइस पर बनी। सिर्फ़ जानकारी, कानूनी, टैक्स या वित्तीय सलाह नहीं।']
@@ -79,17 +85,18 @@
         'हाँ, यह फ्री है और इसके लिए लॉगिन नहीं चाहिए। आप जो लिखते हैं वह आपके अपने फ़ोन या कंप्यूटर पर ही रहता है और हमें नहीं भेजा जाता। आप कोई भी खाना खाली छोड़कर प्रिंट के बाद हाथ से भर सकते हैं। सिर्फ़ ऑडिट वाला खाना भरने पर ही हमें आपकी संपर्क जानकारी मिलती है।']],
     [['Can I print it or save it as a PDF?', 'क्या मैं इसे प्रिंट कर सकता/सकती हूँ या PDF सेव कर सकता/सकती हूँ?'],
       ['Yes. Press the print button, then choose a printer or Save as PDF in your browser’s print window. The sheet is laid out to fit on one A4 page. If the print window does not open, use your browser menu to print or save the page as PDF.',
-        'हाँ। प्रिंट बटन दबाइए, फिर अपने ब्राउज़र की प्रिंट विंडो में प्रिंटर या PDF के रूप में सेव करना चुनिए। शीट एक A4 पन्ने पर आने के हिसाब से बनी है। अगर प्रिंट विंडो न खुले, तो ब्राउज़र के मेन्यू से पेज को प्रिंट या PDF के रूप में सेव कीजिए।']]
+        'हाँ। प्रिंट बटन दबाइए, फिर अपने ब्राउज़र की प्रिंट विंडो में प्रिंटर या PDF के रूप में सेव करना चुनिए। शीट एक A4 पन्ने पर आने के हिसाब से बनी है। अगर प्रिंट विंडो न खुले, तो ब्राउज़र के मेन्यू से पेज को प्रिंट या PDF के रूप में सेव कीजिए।']],
+    [['Do I have to answer all eight questions?', 'क्या आठों सवालों के जवाब देना ज़रूरी है?'],
+      ['No. Leave any box empty and fill it by hand after printing. Empty boxes print as blank lines.', 'नहीं। जिस खाने को चाहें खाली छोड़ दें और प्रिंट के बाद हाथ से भरें। खाली खाने खाली लाइनों के रूप में छपते हैं।']],
+    [['Is there a Hindi version?', 'क्या हिंदी में भी है?'],
+      ['Yes. Use the English and हिंदी buttons at the top of the tool to switch the page and the printed sheet.', 'हाँ। टूल के ऊपर दिए English और हिंदी बटन से पेज और प्रिंट होने वाली शीट की भाषा बदल सकते हैं।']]
   ];
 
-  /* More free tools: [label EN, label HI, go, scroll] (tools not built yet open the hub at their section) */
-  const MORE = [
-    ['Visiting card', 'विज़िटिंग कार्ड', 'freetools', 'ft-print-and-pay'], ['UPI QR standee', 'UPI QR स्टैंडी', 'freetools', 'ft-print-and-pay'],
-    ['Bill and quotation maker', 'बिल और कोटेशन मेकर', 'freetools', 'ft-print-and-pay'], ['Google review QR', 'Google रिव्यू QR', 'qr', ''],
-    ['Business name ideas', 'बिज़नेस नाम के आइडिया', 'names', ''], ['Startup budget planner', 'स्टार्टअप बजट प्लानर', 'budgetPlanner', ''],
-    ['Price and break-even calculator', 'प्राइस और ब्रेक-ईवन कैलकुलेटर', 'breakEven', ''], ['WhatsApp link and QR', 'WhatsApp लिंक और QR', 'walink', ''],
-    ['Bio and caption generator', 'बायो और कैप्शन जनरेटर', 'freetools', 'ft-starting-a-business'], ['Google review reply writer', 'Google रिव्यू जवाब राइटर', 'freetools', 'ft-starting-a-business'],
-    ['Business starter checklist', 'बिज़नेस स्टार्टर चेकलिस्ट', 'freetools', 'ft-starting-a-business'], ['AI prompt kit', 'AI प्रॉम्प्ट किट', 'freetools', 'ft-get-more-customers']
+  /* related tools: [go, name pair, one-line pair] */
+  const REL = [
+    ['budgetPlanner', ['Startup budget planner', 'स्टार्टअप बजट प्लानर'], ['List one-time and monthly costs in one place.', 'एक बार के और मासिक खर्च एक जगह लिखें।']],
+    ['breakEven', ['Price and break-even calculator', 'कीमत और ब्रेक-ईवन कैलकुलेटर'], ['See what you keep on each sale.', 'देखें कि हर बिक्री पर आपके पास क्या बचता है।']],
+    ['names', ['Business Name Ideas', 'बिज़नेस नाम के आइडिया'], ['Get simple name ideas in English or Hindi.', 'अंग्रेज़ी या हिंदी में आसान नाम के आइडिया पाएँ।']]
   ];
 
   /* ---------- state ---------- */
@@ -122,6 +129,18 @@
     } else body = `<div class="mt-3">${area('a.' + id, L(q[3]), 600, L(q[1]))}</div>`;
     return `<section class="${i ? 'mt-8' : 'mt-7'}">${head}${body}</section>`;
   }
+  /* standard tail shared with the other free tools: how to use, what it is, common questions, related tools, final CTA */
+  function tail() {
+    const CH = '<svg class="shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A86B" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/><path class="vbar" d="M12 5v14"/></svg>';
+    const steps = TXT.how.map((x, i) => `<li class="card soft p-6 flex items-start gap-4"><span class="w-9 h-9 shrink-0 rounded-full bg-em text-white font-extrabold grid place-items-center" aria-hidden="true">${i + 1}</span><p class="text-slate2 leading-relaxed" data-step>${esc(L(x))}</p></li>`).join('');
+    const faq = QA.slice(1).map(x => `<div class="faq card soft"><button type="button" class="w-full flex items-center justify-between gap-4 text-left p-5 font-bold" aria-expanded="false"><span>${esc(L(x[0]))}</span>${CH}</button><div class="faq-body"><div class="overflow-hidden"><p class="px-5 pb-5 text-slate2">${esc(L(x[1]))}</p></div></div></div>`).join('');
+    const rel = REL.map(r => `<a href="/${r[0]}" data-go="${r[0]}" class="card hov deep p-6 block"><b class="font-extrabold text-lg block">${esc(L(r[1]))}</b><span class="mt-2 block text-slate2 leading-relaxed">${esc(L(r[2]))}</span></a>`).join('');
+    return `<section class="mt-14" data-reveal data-tool-how><h2 class="text-2xl sm:text-3xl font-extrabold">${esc(L(TXT.useH))}</h2><ol data-hx-steps class="mt-6 grid md:grid-cols-3 gap-5 list-none p-0 m-0">${steps}</ol></section>
+  <section class="mt-14 card deep p-6 sm:p-8" data-reveal data-tool-what><h2 class="text-2xl sm:text-3xl font-extrabold">${esc(L(QA[0][0]))}</h2><p class="mt-4 text-slate2 leading-relaxed" data-def>${esc(L(QA[0][1]))}</p><h3 class="mt-6 font-extrabold text-lg">${esc(L(TXT.rajH))}</h3><p class="mt-2 text-slate2 leading-relaxed" data-hx-local>${esc(L(TXT.local))}</p></section>
+  <section class="mt-14 max-w-3xl mx-auto" data-reveal data-tool-faq><h2 class="text-2xl sm:text-3xl font-extrabold text-center">${esc(L(TXT.faqH))}</h2><div data-faq-static class="mt-8 space-y-4">${faq}</div></section>
+  <section class="mt-14" data-reveal data-tool-related><h2 class="text-2xl sm:text-3xl font-extrabold">${esc(L(TXT.relH))}</h2><div class="mt-6 grid md:grid-cols-3 gap-5">${rel}</div><a href="/freetools" data-go="freetools" class="mt-6 inline-block font-extrabold text-em2 hover:text-em transition">${esc(L(TXT.allTools))}</a></section>
+  <section class="mt-10 card deep p-8 sm:p-10 text-center" style="background:#E4F6EE" data-reveal data-tool-cta><h2 class="text-2xl sm:text-3xl font-extrabold">${esc(L(TXT.ctaH))}</h2><p class="mt-3 text-slate2 text-lg max-w-2xl mx-auto leading-relaxed">${esc(L(TXT.ctaP))}</p><div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3"><a href="/services" data-go="services" class="btn bg-em hover:bg-em2 text-white font-extrabold px-7 py-3.5 rounded-full">${esc(L(TXT.ctaBtn))}</a><button type="button" data-pick="website" class="font-extrabold text-em2 hover:text-em transition underline underline-offset-4">${esc(L(TXT.ctaQuote))}</button></div></section>`;
+  }
   function screen() {
     const lead = `<section class="card deep p-6 sm:p-9" style="background:#E4F6EE"><h2 class="text-xl sm:text-2xl font-extrabold">${esc(L(TXT.leadH))}</h2>
      <p class="mt-3 text-slate2 leading-relaxed">${esc(L(TXT.leadP))}</p>
@@ -134,7 +153,7 @@
   <nav class="pt-8 text-sm font-semibold text-slate2 flex flex-wrap items-center gap-2" aria-label="Breadcrumb"><a href="/" data-go="home" class="hover:text-em2 transition">${esc(L(TXT.home))}</a><span>/</span><a href="/freetools" data-go="freetools" class="hover:text-em2 transition">${esc(L(TXT.tools))}</a><span>/</span><span class="text-navy">${esc(L(TXT.crumb))}</span></nav>
   <section class="pt-8 pb-8 max-w-3xl"><h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">${esc(L(TXT.h1))}</h1>
    <p class="mt-5 text-lg text-slate2 leading-relaxed">${esc(L(TXT.intro))}</p>
-   <p data-hx-local class="mt-3 text-slate2 leading-relaxed">${esc(L(TXT.local))}</p>
+   <p data-trust class="mt-4 font-bold text-em2 text-sm">${esc(L(TXT.trust))}</p>
    <div class="mt-5 flex flex-wrap items-center gap-2.5" role="group" aria-label="${esc(L(TXT.lang))}"><span class="font-bold text-slate2 text-sm">${esc(L(TXT.lang))}:</span>
     <button type="button" class="chip${hi() ? '' : ' sel'}" data-lang="en" aria-pressed="${!hi()}">English</button><button type="button" class="chip${hi() ? ' sel' : ''}" data-lang="hi" aria-pressed="${hi()}">हिंदी</button></div></section>
   <div class="grid lg:grid-cols-3 gap-8 items-start">
@@ -146,8 +165,6 @@
      ${QS.map(block).join('')}
     </section>
     ${lead}
-    <section class="card soft p-5 sm:p-6"><h2 class="font-extrabold text-lg">${esc(L(TXT.howH))}</h2><ol data-hx-steps class="mt-3 space-y-2 text-slate2 list-decimal pl-5">${TXT.how.map(x => `<li data-step>${esc(L(x))}</li>`).join('')}</ol></section>
-    <section><h2 class="text-3xl font-extrabold">${esc(L(TXT.qaH))}</h2><div data-hx-qa class="mt-6 grid md:grid-cols-2 gap-5">${QA.map(x => `<div class="card hov deep p-6"><h3 class="font-extrabold text-lg" data-q>${esc(L(x[0]))}</h3><p class="mt-2 text-slate2 leading-relaxed" data-a>${esc(L(x[1]))}</p></div>`).join('')}</div></section>
    </div>
    <aside class="lg:sticky lg:top-24 space-y-5" data-reveal>
     <section class="card deep p-6"><h2 class="text-xl font-extrabold">${esc(L(TXT.actions))}</h2>
@@ -155,12 +172,9 @@
      <p id="pl-status" role="status" class="mt-3 text-sm font-bold text-em2"></p>
      <p class="mt-2 text-xs text-slate2 font-semibold">${esc(L(TXT.printHelp))}</p>
      <p data-hx-note class="mt-4 rounded-2xl bg-cream px-4 py-3 text-sm font-semibold text-slate2 leading-relaxed">${esc(L(TXT.note))}</p></section>
-    <section class="card deep p-6"><h2 class="text-xl font-extrabold">${esc(L(TXT.moreH))}</h2><ul class="mt-3 space-y-1 text-sm">
-     ${MORE.map(m => `<li><a href="/${m[2]}" data-go="${m[2]}"${m[3] ? ` data-scroll="${m[3]}"` : ''} class="flex justify-between gap-3 rounded-xl px-3 py-2.5 font-semibold hover:bg-mint transition"><span>${esc(hi() ? m[1] : m[0])}</span>${arrow}</a></li>`).join('')}
-    </ul><a href="/freetools" data-go="freetools" class="mt-3 inline-block font-extrabold text-em2 hover:text-em transition">${esc(L(TXT.all))} →</a></section>
-    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate2"><span>${esc(L(TXT.cta))}</span><a href="/services" data-go="services" class="font-extrabold text-em2 hover:text-em transition">${esc(L(TXT.ctaLink))}</a></div>
    </aside>
   </div>
+  ${tail()}
  </div></main>`;
     shown = window.LANG || 'en';
   }
