@@ -179,7 +179,7 @@
   }
 
   function sync(v) {
-    ['service', 'faq', 'howto', 'breadcrumb', 'webapp'].forEach(remove);
+    ['service', 'faq', 'howto', 'breadcrumb', 'webapp', 'contactpage'].forEach(remove);
     /* Schema is built from English page text, so skip while the Hindi view is showing */
     if (window.LANG === 'hi') return;
     var root = document.getElementById('view-' + v);
@@ -213,6 +213,25 @@
           return { '@type': 'Question', name: p[0], acceptedAnswer: { '@type': 'Answer', text: p[1] } };
         })
       });
+    }
+
+    if (v === 'quote') {
+      var qh = txt(root.querySelector('h1')), qi = txt(root.querySelector('h1 + p'));
+      if (qh && qi) {
+        upsert('contactpage', {
+          '@context': 'https://schema.org',
+          '@type': 'ContactPage',
+          '@id': pageUrl + '#contactpage',
+          name: qh,
+          url: pageUrl,
+          description: qi,
+          isPartOf: { '@id': SITE + '/#website' },
+          about: { '@id': SITE + '/#business' },
+          mainEntity: { '@id': SITE + '/#business' },
+          inLanguage: ['en', 'hi'],
+          areaServed: areaServed()
+        });
+      }
     }
 
     if (TOOLS[v]) {

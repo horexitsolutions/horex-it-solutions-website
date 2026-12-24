@@ -2105,6 +2105,35 @@ const HI = {
 "Yes. Make a separate poster for each branch, using each branch's own Google review link.": "हाँ। हर ब्रांच का अलग पोस्टर बनाएँ, उसकी अपनी Google रिव्यू लिंक के साथ।"
 });
 
+(function(x){for(var k in x)if(!(k in HI))HI[k]=x[k];})({
+"What happens next": "इसके बाद क्या होगा",
+"Online service across Rajasthan": "पूरे राजस्थान में ऑनलाइन सर्विस",
+"We are based in Pali and work online with shops, clinics, coaching institutes and service businesses in Jaipur, Jodhpur, Kota, Udaipur, Bikaner and across Rajasthan, by phone, WhatsApp and video call.": "हम पाली से काम करते हैं और जयपुर, जोधपुर, कोटा, उदयपुर, बीकानेर और पूरे राजस्थान की दुकानों, क्लिनिक, कोचिंग इंस्टिट्यूट और सर्विस बिज़नेस के साथ फ़ोन, WhatsApp और वीडियो कॉल पर ऑनलाइन काम करते हैं।",
+"Common questions": "आम सवाल",
+"We read your request and ask you for any missing details.": "हम आपकी रिक्वेस्ट पढ़ते हैं और कोई जानकारी कम हो तो आपसे पूछते हैं।",
+"Within 1 working day you get a written quote with scope, price and timeline.": "1 कामकाजी दिन में आपको स्कोप, कीमत और समय-सीमा के साथ लिखित कोट मिलता है।",
+"You decide. If you say yes, we plan the work and start. No payment is taken on this page.": "फ़ैसला आपका है। हाँ कहने पर हम काम की योजना बनाकर शुरू करते हैं। इस पेज पर कोई भुगतान नहीं लिया जाता।",
+"How long does it take to get my quote?": "मेरा कोट मिलने में कितना समय लगता है?",
+"We reply within 1 working day with a written quote. Add your budget and timeline in the form to get a closer estimate.": "हम 1 कामकाजी दिन में लिखित कोट के साथ जवाब देते हैं। ज़्यादा सटीक अनुमान के लिए फ़ॉर्म में अपना बजट और समय-सीमा लिखें।",
+"Does it cost anything to ask for a quote?": "क्या कोट माँगने का कोई शुल्क है?",
+"No. The quote is free and no payment is taken on this page. You pay only if you decide to go ahead.": "नहीं। कोट फ्री है और इस पेज पर कोई भुगतान नहीं लिया जाता। आप तभी भुगतान करते हैं जब आगे बढ़ने का फ़ैसला करें।",
+"What if I am not sure what I need?": "अगर मुझे पक्का नहीं पता कि मुझे क्या चाहिए तो?",
+"Pick the services that sound closest, or write a note about your business. We will help you choose. You can pick up to 3 services in one request.": "जो सर्विस सबसे करीब लगे उसे चुनें, या अपने बिज़नेस के बारे में एक नोट लिखें। चुनने में हम आपकी मदद करेंगे। एक रिक्वेस्ट में आप 3 तक सर्विस चुन सकते हैं।",
+"Free quote · Pali, Rajasthan": "फ्री कोट · पाली, राजस्थान",
+"Fill the form": "फ़ॉर्म भरें",
+"Your details": "आपकी जानकारी",
+"Tell us about your project": "अपने प्रोजेक्ट के बारे में बताइए",
+"The process": "प्रक्रिया",
+"We review": "हम रिव्यू करते हैं",
+"You get a quote": "आपको कोट मिलता है",
+"You choose": "आप चुनते हैं",
+"Where we work": "हम कहाँ काम करते हैं",
+"FAQ": "सवाल-जवाब",
+"Across Rajasthan": "पूरे राजस्थान में",
+"Pali": "पाली", "Jodhpur": "जोधपुर", "Jaipur": "जयपुर", "Udaipur": "उदयपुर", "Kota": "कोटा", "Bikaner": "बीकानेर",
+"Not sure yet? Just send a message.": "अभी पक्का नहीं है? बस एक मैसेज भेजिए।"
+});
+
 (function () {
   const orig = new WeakMap(), norm = s => s.replace(/\s+/g, ' ').trim();
   const cfg = { childList: true, subtree: true, characterData: true };
@@ -2200,7 +2229,7 @@ const HI = {
     uiux: 'UI/UX Design for Websites & Apps | Horex IT Solutions',
     demo: 'Free Demo Website for Your Business | Horex IT Solutions',
     qr: 'Free Google Review QR Poster Maker | Horex IT Solutions',
-    quote: 'Get a Free Quote: Website, App or Chatbot | Horex IT Solutions',
+    quote: 'Free Quote: Website, App, SEO & Chatbot | Horex IT Solutions',
     services: 'Website Design Company in Rajasthan | Horex IT Solutions',
     contact: 'Contact Us in Pali, Rajasthan | Horex IT Solutions',
     freetools: 'Free Business Tools for Shops & Startups | Horex IT Solutions',
@@ -2239,7 +2268,7 @@ const HI = {
     uiux: 'Clean, easy-to-use website and app design, phone-first and in Hindi or English, that helps visitors call, book or enquire. Horex IT Solutions, Pali, Rajasthan.',
     demo: 'Get a free demo website for your business in minutes, whether you are in Pali, Jaipur or Jodhpur. Share a few details and see a sample before you decide.',
     qr: 'Make a free Google review QR poster in Hindi or English for your shop or clinic in Rajasthan. Customers scan and review in seconds. A4, A5 or sticker. No login.',
-    quote: 'Get a written quote for a website, mobile app, UI/UX design or AI chatbot from Horex IT Solutions. We work across Rajasthan and reply within 1 working day.',
+    quote: 'Get a free written quote for a website, app, Google Business Profile, SEO, WhatsApp automation or other services from Horex IT Solutions. Online across Rajasthan. We reply within 1 working day.',
     services: 'Website design company in Rajasthan, based in Pali. Websites, mobile apps, SEO, Google Maps, WhatsApp AI chatbots and automation for local businesses.',
     contact: 'Contact Horex IT Solutions in Pali, Rajasthan. We work with businesses across Rajasthan. Call or WhatsApp +91 9414122762 or email hello@horexitsolutions.com.',
     freetools: 'Free business tools for shops, clinics and startups in Rajasthan and India: review QR poster, budget planner, break-even calculator and WhatsApp link.',
@@ -2384,14 +2413,13 @@ const HI = {
    Inputs, results and forms are never touched; the page stays fully visible if anything fails, if IntersectionObserver is missing,
    or if the visitor prefers reduced motion. */
 (function () {
-  var TOOLS = ['qr', 'names', 'walink', 'budgetPlanner', 'breakEven', 'businessPlan', 'buildsite'];
+  var TOOLS = ['quote', 'qr', 'names', 'walink', 'budgetPlanner', 'breakEven', 'businessPlan', 'buildsite'];
   var RM = false, IO = 'IntersectionObserver' in window, io = null, timers = {}, seen = typeof WeakSet === 'function' ? new WeakSet() : null;
   try { RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
   function targets(root) {
     var box = root.querySelector('main > div.relative'), out = [];
-    if (!box) return out;
     /* the breadcrumb and intro (first two blocks) are never hidden */
-    Array.prototype.forEach.call(box.children, function (k, i) {
+    Array.prototype.forEach.call(box ? box.children : [], function (k, i) {
       if (i < 2) return;
       if (k.classList.contains('grid')) Array.prototype.forEach.call(k.children, function (c) { out.push(c); });
       else out.push(k);

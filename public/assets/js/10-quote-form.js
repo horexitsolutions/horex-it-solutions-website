@@ -3,11 +3,23 @@ const $ = s => document.querySelector(s);
 const OPTS = [['website', 'Website'], ['app', 'App'], ['uiux', 'UI/UX Design'], ['gbp', 'Google Business Profile'], ['seo', 'SEO'], ['meta', 'Meta Ads'], ['social', 'Social Media'], ['chatbot', 'Chatbot'], ['whatsapp', 'WhatsApp Agent'], ['voice', 'Voice Agent'], ['followup', 'Lead Follow-up'], ['booking', 'Booking and reminders'], ['invoices', 'Invoices and payment reminders'], ['orders', 'Online orders'], ['dash', 'Dashboards']];
 const MAX = 3, sel = []; let done = false;
 const tick = '<svg class="shrink-0 mt-0.5" width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#00A86B"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-$('#qt-badges').innerHTML = ['A reply within 1 working day', 'Takes about a minute, no payment here', 'Not sure what you need? Pick what sounds close and we will help you choose'].map(t => `<li class="flex gap-2 bg-white rounded-2xl p-3.5 soft">${tick}<span>${t}</span></li>`).join('');
+$('#qt-badges').innerHTML = ['A reply within 1 working day', 'Takes about a minute, no payment here', 'Not sure what you need? Pick what sounds close and we will help you choose'].map(t => `<li><i></i><span>${t}</span></li>`).join('');
+document.querySelectorAll('#view-quote [data-qz-scroll]').forEach(b => b.addEventListener('click', () => { const c = $('#qt-card'); if (c) c.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }));
 $('#qt-pills').innerHTML = OPTS.map(o => `<button type="button" class="chip" data-id="${o[0]}" aria-pressed="false">${o[1]}</button>`).join('');
 function render() {
-  document.querySelectorAll('#qt-pills .chip').forEach(b => { const on = sel.includes(b.dataset.id); b.classList.toggle('sel', on); b.setAttribute('aria-pressed', on); b.style.opacity = !on && sel.length >= MAX ? '.5' : ''; });
-  $('#qt-count').textContent = sel.length ? (window.LANG === 'hi' ? `${sel.length} / ${MAX} चुने गए` : `${sel.length} of ${MAX} picked`) : '';
+  const full = sel.length >= MAX, hi = window.LANG === 'hi';
+  document.querySelectorAll('#qt-pills .chip').forEach(b => {
+    const on = sel.includes(b.dataset.id);
+    b.classList.toggle('sel', on); b.setAttribute('aria-pressed', on);
+    /* at the cap the other options stay in place but are marked unavailable (no layout change) */
+    b.classList.toggle('cap', !on && full);
+    if (!on && full) b.setAttribute('aria-disabled', 'true'); else b.removeAttribute('aria-disabled');
+  });
+  if (!full) $('#qt-limit').classList.add('hidden');
+  const cnt = $('#qt-count'); cnt.classList.toggle('full', full);
+  cnt.innerHTML = '<span class="qz-dots" aria-hidden="true">' + [0, 1, 2].map(i => `<i class="${i < sel.length ? 'on' : ''}"></i>`).join('') + '</span>' + (hi
+    ? `${sel.length} / ${MAX} चुने गए` + (full ? ' · बदलने के लिए एक हटाएँ' : '')
+    : `${sel.length} of ${MAX} picked` + (full ? ' · tap one to remove it' : ''));
 }
 $('#qt-pills').addEventListener('click', e => {
   const b = e.target.closest('.chip'); if (!b) return; const id = b.dataset.id, i = sel.indexOf(id);
