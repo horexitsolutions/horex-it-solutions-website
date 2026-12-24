@@ -83,6 +83,15 @@ const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g,
     const next = out.indexOf('<div id="view-', start + 10);
     const end = next > 0 ? next : out.indexOf('</div>', start) + 6;
     out = out.slice(0, start) + '<div id="view-' + v + '">' + d.html + '</div>\n' + out.slice(end);
+    /* index.html carries the HOME page's <noscript> fallback (home H1 + home copy). Left as is, every snapshot would repeat
+       the home heading and text in its raw HTML, which is a duplicate-content signal for /services, /freetools and the rest.
+       Give each route its own short fallback built from its own title and description (no second <h1>). */
+    {
+      const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const ns = /<noscript>\s*<div style="font-family:Arial,sans-serif[\s\S]*?<\/noscript>/;
+      if (!ns.test(out)) throw new Error(v + ': home <noscript> fallback not found');
+      out = out.replace(ns, () => '<noscript>\n  <div style="font-family:Arial,sans-serif;max-width:680px;margin:40px auto;padding:20px;line-height:1.7">\n    <p><strong>' + esc(d.title) + '</strong></p>\n    <p>' + esc(d.desc) + '</p>\n    <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919414122762">+91 9414122762</a><br>\n    <strong>Email:</strong> <a href="mailto:hello@horexitsolutions.com">hello@horexitsolutions.com</a></p>\n    <p><a href="/">Home</a> &middot; <a href="/services">Services</a> &middot; <a href="/freetools">Free tools</a> &middot; <a href="/contact">Contact</a></p>\n  </div>\n</noscript>');
+    }
     /* the business-plan printout must stay empty and hidden in every snapshot */
     out = out.replace(/<div id="pl-sheet"[^>]*>[\s\S]*?<\/div>/, '<div id="pl-sheet" class="pl-sheet" hidden aria-hidden="true" style="display:none"></div>');
     fs.writeFileSync(path.join(PUB, v + '.html'), out);
