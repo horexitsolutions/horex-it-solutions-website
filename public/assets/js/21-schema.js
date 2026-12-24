@@ -182,7 +182,7 @@
     ['service', 'faq', 'howto', 'breadcrumb', 'webapp', 'contactpage'].forEach(remove);
     /* Schema is built from English page text, so skip while the Hindi view is showing */
     if (window.LANG === 'hi') return;
-    var root = document.getElementById('view-' + v);
+    var root = document.getElementById('view-' + (window.NICHES && window.NICHES[v] ? 'niche' : v));
     if (!root) return;
     var pageUrl = urlFor(v);
 

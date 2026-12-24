@@ -62,7 +62,17 @@ $('#qt-go').addEventListener('click', async () => {
   if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'get_a_quote', page_location: window.location.href });
 });
 // Coming back to this page after sending starts a fresh form
+/* /quote?style=<slug> (from "Order this style"): pre-pick Website and note the style the visitor liked */
+function applyStyle() {
+  const slug = window.QUOTE_STYLE || new URLSearchParams(location.search).get('style') || '';
+  const n = window.NICHES && window.NICHES[slug];
+  if (!n) return;
+  if (!sel.includes('website')) { if (sel.length >= MAX) sel.pop(); sel.push('website'); render(); }
+  const note = $('#qt-note');
+  if (note && !note.value.trim()) { note.value = 'I like the ' + n.name.toLowerCase() + ' website style (' + n.biz + ', ' + n.city + ').'; note.classList.remove('hidden'); const b = $('#qt-noteBtn'); if (b) b.setAttribute('aria-expanded', 'true'); }
+}
+window.QUOTE_STYLE = '';
 const prevOnView = window.onView;
-window.onView = v => { if (prevOnView) prevOnView(v); if (v === 'quote' && done) { done = false; $('#qt-done').classList.add('hidden'); $('#qt-form').classList.remove('hidden'); ['#qt-name', '#qt-mobile', '#qt-email', '#qt-biz', '#qt-city', '#qt-note'].forEach(s => $(s).value = ''); $('#qt-budget').value = ''; $('#qt-start').value = ''; $('#qt-consent').checked = false; sel.length = 0; render(); } };
+window.onView = v => { if (prevOnView) prevOnView(v); if (v === 'quote') applyStyle(); if (v === 'quote' && done) { done = false; $('#qt-done').classList.add('hidden'); $('#qt-form').classList.remove('hidden'); ['#qt-name', '#qt-mobile', '#qt-email', '#qt-biz', '#qt-city', '#qt-note'].forEach(s => $(s).value = ''); $('#qt-budget').value = ''; $('#qt-start').value = ''; $('#qt-consent').checked = false; sel.length = 0; render(); } };
 render();
 })();

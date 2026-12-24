@@ -19,7 +19,8 @@ const PUB = path.join(__dirname, '..', 'public');
 /* Routes that target search keywords (local + service) get their own static snapshot, so Google and AI crawlers see the
    right <title>, description, canonical, H1, copy, FAQ and JSON-LD without running JavaScript. Home is index.html itself. */
 const DEFAULT = ['website', 'app', 'chatbot', 'whatsapp', 'gbp', 'seo', 'audit', 'services', 'freetools', 'contact', 'demo', 'booking',
-  'qr', 'dash', 'followup', 'businessPlan', 'orders', 'invoices', 'voice'];
+  'qr', 'dash', 'followup', 'businessPlan', 'orders', 'invoices', 'voice', 'quote', 'work',
+  'clinic', 'dental', 'cafe', 'dining', 'coaching', 'realty', 'interiors', 'salon', 'fitness', 'boutique', 'jewellery', 'stays', 'advisory', 'legal', 'diagnostics', 'vet', 'events', 'logistics', 'retail', 'tours'];
 const SITE = 'https://horexitsolutions.com';
 /* the three static blocks in index.html's <head> are never copied from a page; everything else with id schema-* is page JSON-LD */
 const STATIC_LD = ['schema-organization', 'schema-website', 'schema-localbusiness'];
@@ -50,13 +51,15 @@ const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g,
   for (const v of routes) {
     const page = await ctx.newPage();
     await page.goto(base + '/' + v, { waitUntil: 'load' }); await page.waitForTimeout(400);
-    const d = await page.evaluate(([v, STATIC_LD]) => ({
+    /* the 20 industry routes (/clinic, /cafe ...) share one template view, #view-niche */
+    const vid = await page.evaluate(v => (window.NICHES && window.NICHES[v]) ? 'niche' : v, v);
+    const d = await page.evaluate(([v, vid, STATIC_LD]) => ({
       title: document.title, canonical: document.querySelector('link[rel=canonical]').href,
       desc: document.querySelector('meta[name=description]').content, robots: document.querySelector('meta[name=robots]').content,
-      html: document.getElementById('view-' + v).innerHTML,
-      h1: document.getElementById('view-' + v).querySelectorAll('h1').length,
+      html: document.getElementById('view-' + vid).innerHTML,
+      h1: document.getElementById('view-' + vid).querySelectorAll('h1').length,
       schema: [...document.querySelectorAll('script[type="application/ld+json"][id^="schema-"]')].filter(e => !STATIC_LD.includes(e.id)).map(e => ({ id: e.id, json: e.textContent }))
-    }), [v, STATIC_LD]);
+    }), [v, vid, STATIC_LD]);
     /* the shared motion hook (HorexMotion in 19-language-and-router.js) adds data-hx / hx-in / --hx-i at run time; keep that state out of the snapshot */
     d.html = d.html.replace(/ data-hx=""/g, '').replace(/\s*--hx-i:\s*\d+;/g, '').replace(/\s+hx-in(?=[\s"])/g, '').replace(/ style=""/g, '');
     let out = src; const rep = (re, to) => { if (!re.test(out)) throw new Error('pattern not found: ' + re); out = out.replace(re, () => to); };
@@ -79,10 +82,10 @@ const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g,
     { const m = out.match(/<link rel="stylesheet" href="assets\/css\/styles\.css[^>]*>/); if (!m) throw new Error('styles.css link not found'); out = out.replace(m[0], () => ld + m[0]); }
     /* show this route's view, hide home (JavaScript still takes over on load) */
     rep(/<div id="view-home">/, '<div id="view-home" class="hidden">');
-    const start = out.indexOf('<div id="view-' + v + '"'); if (start < 0) throw new Error('no view-' + v);
+    const start = out.indexOf('<div id="view-' + vid + '"'); if (start < 0) throw new Error('no view-' + vid);
     const next = out.indexOf('<div id="view-', start + 10);
     const end = next > 0 ? next : out.indexOf('</div>', start) + 6;
-    out = out.slice(0, start) + '<div id="view-' + v + '">' + d.html + '</div>\n' + out.slice(end);
+    out = out.slice(0, start) + '<div id="view-' + vid + '">' + d.html + '</div>\n' + out.slice(end);
     /* index.html carries the HOME page's <noscript> fallback (home H1 + home copy). Left as is, every snapshot would repeat
        the home heading and text in its raw HTML, which is a duplicate-content signal for /services, /freetools and the rest.
        Give each route its own short fallback built from its own title and description (no second <h1>). */

@@ -2185,6 +2185,12 @@ const HI = {
     'quote','services','contact','freetools','names','buildsite','budgetPlanner','breakEven','businessPlan','walink',
     'uiux','terms','privacy','refunds','shipping','disclaimer'];
 
+  /* /work and the 20 flat industry routes (/clinic, /cafe ...). The industries share one template view (#view-niche, filled by renderNiche in 11-services-hub.js). */
+  const NICHES = window.NICHES || {};
+  views.push('work');
+  Object.keys(NICHES).forEach(function (k) { views.push(k); });
+  const vid = function (n) { return NICHES[n] ? 'niche' : n; };
+
   /* path → view key: /audit → 'audit', / → 'home' */
   const PATH_MAP = { '/': 'home' };
   views.forEach(function (v) { PATH_MAP['/' + v] = v; });
@@ -2285,6 +2291,10 @@ const HI = {
     disclaimer: 'Disclaimer for the Horex IT Solutions website and free tools: estimates, audit scores and tool results are guidance, not guarantees.'
   };
 
+  titles.work = 'Website Styles by Industry in Rajasthan | Horex IT Solutions';
+  descs.work = 'Twenty website styles for Rajasthan businesses: clinics, cafes, coaching institutes, real estate, salons, jewellers and more. Open a style and order it with a free quote.';
+  Object.keys(NICHES).forEach(function (k) { titles[k] = NICHES[k].title; descs[k] = NICHES[k].desc; });
+
   /* Cached head elements for fast per-route updates */
   var _metaDesc  = document.querySelector('meta[name="description"]');
   var _canonical = document.querySelector('link[rel="canonical"]');
@@ -2349,15 +2359,21 @@ const HI = {
 
     /* Show/hide views */
     views.forEach(function (n) {
+      if (NICHES[n]) return;
       document.getElementById('view-' + n).classList.toggle('hidden', n !== v);
     });
+    var nzView = document.getElementById('view-niche');
+    if (nzView) {
+      if (NICHES[v] && window.renderNiche) window.renderNiche(v);
+      nzView.classList.toggle('hidden', !NICHES[v]);
+    }
 
     /* Update head */
     updateHead(v);
 
     /* Nav active state */
     document.querySelectorAll('[data-nav]').forEach(function (a) {
-      a.classList.toggle('active', a.dataset.nav === v);
+      a.classList.toggle('active', a.dataset.nav === (NICHES[v] ? 'work' : v));
     });
 
     /* Lifecycle hooks */
@@ -2391,7 +2407,10 @@ const HI = {
     var a = e.target.closest('[data-go]');
     if (!a) return;
     e.preventDefault();
+    window.QUOTE_STYLE = a.dataset.style || '';
     route(a.dataset.go, a.dataset.scroll);
+    /* "Order this style" cards open /quote?style=<slug>; the canonical stays /quote */
+    if (a.dataset.style) { try { history.replaceState({ view: 'quote' }, '', '/quote?style=' + encodeURIComponent(a.dataset.style)); } catch (err) {} }
   });
 
   /* Back/forward navigation */
@@ -2408,12 +2427,32 @@ const HI = {
   try { history.replaceState({ view: initView }, '', viewToPath(initView)); } catch (e) {}
 })();
 
+/* Hindi for the Work showcase (nav item, home band, /work, industry pages). Same fill-missing rule as the blocks above. */
+(function (x) { for (var k in x) if (!(k in HI)) HI[k] = x[k]; })({
+  "Work": "हमारा काम",
+  "Work by industry": "इंडस्ट्री के हिसाब से काम",
+  "Website styles for every kind of business": "हर तरह के बिज़नेस के लिए वेबसाइट स्टाइल",
+  "Open site": "साइट खोलें",
+  "Order this style": "यह स्टाइल ऑर्डर करें",
+  "Explore all 20 industries": "सभी 20 इंडस्ट्री देखें",
+  "Website styles by industry for Rajasthan businesses": "राजस्थान के बिज़नेस के लिए इंडस्ट्री के हिसाब से वेबसाइट स्टाइल",
+  "Do not see your industry?": "आपकी इंडस्ट्री यहाँ नहीं है?",
+  "See all services": "सभी सर्विस देखें",
+  "What this style includes": "इस स्टाइल में क्या मिलता है",
+  "The business name and details shown here are illustrative. Your site uses your own name, photos, services and contact details.": "यहाँ दिखाया गया बिज़नेस नाम और जानकारी सिर्फ़ उदाहरण के लिए है। आपकी साइट पर आपका अपना नाम, फ़ोटो, सर्विस और संपर्क होगा।",
+  "Send us a few details. We reply within 1 working day with a written quote.": "हमें थोड़ी जानकारी भेजिए। हम 1 कार्य-दिवस में लिखित कोट के साथ जवाब देंगे।",
+  "Tell us about your business. We will shape a style around it and send you a written quote within 1 working day.": "अपने बिज़नेस के बारे में बताइए। हम उसी के हिसाब से स्टाइल बनाकर 1 कार्य-दिवस में लिखित कोट भेजेंगे।",
+  "Pick the look that fits your shop, clinic or institute. Each style comes with its own colours, type and motion, built for how your customers search in Rajasthan.": "अपनी दुकान, क्लिनिक या संस्थान के हिसाब से लुक चुनिए। हर स्टाइल के अपने रंग, फ़ॉन्ट और मोशन हैं, जो राजस्थान में आपके ग्राहकों के खोजने के तरीके के हिसाब से बने हैं।",
+  "Twenty website styles, one for each kind of local business. Open a style to see its colours, type and motion, then order it with your own name, photos and services.": "बीस वेबसाइट स्टाइल, हर तरह के लोकल बिज़नेस के लिए एक। स्टाइल खोलकर उसके रंग, फ़ॉन्ट और मोशन देखिए, फिर अपने नाम, फ़ोटो और सर्विस के साथ ऑर्डर कीजिए।"
+});
+
 /* Shared motion hook for the Free Tools pages (the CSS lives in #hx-motion in index.html; service pages share the same tokens).
    Tags the blocks below the breadcrumb and intro of each tool view with data-hx and fades them in once (opacity + transform, 360ms ease-out).
    Inputs, results and forms are never touched; the page stays fully visible if anything fails, if IntersectionObserver is missing,
    or if the visitor prefers reduced motion. */
 (function () {
-  var TOOLS = ['quote', 'qr', 'names', 'walink', 'budgetPlanner', 'breakEven', 'businessPlan', 'buildsite'];
+  var TOOLS = ['work', 'quote', 'qr', 'names', 'walink', 'budgetPlanner', 'breakEven', 'businessPlan', 'buildsite'];
+  var NICHES = window.NICHES || {}, vid = function (n) { return NICHES[n] ? 'niche' : n; };
   var RM = false, IO = 'IntersectionObserver' in window, io = null, timers = {}, seen = typeof WeakSet === 'function' ? new WeakSet() : null;
   try { RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
   function targets(root) {
@@ -2431,9 +2470,9 @@ const HI = {
     return out;
   }
   function arm(v) {
-    if (RM || !IO || TOOLS.indexOf(v) < 0) return;
+    if (RM || !IO || (TOOLS.indexOf(v) < 0 && !NICHES[v])) return;
     try {
-      var root = document.getElementById('view-' + v); if (!root) return;
+      var root = document.getElementById('view-' + vid(v)); if (!root) return;
       if (!io) io = new IntersectionObserver(function (es) {
         es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('hx-in'); io.unobserve(e.target); } });
       }, { rootMargin: '0px 0px -8% 0px', threshold: 0.01 });
@@ -2449,5 +2488,6 @@ const HI = {
   var prev = window.onView;
   window.onView = function (v) { if (prev) prev(v); arm(v); };
   TOOLS.forEach(function (v) { var r = document.getElementById('view-' + v); if (r && !r.classList.contains('hidden')) arm(v); });
+  (function () { var cur = location.pathname.replace(/\/+$/, '').slice(1); if (NICHES[cur]) arm(cur); })();
   window.HorexMotion = { arm: arm };
 })();
