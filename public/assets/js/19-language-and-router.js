@@ -3683,6 +3683,13 @@ const HI = {
   var RM = false, IO = 'IntersectionObserver' in window, io = null, timers = {}, seen = typeof WeakSet === 'function' ? new WeakSet() : null;
   try { RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
   function targets(root) {
+    /* /work: the cards and the closing band reveal one by one; the header, breadcrumb, hero copy, filter bar and footer are never hidden */
+    if (root.id === 'view-work') {
+      var w = [], cta = root.querySelector('.nz-cta');
+      Array.prototype.forEach.call(root.querySelectorAll('.nz-card'), function (c) { w.push(c); });
+      if (cta) w.push(cta);
+      return w;
+    }
     var box = root.querySelector('main > div.relative'), out = [];
     /* the breadcrumb and intro (first two blocks) are never hidden */
     Array.prototype.forEach.call(box ? box.children : [], function (k, i) {
@@ -3703,9 +3710,11 @@ const HI = {
       if (!io) io = new IntersectionObserver(function (es) {
         es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('hx-in'); io.unobserve(e.target); } });
       }, { rootMargin: '0px 0px -8% 0px', threshold: 0.01 });
+      var ci = 0;
       targets(root).forEach(function (e, i) {
         if (seen) { if (seen.has(e)) return; seen.add(e); }
-        e.setAttribute('data-hx', ''); e.style.setProperty('--hx-i', Math.min(i, 4)); io.observe(e);
+        /* cards stagger by column (at most 150ms) so cards further down never lag */
+        e.setAttribute('data-hx', ''); e.style.setProperty('--hx-i', e.classList.contains('nz-card') ? (ci++ % 4) : Math.min(i, 4)); io.observe(e);
       });
       document.documentElement.classList.add('hx-on');
       clearTimeout(timers[v]);

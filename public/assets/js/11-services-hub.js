@@ -408,7 +408,7 @@
     var b = e.target.closest('button[data-cat]'); if (!b) return;
     var cat = b.getAttribute('data-cat'), shown = 0;
     bar.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-    document.querySelectorAll('#view-work .nz-card').forEach(function (c) { var on = cat === 'all' || c.getAttribute('data-cat') === cat; c.classList.toggle('hidden', !on); if (on) shown++; });
+    document.querySelectorAll('#view-work .nz-card').forEach(function (c) { var on = cat === 'all' || c.getAttribute('data-cat') === cat; c.classList.toggle('hidden', !on); if (on) { shown++; c.classList.add('hx-in'); } });
     var n = document.getElementById('wkCount'); if (n) n.textContent = shown;
   });
 })();
