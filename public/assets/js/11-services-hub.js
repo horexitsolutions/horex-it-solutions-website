@@ -377,12 +377,23 @@
     else if (s.k === 'table') h += '<div class="nz-tw"><table class="nz-tb"><thead><tr>' + s.head.map(function (c) { return '<th scope="col">' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + s.rows.map(function (r) { return '<tr>' + r.map(function (c, j) { return '<td data-l="' + esc(s.head[j]) + '">' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
     return h + '</section>';
   }
+  /* per-slug skin + motion profile (CSS in #nz-css); all twenty niche pages carry them */
+  var SKINS = { clinic: 'settle', dental: 'fade', diagnostics: 'rows', vet: 'lift', cafe: 'settle', dining: 'fade', stays: 'lift', tours: 'brisk', salon: 'lift', fitness: 'crisp', boutique: 'reveal', jewellery: 'settle', coaching: 'stagger', realty: 'settle', interiors: 'glide', advisory: 'minimal', legal: 'calm', events: 'lift', logistics: 'snap', retail: 'fast' };
+  /* leaving a niche page clears the skin attributes from the hidden shared view, so nothing stale is left behind */
+  var prevSkinOnView = window.onView;
+  window.onView = function (v) {
+    if (prevSkinOnView) prevSkinOnView(v);
+    if (!(window.NICHES && window.NICHES[v])) {
+      var k = document.querySelectorAll('#view-niche [data-niche-skin],#view-niche [data-motion-profile]');
+      for (var i = 0; i < k.length; i++) { k[i].removeAttribute('data-niche-skin'); k[i].removeAttribute('data-motion-profile'); }
+    }
+  };
   window.renderNiche = function (slug) {
     var L = LAYOUTS[slug], n = N[slug], root = document.getElementById('nzRoot');
     if (!L || !n || !root) return base && base(slug);
     var hc = L.hero;
     root.innerHTML =
-      '<main class="relative" data-niche-theme="' + slug + '" data-niche-motion="' + n.motion + '"><div class="nz-wrap nz-l-' + slug + ' relative">' +
+      '<main class="relative" data-niche-theme="' + slug + '" data-niche-motion="' + n.motion + '"' + (SKINS[slug] ? ' data-niche-skin="' + slug + '" data-motion-profile="' + SKINS[slug] + '"' : '') + '><div class="nz-wrap nz-l-' + slug + ' relative">' +
       '<nav class="nz-crumb" aria-label="Breadcrumb"><a href="/" data-go="home">Home</a><span aria-hidden="true">/</span><a href="/work" data-go="work">Work</a><span aria-hidden="true">/</span><span>' + esc(n.name) + '</span></nav>' +
       '<section class="nz-hero"><div class="nz-stage"><div>' +
         '<span class="nz-eyebrow">Website style for ' + esc(n.name.toLowerCase()) + '</span>' +
